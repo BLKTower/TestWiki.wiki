@@ -1,19 +1,22 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
 - [Trigger API Reference\DCEI Events\Ability](#trigger-api-referencedcei-eventsability)
-  * [void TriggerAddCastAbilityEvent(unit unit, TypedCallback<unit, Float2> trigger, bool simple, AbilityFilter filter)](#void-triggeraddcastabilityeventunit-unit-typedcallback<unit-float2>-trigger-bool-simple-abilityfilter-filter)
-  * [void TriggerAddUseAbilityEvent(unit unit, TypedCallback<unit, Float2> trigger, bool simple, AbilityFilter filter)](#void-triggeradduseabilityeventunit-unit-typedcallback<unit-float2>-trigger-bool-simple-abilityfilter-filter)
+  * [void TriggerAddCastAbilityEvent(unit unit, TypedCallback\<unit, Float2> trigger, bool simple, AbilityFilter filter)](#void-triggeraddcastabilityeventunit-unit-typedcallbackunit-float2-trigger-bool-simple-abilityfilter-filter)
+  * [void TriggerAddUseAbilityEvent(unit unit, TypedCallback\<unit, Float2> trigger, bool simple, AbilityFilter filter)](#void-triggeradduseabilityeventunit-unit-typedcallbackunit-float2-trigger-bool-simple-abilityfilter-filter)
   * [void TriggerAddActivateAbilityEvent(unit unit, TypedCallback trigger, bool simple, AbilityFilter filter)](#void-triggeraddactivateabilityeventunit-unit-typedcallback-trigger-bool-simple-abilityfilter-filter)
-  * [void TriggerAddUnitAbilityOnOffEvent(unit unit, TypedCallback<bool> trigger, bool simple, AbilityFilter filter)](#void-triggeraddunitabilityonoffeventunit-unit-typedcallback<bool>-trigger-bool-simple-abilityfilter-filter)
-  * [void TriggerAddUnitAbilityOnEvent(unit unit, TypedCallback<bool> trigger, bool simple, AbilityFilter filter)](#void-triggeraddunitabilityoneventunit-unit-typedcallback<bool>-trigger-bool-simple-abilityfilter-filter)
-  * [void TriggerAddUnitAbilityOffEvent(unit unit, TypedCallback<bool> trigger, bool simple, AbilityFilter filter)](#void-triggeraddunitabilityoffeventunit-unit-typedcallback<bool>-trigger-bool-simple-abilityfilter-filter)
+  * [void TriggerAddUnitAbilityOnOffEvent(unit unit, TypedCallback\<bool> trigger, bool simple, AbilityFilter filter)](#void-triggeraddunitabilityonoffeventunit-unit-typedcallbackbool-trigger-bool-simple-abilityfilter-filter)
+  * [void TriggerAddUnitAbilityOnEvent(unit unit, TypedCallback\<bool> trigger, bool simple, AbilityFilter filter)](#void-triggeraddunitabilityoneventunit-unit-typedcallbackbool-trigger-bool-simple-abilityfilter-filter)
+  * [void TriggerAddUnitAbilityOffEvent(unit unit, TypedCallback\<bool> trigger, bool simple, AbilityFilter filter)](#void-triggeraddunitabilityoffeventunit-unit-typedcallbackbool-trigger-bool-simple-abilityfilter-filter)
   * [void TriggerAddDeactivateAbilityEvent(unit unit, TypedCallback trigger, bool simple, AbilityFilter filter)](#void-triggeradddeactivateabilityeventunit-unit-typedcallback-trigger-bool-simple-abilityfilter-filter)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [Trigger API Reference](https://github.com/BLKTower/TestWiki/wiki/Trigger-API-Reference)\\DCEI Events\Ability
+# [Trigger API Reference](Trigger-API-Reference)\\DCEI Events\Ability {Trigger-API-ReferenceDCEI-EventsAbility}
 
 [](overview-start)
 ## Ability Events Overview
@@ -32,18 +35,18 @@ The order of phases for abilities and their corresponding events are as follows:
 11. Cooldown End ([TriggerAddUnitAbilityOnOffEvent()](#triggeraddunitabilityonoffevent))
 [](overview-end)
 
-## void TriggerAddCastAbilityEvent(unit unit, TypedCallback<unit, Float2> trigger, bool simple, AbilityFilter filter)
+## void TriggerAddCastAbilityEvent(unit unit, TypedCallback\<unit, Float2> trigger, bool simple, AbilityFilter filter) {void-TriggerAddCastAbilityEventunit-unit-TypedCallbackunit-Float2-trigger-bool-simple-AbilityFilter-filter}
 ```cs
 void TriggerAddCastAbilityEvent(unit unit, TypedCallback<unit, Float2> trigger, bool simple, AbilityFilter filter)
 ```
 #### Description
 [](description-start)
-This event triggers when an ability has completed its cast. This function can also pass the target unit and target location as parameters to the callback function (if target is only a location, target unit will return nil). You can also set up an [Ability Filter](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#abilityfilter) to make this only trigger for certain ability.
+This event triggers when an ability has completed its cast. This function can also pass the target unit and target location as parameters to the callback function (if target is only a location, target unit will return nil). You can also set up an [Ability Filter](Trigger-API-Reference-DCEI-Types#abilityfilter) to make this only trigger for certain ability.
 [](description-end)
 
 #### Parameters
 [](parameters-start)
-- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event when any unit uses an ability.
+- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event when any unit uses an ability.
 - *object* `trigger` the callback function that is run when the event is triggered.
 - *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait(). 
 - *AbilityFilter* `filter` this filter allows you to only trigger this event on certain abilities
@@ -78,12 +81,12 @@ void TriggerAddUseAbilityEvent(unit unit, TypedCallback<unit, Float2> trigger, b
 ```
 #### Description
 [](description-start)
-This event triggers when an ability exits the finish phase. This function can also pass the target unit and target location as parameters to the callback function (if target is only a location, target unit will return nil). You can also set up an [Ability Filter](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#abilityfilter) to make this only trigger for certain ability.
+This event triggers when an ability exits the finish phase. This function can also pass the target unit and target location as parameters to the callback function (if target is only a location, target unit will return nil). You can also set up an [Ability Filter](Trigger-API-Reference-DCEI-Types#abilityfilter) to make this only trigger for certain ability.
 [](description-end)
 
 #### Parameters
 [](parameters-start)
-- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event when any unit uses an ability.
+- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event when any unit uses an ability.
 - *object* `trigger` the callback function that is run when the event is triggered.
 - *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait(). 
 - *AbilityFilter* `filter` this filter allows you to only trigger this event on certain abilities
@@ -117,7 +120,7 @@ This event triggers when an ability enters the targeting phase.
 
 #### Parameters
 [](parameters-start)
-- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event when any unit uses an ability.
+- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event when any unit uses an ability.
 - *object* `trigger` the callback function that is run when the event is triggered.
 - *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait(). 
 - *AbilityFilter* `filter` this filter allows you to only trigger this event on certain abilities
@@ -139,13 +142,13 @@ DCEI.TriggerAddActivateAbilityEvent(DCEI.UnitAny, OnAbilityActivate, true)
 
 [](extra-section-start)
 #### Related
-- [TriggeringAbilityID](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#triggeringabilityid)
-- [TriggeringAbilityName](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#triggeringabilityname)
-- [TriggeringUnit](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#triggeringunit)
-- [UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany)
+- [TriggeringAbilityID](Trigger-API-Reference-DCEI-Variables#triggeringabilityid)
+- [TriggeringAbilityName](Trigger-API-Reference-DCEI-Variables#triggeringabilityname)
+- [TriggeringUnit](Trigger-API-Reference-DCEI-Variables#triggeringunit)
+- [UnitAny](Trigger-API-Reference-DCEI-Variables#unitany)
 [](extra-section-end)
 
-## void TriggerAddUseAbilityEvent(unit unit, TypedCallback<unit, Float2> trigger, bool simple, AbilityFilter filter)
+## void TriggerAddUseAbilityEvent(unit unit, TypedCallback\<unit, Float2> trigger, bool simple, AbilityFilter filter) {void-TriggerAddUseAbilityEventunit-unit-TypedCallbackunit-Float2-trigger-bool-simple-AbilityFilter-filter}
 ```cs
 void TriggerAddUseAbilityEvent(unit unit, TypedCallback<unit, Float2> trigger, bool simple, AbilityFilter filter)
 ```
@@ -176,7 +179,7 @@ void TriggerAddUseAbilityEvent(unit unit, TypedCallback<unit, Float2> trigger, b
 
 [](extra-section-end)
 
-## void TriggerAddActivateAbilityEvent(unit unit, TypedCallback trigger, bool simple, AbilityFilter filter)
+## void TriggerAddActivateAbilityEvent(unit unit, TypedCallback trigger, bool simple, AbilityFilter filter) {void-TriggerAddActivateAbilityEventunit-unit-TypedCallback-trigger-bool-simple-AbilityFilter-filter}
 ```cs
 void TriggerAddActivateAbilityEvent(unit unit, TypedCallback trigger, bool simple, AbilityFilter filter)
 ```
@@ -199,7 +202,7 @@ void TriggerAddActivateAbilityEvent(unit unit, TypedCallback trigger, bool simpl
 
 [](extra-section-end)
 
-## void TriggerAddUnitAbilityOnOffEvent(unit unit, TypedCallback<bool> trigger, bool simple, AbilityFilter filter)
+## void TriggerAddUnitAbilityOnOffEvent(unit unit, TypedCallback\<bool> trigger, bool simple, AbilityFilter filter) {void-TriggerAddUnitAbilityOnOffEventunit-unit-TypedCallbackbool-trigger-bool-simple-AbilityFilter-filter}
 ```cs
 void TriggerAddUnitAbilityOnOffEvent(unit unit, TypedCallback<bool> trigger, bool simple, AbilityFilter filter)
 ```
@@ -212,7 +215,7 @@ The first parameter of the callback function is a boolean that indicates whether
 
 #### Parameters
 [](parameters-start)
-- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event when any unit uses an ability.
+- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event when any unit uses an ability.
 - *object* `trigger` the callback function that is run when the event is triggered. This first parameter of this function will return `true` when the ability goes off cooldown and `false` when the ability enters cooldown.
 - *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait(). 
 - *AbilityFilter* `filter` this filter allows you to only trigger this event on certain abilities
@@ -243,13 +246,13 @@ DCEI.TriggerAddUnitAbilityOnOffEvent(DCEI.UnitAny, OnAbilityOnOff, true)
 
 [](extra-section-start)
 #### Related
-- [TriggeringAbilityID](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#triggeringabilityid)
-- [TriggeringAbilityName](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#triggeringabilityname)
-- [TriggeringUnit](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#triggeringunit)
-- [UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany)
+- [TriggeringAbilityID](Trigger-API-Reference-DCEI-Variables#triggeringabilityid)
+- [TriggeringAbilityName](Trigger-API-Reference-DCEI-Variables#triggeringabilityname)
+- [TriggeringUnit](Trigger-API-Reference-DCEI-Variables#triggeringunit)
+- [UnitAny](Trigger-API-Reference-DCEI-Variables#unitany)
 [](extra-section-end)
 
-## void TriggerAddUnitAbilityOnEvent(unit unit, TypedCallback<bool> trigger, bool simple, AbilityFilter filter)
+## void TriggerAddUnitAbilityOnEvent(unit unit, TypedCallback\<bool> trigger, bool simple, AbilityFilter filter) {void-TriggerAddUnitAbilityOnEventunit-unit-TypedCallbackbool-trigger-bool-simple-AbilityFilter-filter}
 ```cs
 void TriggerAddUnitAbilityOnEvent(unit unit, TypedCallback<bool> trigger, bool simple, AbilityFilter filter)
 ```
@@ -260,7 +263,7 @@ This event triggers when an ability goes on cooldown.
 
 #### Parameters
 [](parameters-start)
-- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event when any unit uses an ability.
+- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event when any unit uses an ability.
 - *object* `trigger` the callback function that is run when the event is triggered. This first parameter of this function will return `true` when the ability goes off cooldown and `false` when the ability enters cooldown.
 - *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait(). 
 - *AbilityFilter* `filter` this filter allows you to only trigger this event on certain abilities
@@ -285,7 +288,7 @@ DCEI.TriggerAddUnitAbilityOnEvent(DCEI.UnitAny, OnAbilityOn, true)
 
 [](extra-section-end)
 
-## void TriggerAddUnitAbilityOffEvent(unit unit, TypedCallback<bool> trigger, bool simple, AbilityFilter filter)
+## void TriggerAddUnitAbilityOffEvent(unit unit, TypedCallback\<bool> trigger, bool simple, AbilityFilter filter) {void-TriggerAddUnitAbilityOffEventunit-unit-TypedCallbackbool-trigger-bool-simple-AbilityFilter-filter}
 ```cs
 void TriggerAddUnitAbilityOffEvent(unit unit, TypedCallback<bool> trigger, bool simple, AbilityFilter filter)
 ```
@@ -296,7 +299,7 @@ This event triggers when an ability goes off cooldown.
 
 #### Parameters
 [](parameters-start)
-- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event when any unit uses an ability.
+- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event when any unit uses an ability.
 - *object* `trigger` the callback function that is run when the event is triggered. This first parameter of this function will return `true` when the ability goes off cooldown and `false` when the ability enters cooldown.
 - *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait(). 
 - *AbilityFilter* `filter` this filter allows you to only trigger this event on certain abilities
@@ -321,7 +324,7 @@ DCEI.TriggerAddUnitAbilityOffEvent(DCEI.UnitAny, OnAbilityOnOff, true)
 
 [](extra-section-end)
 
-## void TriggerAddDeactivateAbilityEvent(unit unit, TypedCallback trigger, bool simple, AbilityFilter filter)
+## void TriggerAddDeactivateAbilityEvent(unit unit, TypedCallback trigger, bool simple, AbilityFilter filter) {void-TriggerAddDeactivateAbilityEventunit-unit-TypedCallback-trigger-bool-simple-AbilityFilter-filter}
 ```cs
 void TriggerAddDeactivateAbilityEvent(unit unit, TypedCallback trigger, bool simple, AbilityFilter filter)
 ```
@@ -334,7 +337,7 @@ This event triggers when an ability exits targeting mode for the unit.
 
 #### Parameters
 [](parameters-start)
-- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event when any unit uses an ability.
+- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event when any unit uses an ability.
 - *object* `trigger` the callback function that is run when the event is triggered.
 - *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait(). 
 - *AbilityFilter* `filter` this filter allows you to only trigger this event on certain abilities
@@ -356,9 +359,9 @@ DCEI.TriggerAddDeactivateAbilityEvent(DCEI.UnitAny, OnAbilityDeactivate, true)
 
 [](extra-section-start)
 #### Related
-- [TriggeringAbilityID](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#triggeringabilityid)
-- [TriggeringAbilityName](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#triggeringabilityname)
-- [TriggeringUnit](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#triggeringunit)
-- [UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany)
+- [TriggeringAbilityID](Trigger-API-Reference-DCEI-Variables#triggeringabilityid)
+- [TriggeringAbilityName](Trigger-API-Reference-DCEI-Variables#triggeringabilityname)
+- [TriggeringUnit](Trigger-API-Reference-DCEI-Variables#triggeringunit)
+- [UnitAny](Trigger-API-Reference-DCEI-Variables#unitany)
 [](extra-section-end)
 

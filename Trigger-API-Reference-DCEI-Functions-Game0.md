@@ -1,5 +1,6 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
 - [Trigger API Reference\DCEI Functions\Game](#trigger-api-referencedcei-functionsgame)
   * [void SetUpdateFrequency(float value)](#void-setupdatefrequencyfloat-value)
@@ -11,23 +12,25 @@
   * [void SetDefeat()](#void-setdefeat)
   * [void SetVictoryForPlayer(int player, string result)](#void-setvictoryforplayerint-player-string-result)
   * [void SetDefeatForPlayer(int player, string result)](#void-setdefeatforplayerint-player-string-result)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [Trigger API Reference](https://github.com/BLKTower/TestWiki/wiki/Trigger-API-Reference)\\DCEI Functions\Game
+# [Trigger API Reference](Trigger-API-Reference)\\DCEI Functions\Game {Trigger-API-ReferenceDCEI-FunctionsGame}
 
 [](overview-start)
 
 [](overview-end)
 
-## void SetUpdateFrequency(float value)
+## void SetUpdateFrequency(float value) {void-SetUpdateFrequencyfloat-value}
 ```cs
 void SetUpdateFrequency(float value)
 ```
 #### Description
 [](description-start)
-Changes how frequently a simulation update is called. The default of 1 means 16 FPS. Regardless what frequency is used, each simulation update will advance game time by 0.0625 unless [SetSpeedFactor()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Game0#setspeedfactor) is also used.
+Changes how frequently a simulation update is called. The default of 1 means 16 FPS. Regardless what frequency is used, each simulation update will advance game time by 0.0625 unless [SetSpeedFactor()](Trigger-API-Reference-DCEI-Functions-Game0#setspeedfactor) is also used.
 [](description-end)
 
 #### Parameters
@@ -44,10 +47,10 @@ DCEI.SetUpdateFrequency(2)
 
 [](extra-section-start)
 #### Related
-- [SetSpeedFactor(float value)](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Game0#setspeedfactor)
+- [SetSpeedFactor(float value)](Trigger-API-Reference-DCEI-Functions-Game0#setspeedfactor)
 [](extra-section-end)
 
-## void ClearUpdateFrequency()
+## void ClearUpdateFrequency() {void-ClearUpdateFrequency}
 ```cs
 void ClearUpdateFrequency()
 ```
@@ -67,7 +70,7 @@ DCEI.ClearUpdateFrequency()
 
 [](extra-section-end)
 
-## float GetUpdateFrequency()
+## float GetUpdateFrequency() {float-GetUpdateFrequency}
 ```cs
 float GetUpdateFrequency()
 ```
@@ -87,7 +90,7 @@ DCEI.LogMessage(DCEI.GetUpdateFrequency())
 
 [](extra-section-end)
 
-## void SetSpeedFactor(float value)
+## void SetSpeedFactor(float value) {void-SetSpeedFactorfloat-value}
 ```cs
 void SetSpeedFactor(float value)
 ```
@@ -110,10 +113,10 @@ DCEI.SetSpeedFactor(0.5)
 
 [](extra-section-start)
 #### Related
-- [SetUpdateFrequency(float value)](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Game0#setupdatefrequency)
+- [SetUpdateFrequency(float value)](Trigger-API-Reference-DCEI-Functions-Game0#setupdatefrequency)
 [](extra-section-end)
 
-## float GetSpeedFactor()
+## float GetSpeedFactor() {float-GetSpeedFactor}
 ```cs
 float GetSpeedFactor()
 ```
@@ -133,7 +136,7 @@ DCEI.LogMessage(DCEI.GetSpeedFactor())
 
 [](extra-section-end)
 
-## void SetVictory()
+## void SetVictory() {void-SetVictory}
 ```cs
 void SetVictory()
 ```
@@ -153,7 +156,7 @@ DCEI.SetVictory()
 
 [](extra-section-end)
 
-## void SetDefeat()
+## void SetDefeat() {void-SetDefeat}
 ```cs
 void SetDefeat()
 ```
@@ -173,7 +176,7 @@ DCEI.SetDefeat()
 
 [](extra-section-end)
 
-## void SetVictoryForPlayer(int player, string result)
+## void SetVictoryForPlayer(int player, string result) {void-SetVictoryForPlayerint-player-string-result}
 ```cs
 void SetVictoryForPlayer(int player, string result)
 ```
@@ -199,7 +202,7 @@ DCEI.SetVictoryForPlayer(1, "Win")
 
 [](extra-section-end)
 
-## void SetDefeatForPlayer(int player, string result)
+## void SetDefeatForPlayer(int player, string result) {void-SetDefeatForPlayerint-player-string-result}
 ```cs
 void SetDefeatForPlayer(int player, string result)
 ```

@@ -1,23 +1,26 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
 - [Trigger API Reference\DCEI Events\Behavior](#trigger-api-referencedcei-eventsbehavior)
-  * [void TriggerAddBehaviorAddEvent(unit unit, TypedCallback<EffectContext> trigger, bool simple, BehaviorFilter filter)](#void-triggeraddbehavioraddeventunit-unit-typedcallback<effectcontext>-trigger-bool-simple-behaviorfilter-filter)
+  * [void TriggerAddBehaviorAddEvent(unit unit, TypedCallback\<EffectContext> trigger, bool simple, BehaviorFilter filter)](#void-triggeraddbehavioraddeventunit-unit-typedcallbackeffectcontext-trigger-bool-simple-behaviorfilter-filter)
   * [void TriggerAddBehaviorExpireEvent(unit unit, TypedCallback trigger, bool simple, BehaviorFilter filter)](#void-triggeraddbehaviorexpireeventunit-unit-typedcallback-trigger-bool-simple-behaviorfilter-filter)
   * [void TriggerAddBehaviorDisabledEvent(unit unit, TypedCallback trigger, bool simple, BehaviorFilter filter)](#void-triggeraddbehaviordisabledeventunit-unit-typedcallback-trigger-bool-simple-behaviorfilter-filter)
   * [void TriggerAddBehaviorEnabledEvent(unit unit, TypedCallback trigger, bool simple, BehaviorFilter filter)](#void-triggeraddbehaviorenabledeventunit-unit-typedcallback-trigger-bool-simple-behaviorfilter-filter)
   * [void TriggerAddBehaviorRemoveEvent(unit unit, TypedCallback trigger, bool simple, BehaviorFilter filter)](#void-triggeraddbehaviorremoveeventunit-unit-typedcallback-trigger-bool-simple-behaviorfilter-filter)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [Trigger API Reference](https://github.com/BLKTower/TestWiki/wiki/Trigger-API-Reference)\\DCEI Events\Behavior
+# [Trigger API Reference](Trigger-API-Reference)\\DCEI Events\Behavior {Trigger-API-ReferenceDCEI-EventsBehavior}
 
 [](overview-start)
 
 [](overview-end)
 
-## void TriggerAddBehaviorAddEvent(unit unit, TypedCallback<EffectContext> trigger, bool simple, BehaviorFilter filter)
+## void TriggerAddBehaviorAddEvent(unit unit, TypedCallback\<EffectContext> trigger, bool simple, BehaviorFilter filter) {void-TriggerAddBehaviorAddEventunit-unit-TypedCallbackEffectContext-trigger-bool-simple-BehaviorFilter-filter}
 ```cs
 void TriggerAddBehaviorAddEvent(unit unit, TypedCallback<EffectContext> trigger, bool simple, BehaviorFilter filter)
 ```
@@ -28,7 +31,7 @@ This event triggers when a behavior is added to a unit. This function can also p
 
 #### Parameters
 [](parameters-start)
-- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.
+- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.
 - *object* `trigger` the callback function that is run when the event is triggered.
 - *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait(). 
 - *BehaviorFilter* `filter` could make this event only trigger on certain behaviors
@@ -58,14 +61,14 @@ end
 
 [](extra-section-start)
 #### Related
-- [TriggeringBehaviorId](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#triggeringbehaviorid)
-- [TriggeringBehaviorName](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#triggeringbehaviorname)
-- [TriggeringUnit](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#triggeringunit)
-- [UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany)
-- [EffectContext](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#effectcontext)
+- [TriggeringBehaviorId](Trigger-API-Reference-DCEI-Variables#triggeringbehaviorid)
+- [TriggeringBehaviorName](Trigger-API-Reference-DCEI-Variables#triggeringbehaviorname)
+- [TriggeringUnit](Trigger-API-Reference-DCEI-Variables#triggeringunit)
+- [UnitAny](Trigger-API-Reference-DCEI-Variables#unitany)
+- [EffectContext](Trigger-API-Reference-DCEI-Types#effectcontext)
 [](extra-section-end)
 
-## void TriggerAddBehaviorExpireEvent(unit unit, TypedCallback trigger, bool simple, BehaviorFilter filter)
+## void TriggerAddBehaviorExpireEvent(unit unit, TypedCallback trigger, bool simple, BehaviorFilter filter) {void-TriggerAddBehaviorExpireEventunit-unit-TypedCallback-trigger-bool-simple-BehaviorFilter-filter}
 ```cs
 void TriggerAddBehaviorExpireEvent(unit unit, TypedCallback trigger, bool simple, BehaviorFilter filter)
 ```
@@ -76,7 +79,7 @@ This event triggers when a behavior expires on a unit.
 
 #### Parameters
 [](parameters-start)
-- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.
+- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.
 - *object* `trigger` the callback function that is run when the event is triggered.
 - *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait(). 
 - *BehaviorFilter* `filter` could make this event only trigger on certain behaviors
@@ -98,24 +101,24 @@ DCEI.TriggerAddBehaviorExpireEvent(DCEI.UnitAny, OnUnitBehaviorExpire, true)
 
 [](extra-section-start)
 #### Related
-- [TriggeringBehaviorId](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#triggeringbehaviorid)
-- [TriggeringBehaviorName](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#triggeringbehaviorname)
-- [TriggeringUnit](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#triggeringunit)
-- [UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany)
+- [TriggeringBehaviorId](Trigger-API-Reference-DCEI-Variables#triggeringbehaviorid)
+- [TriggeringBehaviorName](Trigger-API-Reference-DCEI-Variables#triggeringbehaviorname)
+- [TriggeringUnit](Trigger-API-Reference-DCEI-Variables#triggeringunit)
+- [UnitAny](Trigger-API-Reference-DCEI-Variables#unitany)
 [](extra-section-end)
 
-## void TriggerAddBehaviorDisabledEvent(unit unit, TypedCallback trigger, bool simple, BehaviorFilter filter)
+## void TriggerAddBehaviorDisabledEvent(unit unit, TypedCallback trigger, bool simple, BehaviorFilter filter) {void-TriggerAddBehaviorDisabledEventunit-unit-TypedCallback-trigger-bool-simple-BehaviorFilter-filter}
 ```cs
 void TriggerAddBehaviorDisabledEvent(unit unit, TypedCallback trigger, bool simple, BehaviorFilter filter)
 ```
 #### Description
 [](description-start)
-This event triggers when a unit has a behavior on it is disabled. Use [TriggeringBehaviorName](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#triggeringbehaviorname) to get the behavior that triggered the event.
+This event triggers when a unit has a behavior on it is disabled. Use [TriggeringBehaviorName](Trigger-API-Reference-DCEI-Variables#triggeringbehaviorname) to get the behavior that triggered the event.
 [](description-end)
 
 #### Parameters
 [](parameters-start)
-- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.
+- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.
 - *object* `trigger` the callback function that is run when the event is triggered.
 - *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait(). 
 - *BehaviorFilter* `filter` could make this event only trigger on certain behaviors
@@ -138,24 +141,24 @@ DCEI.TriggerAddBehaviorDisabledEvent(DCEI.UnitAny, OnUnitBehaviorDisable, true)
 
 [](extra-section-start)
 #### Related
-- [TriggeringBehaviorId](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#triggeringbehaviorid)
-- [TriggeringBehaviorName](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#triggeringbehaviorname)
-- [TriggeringUnit](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#triggeringunit)
-- [UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany)
+- [TriggeringBehaviorId](Trigger-API-Reference-DCEI-Variables#triggeringbehaviorid)
+- [TriggeringBehaviorName](Trigger-API-Reference-DCEI-Variables#triggeringbehaviorname)
+- [TriggeringUnit](Trigger-API-Reference-DCEI-Variables#triggeringunit)
+- [UnitAny](Trigger-API-Reference-DCEI-Variables#unitany)
 [](extra-section-end)
 
-## void TriggerAddBehaviorEnabledEvent(unit unit, TypedCallback trigger, bool simple, BehaviorFilter filter)
+## void TriggerAddBehaviorEnabledEvent(unit unit, TypedCallback trigger, bool simple, BehaviorFilter filter) {void-TriggerAddBehaviorEnabledEventunit-unit-TypedCallback-trigger-bool-simple-BehaviorFilter-filter}
 ```cs
 void TriggerAddBehaviorEnabledEvent(unit unit, TypedCallback trigger, bool simple, BehaviorFilter filter)
 ```
 #### Description
 [](description-start)
-This event is triggered when a unit has a behavior on it enabled. Use [TriggeringBehaviorName](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#triggeringbehaviorname) to figure out which behavior triggered the event.
+This event is triggered when a unit has a behavior on it enabled. Use [TriggeringBehaviorName](Trigger-API-Reference-DCEI-Variables#triggeringbehaviorname) to figure out which behavior triggered the event.
 [](description-end)
 
 #### Parameters
 [](parameters-start)
-- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.
+- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.
 - *object* `trigger` the callback function that is run when the event is triggered.
 - *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait(). 
 - *BehaviorFilter* `filter` could make this event only trigger on certain behaviors
@@ -178,13 +181,13 @@ DCEI.TriggerAddBehaviorEnabledEvent(DCEI.UnitAny, OnUnitBehaviorEnable, true)
 
 [](extra-section-start)
 #### Related
-- [TriggeringBehaviorId](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#triggeringbehaviorid)
-- [TriggeringBehaviorName](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#triggeringbehaviorname)
-- [TriggeringUnit](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#triggeringunit)
-- [UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany)
+- [TriggeringBehaviorId](Trigger-API-Reference-DCEI-Variables#triggeringbehaviorid)
+- [TriggeringBehaviorName](Trigger-API-Reference-DCEI-Variables#triggeringbehaviorname)
+- [TriggeringUnit](Trigger-API-Reference-DCEI-Variables#triggeringunit)
+- [UnitAny](Trigger-API-Reference-DCEI-Variables#unitany)
 [](extra-section-end)
 
-## void TriggerAddBehaviorRemoveEvent(unit unit, TypedCallback trigger, bool simple, BehaviorFilter filter)
+## void TriggerAddBehaviorRemoveEvent(unit unit, TypedCallback trigger, bool simple, BehaviorFilter filter) {void-TriggerAddBehaviorRemoveEventunit-unit-TypedCallback-trigger-bool-simple-BehaviorFilter-filter}
 ```cs
 void TriggerAddBehaviorRemoveEvent(unit unit, TypedCallback trigger, bool simple, BehaviorFilter filter)
 ```
@@ -195,7 +198,7 @@ This event is triggered when a unit has a behavior on it removed.
 
 #### Parameters
 [](parameters-start)
-- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.
+- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.
 - *object* `trigger` the callback function that is run when the event is triggered.
 - *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait(). 
 - *BehaviorFilter* `filter` could make this event only trigger on certain behaviors
@@ -217,9 +220,9 @@ DCEI.TriggerAddBehaviorRemoveEvent(DCEI.UnitAny, OnUnitBehaviorRemove, true)
 
 [](extra-section-start)
 #### Related
-- [TriggeringBehaviorId](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#triggeringbehaviorid)
-- [TriggeringBehaviorName](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#triggeringbehaviorname)
-- [TriggeringUnit](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#triggeringunit)
-- [UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany)
+- [TriggeringBehaviorId](Trigger-API-Reference-DCEI-Variables#triggeringbehaviorid)
+- [TriggeringBehaviorName](Trigger-API-Reference-DCEI-Variables#triggeringbehaviorname)
+- [TriggeringUnit](Trigger-API-Reference-DCEI-Variables#triggeringunit)
+- [UnitAny](Trigger-API-Reference-DCEI-Variables#unitany)
 [](extra-section-end)
 

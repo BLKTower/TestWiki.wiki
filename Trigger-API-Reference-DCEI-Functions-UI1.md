@@ -1,5 +1,6 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
 - [Trigger API Reference\DCEI Functions\UI (2/2)](#trigger-api-referencedcei-functionsui-22)
   * [void ShowObjectiveText(string text)](#void-showobjectivetextstring-text)
@@ -8,17 +9,19 @@
   * [void HideScreenMask()](#void-hidescreenmask)
   * [void ShowSlowMotionEffect()](#void-showslowmotioneffect)
   * [void HideSlowMotionEffect()](#void-hideslowmotioneffect)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [Trigger API Reference](https://github.com/BLKTower/TestWiki/wiki/Trigger-API-Reference)\\DCEI Functions\UI (2/2)
+# [Trigger API Reference](Trigger-API-Reference)\\DCEI Functions\UI (2/2) {Trigger-API-ReferenceDCEI-FunctionsUI-22}
 
 [](overview-start)
 
 [](overview-end)
 
-## void ShowObjectiveText(string text)
+## void ShowObjectiveText(string text) {void-ShowObjectiveTextstring-text}
 ```cs
 void ShowObjectiveText(string text)
 ```
@@ -43,7 +46,7 @@ DCEI.ShowObjectiveText("Objective")
 
 [](extra-section-end)
 
-## void HideObjective()
+## void HideObjective() {void-HideObjective}
 ```cs
 void HideObjective()
 ```
@@ -63,7 +66,7 @@ DCEI.HideObjective()
 
 [](extra-section-end)
 
-## void ShowScreenMask(float alpha, ScreenBackgroundOptions options)
+## void ShowScreenMask(float alpha, ScreenBackgroundOptions options) {void-ShowScreenMaskfloat-alpha-ScreenBackgroundOptions-options}
 ```cs
 void ShowScreenMask(float alpha, ScreenBackgroundOptions options)
 ```
@@ -75,7 +78,7 @@ Shows a screen mask (overlay tint). This will block interaction with everything.
 #### Parameters
 [](parameters-start)
 - *float* `alpha` the alpha of the screen mask.
-- *[ScreenBackgroundOptions](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#screenbackgroundoptions)* the additional options for the screen mask.
+- *[ScreenBackgroundOptions](Trigger-API-Reference-DCEI-Types#screenbackgroundoptions)* the additional options for the screen mask.
 [](parameters-end)
 
 #### Example Usage
@@ -90,7 +93,7 @@ DCEI.ShowScreenMask(0.5, screen_options)
 
 [](extra-section-end)
 
-## void HideScreenMask()
+## void HideScreenMask() {void-HideScreenMask}
 ```cs
 void HideScreenMask()
 ```
@@ -110,7 +113,7 @@ DCEI.HideScreenMask()
 
 [](extra-section-end)
 
-## void ShowSlowMotionEffect()
+## void ShowSlowMotionEffect() {void-ShowSlowMotionEffect}
 ```cs
 void ShowSlowMotionEffect()
 ```
@@ -130,7 +133,7 @@ DCEI.ShowSlowMotionEffect()
 
 [](extra-section-end)
 
-## void HideSlowMotionEffect()
+## void HideSlowMotionEffect() {void-HideSlowMotionEffect}
 ```cs
 void HideSlowMotionEffect()
 ```

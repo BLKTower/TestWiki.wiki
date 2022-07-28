@@ -1,19 +1,22 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
 - [Trigger API Reference\DCEI Events\Weapon](#trigger-api-referencedcei-eventsweapon)
-  * [void TriggerAddUseWeaponEvent(unit unit, TypedCallback<unit, Float2> trigger, bool simple, WeaponFilter filter)](#void-triggeradduseweaponeventunit-unit-typedcallback<unit-float2>-trigger-bool-simple-weaponfilter-filter)
+  * [void TriggerAddUseWeaponEvent(unit unit, TypedCallback\<unit, Float2> trigger, bool simple, WeaponFilter filter)](#void-triggeradduseweaponeventunit-unit-typedcallbackunit-float2-trigger-bool-simple-weaponfilter-filter)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [Trigger API Reference](https://github.com/BLKTower/TestWiki/wiki/Trigger-API-Reference)\\DCEI Events\Weapon
+# [Trigger API Reference](Trigger-API-Reference)\\DCEI Events\Weapon {Trigger-API-ReferenceDCEI-EventsWeapon}
 
 [](overview-start)
 
 [](overview-end)
 
-## void TriggerAddUseWeaponEvent(unit unit, TypedCallback<unit, Float2> trigger, bool simple, WeaponFilter filter)
+## void TriggerAddUseWeaponEvent(unit unit, TypedCallback\<unit, Float2> trigger, bool simple, WeaponFilter filter) {void-TriggerAddUseWeaponEventunit-unit-TypedCallbackunit-Float2-trigger-bool-simple-WeaponFilter-filter}
 ```cs
 void TriggerAddUseWeaponEvent(unit unit, TypedCallback<unit, Float2> trigger, bool simple, WeaponFilter filter)
 ```
@@ -24,7 +27,7 @@ This event is triggered whenever a weapon is used. This function can also pass t
 
 #### Parameters
 [](parameters-start)
-- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.
+- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.
 - *object* `trigger` the callback function that is run when the event is triggered.
 - *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait(). 
 - *WeaponFilter* `filter` could make this event only trigger on certain weapons
@@ -57,7 +60,7 @@ DCEI.TriggerAddUseWeaponEvent(DCEI.UnitAny, OnUnitUseWeapon, true)
 
 [](extra-section-start)
 #### Related
-- [TriggeringWeaponId](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Variables#triggeringweaponid)
-- [TriggeringWeaponName](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Variables#triggeringweaponname)
+- [TriggeringWeaponId](Trigger-API-Reference-DCEI-Variables#triggeringweaponid)
+- [TriggeringWeaponName](Trigger-API-Reference-DCEI-Variables#triggeringweaponname)
 [](extra-section-end)
 

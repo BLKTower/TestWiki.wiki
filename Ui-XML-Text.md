@@ -27,7 +27,7 @@
 
 ***
 
-# [Ui XML Reference](https://github.com/funovus/editor-wiki/wiki/Ui-XML)\\Text
+# [Ui XML Reference](Ui-XML)\\Text
 
 [](overview-start)
 
@@ -45,7 +45,7 @@ This XML produces the following UI:
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [NewText()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newtext)
+- [NewText()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newtext)
 [](extra-section-end)
 
 [](overview-end)
@@ -73,7 +73,7 @@ The text in the text frame.
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetText()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settext)
+- [SetText()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settext)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -129,9 +129,9 @@ local xml = DCEI.NewUiFromXml(DCEI.GetUiRoot(), "text")
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetTextExpression()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextexpression)
-- [BindUnit()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit)
-- [BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit)
+- [SetTextExpression()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextexpression)
+- [BindUnit()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit)
+- [BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -183,7 +183,7 @@ The font size for the text frame.
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetTextFontSize()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextfontsize)
+- [SetTextFontSize()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextfontsize)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -209,7 +209,7 @@ The minimum font size for the text frame. Does not work if there is a set font s
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetTextFontSizeMin()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextfontsizemin)
+- [SetTextFontSizeMin()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextfontsizemin)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -235,7 +235,7 @@ The maximum font size for the text frame. Does not work if there is a set font s
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetTextFontSizeMax()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextfontsizemax)
+- [SetTextFontSizeMax()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextfontsizemax)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -259,7 +259,7 @@ The font color for the text frame.
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetTextColor()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextcolor)
+- [SetTextColor()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextcolor)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -285,7 +285,7 @@ The status of the text outline for the text frame, where `true` means the outlin
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetTextOutline()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextoutline)
+- [SetTextOutline()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextoutline)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -311,7 +311,7 @@ The status of the text shadow for the text frame, where `true` means the shadow 
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetTextShadow()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextshadow)
+- [SetTextShadow()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextshadow)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -339,7 +339,7 @@ The status of the text wrapping for the text frame, where `true` means the wrapp
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetTextOutline()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextoutline)
+- [SetTextOutline()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextoutline)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -365,7 +365,7 @@ The status of the text RTL support (right to left text) for the text frame, wher
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetTextRtlSupport()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextrtlsupport)
+- [SetTextRtlSupport()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextrtlsupport)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -396,7 +396,7 @@ start, end, top, bottom, (top|bottom)-(start|end)
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetTextAlignment()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextalignment)
+- [SetTextAlignment()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextalignment)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -424,7 +424,7 @@ The status of the text overflow for the text frame, where `true` means the text 
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetTextRtlSupport()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextrtlsupport)
+- [SetTextRtlSupport()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextrtlsupport)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -450,7 +450,7 @@ The status of the frame outline for the text frame, where `true` means the outli
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetTextOutlineOutside()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextoutlineoutside)
+- [SetTextOutlineOutside()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextoutlineoutside)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -474,7 +474,7 @@ The text outline color for the text frame.
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetTextOutlineColor()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextoutlinecolor)
+- [SetTextOutlineColor()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextoutlinecolor)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -498,7 +498,7 @@ The text outline width for the text frame, scaled from 0-1. A value of -1 will d
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetTextOutlineWidth()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextoutlinewidth)
+- [SetTextOutlineWidth()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextoutlinewidth)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -522,7 +522,7 @@ The text outline softness for the text frame, scaled from 0-1.
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetTextOutlineSoftness()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextoutlinesoftness)
+- [SetTextOutlineSoftness()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextoutlinesoftness)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -546,7 +546,7 @@ The text shadow width for the text frame, scaled from 0-1. A value of -1 will re
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetTextShadowWidth()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextshadowwidth)
+- [SetTextShadowWidth()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextshadowwidth)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -570,7 +570,7 @@ The text shadow softness for the text frame, scaled from 0-1.
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetTextShadowSoftness()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextshadowsoftness)
+- [SetTextShadowSoftness()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextshadowsoftness)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -594,7 +594,7 @@ The text shadow color for the text frame.
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetTextShadowColor()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextshadowcolor)
+- [SetTextShadowColor()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextshadowcolor)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -618,7 +618,7 @@ The text shadow direction for the text frame. The coordinate's direction is base
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetTextShadowDirection()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextshadowdirection)
+- [SetTextShadowDirection()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextshadowdirection)
 [](extra-section-end)
 
 [](manual-wiki-end)

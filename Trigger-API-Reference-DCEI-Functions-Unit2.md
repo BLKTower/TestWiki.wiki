@@ -1,9 +1,15 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
 - [Trigger API Reference\DCEI Functions\Unit (3/3)](#trigger-api-referencedcei-functionsunit-33)
+  * [object GetWaypointPaths(bool includeRallyDisabledLanes)](#object-getwaypointpathsbool-includerallydisabledlanes)
+  * [Float2 GetWaypointPathStartPosition(string name, float dispersal)](#float2-getwaypointpathstartpositionstring-name-float-dispersal)
+  * [void FollowUnit(unit unit, unit targetUnit, float offsetX, float offsetY, float distanceMax)](#void-followunitunit-unit-unit-targetunit-float-offsetx-float-offsety-float-distancemax)
   * [void ClearFollowUnit(unit unit)](#void-clearfollowunitunit-unit)
+  * [void SelectUnit(unit unit)](#void-selectunitunit-unit)
   * [void SelectUnitSync(unit unit)](#void-selectunitsyncunit-unit)
+  * [void DeselectUnit(unit unit)](#void-deselectunitunit-unit)
   * [void DeselectUnitSync(unit unit)](#void-deselectunitsyncunit-unit)
   * [unit FindUnit(string name)](#unit-findunitstring-name)
   * [object FindUnitsByPlayerId(int playerId)](#object-findunitsbyplayeridint-playerid)
@@ -11,17 +17,113 @@
   * [object FindUnits(string name)](#object-findunitsstring-name)
   * [unit FindUnitAtPosition(string name, float x, float z)](#unit-findunitatpositionstring-name-float-x-float-z)
   * [bool IsUnitSelected(unit unit)](#bool-isunitselectedunit-unit)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [Trigger API Reference](https://github.com/BLKTower/TestWiki/wiki/Trigger-API-Reference)\\DCEI Functions\Unit (3/3)
+# [Trigger API Reference](Trigger-API-Reference)\\DCEI Functions\Unit (3/3) {Trigger-API-ReferenceDCEI-FunctionsUnit-33}
 
 [](overview-start)
 
 [](overview-end)
 
-## void ClearFollowUnit(unit unit)
+## object GetWaypointPaths(bool includeRallyDisabledLanes) {object-GetWaypointPathsbool-includeRallyDisabledLanes}
+```cs
+object GetWaypointPaths(bool includeRallyDisabledLanes)
+```
+#### Description
+[](description-start)
+
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+```lua
+
+```
+[](example-usage-end)
+
+[](extra-section-start)
+#### Related
+- [GetUnitWaypointNodeIndex()](#getunitwaypointnodeindex)
+- [ApplyWaypoint()](#applywaypoint)
+- [GetWaypointPathStartPosition()](#getwaypointpathstartposition)
+[](extra-section-end)
+
+## Float2 GetWaypointPathStartPosition(string name, float dispersal) {Float2-GetWaypointPathStartPositionstring-name-float-dispersal}
+```cs
+Float2 GetWaypointPathStartPosition(string name, float dispersal)
+```
+#### Description
+[](description-start)
+
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+```lua
+
+```
+[](example-usage-end)
+
+[](extra-section-start)
+#### Related
+- [GetUnitWaypointNodeIndex()](#getunitwaypointnodeindex)
+- [ApplyWaypoint()](#applywaypoint)
+- [GetWaypointPaths()](#getwaypointpaths)
+[](extra-section-end)
+
+## void FollowUnit(unit unit, unit targetUnit, float offsetX, float offsetY, float distanceMax) {void-FollowUnitunit-unit-unit-targetUnit-float-offsetX-float-offsetY-float-distanceMax}
+```cs
+void FollowUnit(unit unit, unit targetUnit, float offsetX, float offsetY, float distanceMax)
+```
+#### Description
+[](description-start)
+Commands a unit to follow another unit.
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+- *unit* `unit` the unit to command.
+- *unit* `targetUnit` the unit to follow.
+- *float* `offsetX` 
+- *float* `offsetY` 
+- *float* `distanceMax` if the distance between the units becomes larger than this, the follower unit will move towards the target unit.
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+```lua
+local team_id = 1
+local player_id = 1
+local unit_type = "Standard MeleeUnit"
+local x, y = 16, 16
+local target = DCEI.CreateUnit(team_id, player_id, unit_type, x, y)
+local unit = DCEI.CreateUnit(team_id, player_id, unit_type, x, y)
+
+DCEI.FollowUnit(unit, target, 1.0, 1.0, 2.0)
+
+DCEI.Move(target, 10, 10)
+```
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void ClearFollowUnit(unit unit) {void-ClearFollowUnitunit-unit}
 ```cs
 void ClearFollowUnit(unit unit)
 ```
@@ -59,10 +161,35 @@ end, 2.0, false, true)
 
 [](extra-section-end)
 
-## void SelectUnitSync(unit unit)
+## void SelectUnit(unit unit) {void-SelectUnitunit-unit}
+```cs
+void SelectUnit(unit unit)
+```
+#### Description
+[](description-start)
+
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void SelectUnitSync(unit unit) {void-SelectUnitSyncunit-unit}
 ```cs
 void SelectUnitSync(unit unit)
 ```
+**:warning:Warning:warning::** This api was deprecated at 7/19/2022, and will be removed after 90 days.
+
 #### Description
 [](description-start)
 Selects a unit for the player.
@@ -106,10 +233,35 @@ end
 - [IsUnitSelected()](#isunitselected)
 [](extra-section-end)
 
-## void DeselectUnitSync(unit unit)
+## void DeselectUnit(unit unit) {void-DeselectUnitunit-unit}
+```cs
+void DeselectUnit(unit unit)
+```
+#### Description
+[](description-start)
+
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void DeselectUnitSync(unit unit) {void-DeselectUnitSyncunit-unit}
 ```cs
 void DeselectUnitSync(unit unit)
 ```
+**:warning:Warning:warning::** This api was deprecated at 7/19/2022, and will be removed after 90 days.
+
 #### Description
 [](description-start)
 Deselects a unit.
@@ -153,7 +305,7 @@ end
 - [IsUnitSelected()](#isunitselected)
 [](extra-section-end)
 
-## unit FindUnit(string name)
+## unit FindUnit(string name) {unit-FindUnitstring-name}
 ```cs
 unit FindUnit(string name)
 ```
@@ -198,7 +350,7 @@ DCEI.LogMessage(DCEI.UnitName(test_subject) .. " owned by player " .. DCEI.UnitP
 - [FindUnitAtPosition()](#findunitatposition)
 [](extra-section-end)
 
-## object FindUnitsByPlayerId(int playerId)
+## object FindUnitsByPlayerId(int playerId) {object-FindUnitsByPlayerIdint-playerId}
 ```cs
 object FindUnitsByPlayerId(int playerId)
 ```
@@ -240,7 +392,7 @@ end
 - [FindUnitAtPosition()](#findunitatposition)
 [](extra-section-end)
 
-## object FindUnitsByTeamId(int teamId)
+## object FindUnitsByTeamId(int teamId) {object-FindUnitsByTeamIdint-teamId}
 ```cs
 object FindUnitsByTeamId(int teamId)
 ```
@@ -282,7 +434,7 @@ end
 - [FindUnitAtPosition()](#findunitatposition)
 [](extra-section-end)
 
-## object FindUnits(string name)
+## object FindUnits(string name) {object-FindUnitsstring-name}
 ```cs
 object FindUnits(string name)
 ```
@@ -324,7 +476,7 @@ end
 - [FindUnitAtPosition()](#findunitatposition)
 [](extra-section-end)
 
-## unit FindUnitAtPosition(string name, float x, float z)
+## unit FindUnitAtPosition(string name, float x, float z) {unit-FindUnitAtPositionstring-name-float-x-float-z}
 ```cs
 unit FindUnitAtPosition(string name, float x, float z)
 ```
@@ -371,7 +523,7 @@ DCEI.LogMessage(DCEI.UnitName(test_subject) .. " owned by player " .. DCEI.UnitP
 - [FindUnits()](#findunits)
 [](extra-section-end)
 
-## bool IsUnitSelected(unit unit)
+## bool IsUnitSelected(unit unit) {bool-IsUnitSelectedunit-unit}
 ```cs
 bool IsUnitSelected(unit unit)
 ```

@@ -6,11 +6,11 @@
 
 ***
 
-# [Ui XML Reference](https://github.com/funovus/editor-wiki/wiki/Ui-XML)\\Highlight
+# [Ui XML Reference](Ui-XML)\\Highlight
 
 [](overview-start)
 
-A frame that has a rectangle particle animation. The particle animation can be colored by setting the [background image color](https://github.com/funovus/editor-wiki/wiki/Ui-XML-CommonAttributes#backgroundimagecolor).
+A frame that has a rectangle particle animation. The particle animation can be colored by setting the [background image color](Ui-XML-CommonAttributes#backgroundimagecolor).
 
 #### Example Usage
 [](example-usage-start)
@@ -25,7 +25,7 @@ Highlight animation from the above example usage:
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [NewHighlight()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhighlight)
+- [NewHighlight()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhighlight)
 [](extra-section-end)
 
 [](overview-end)

@@ -1,29 +1,32 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
 - [Data\Effect\Morph Troop](#dataeffectmorph-troop)
   * [Target Unit](#target-unit)
   * [Parameters](#parameters)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [](dcei.engine.proto.Effect.morph_troop)**[Data](https://github.com/funovus/editor-wiki/wiki/Data)\\[Effect](https://github.com/funovus/editor-wiki/wiki/Data-Effect)\Morph Troop**
+# [](dcei.engine.proto.Effect.morph_troop)**[Data](Data)\\[Effect](Data-Effect)\Morph Troop** {DataDataEffectData-EffectMorph-Troop}
 Similar to Morph effect but retains unit parent-child relationship.
 
 [](manual-wiki-start)
 
 [](manual-wiki-end)
 
-## [](dcei.engine.proto.EffectMorphTroop.target_unit)**Target Unit**
+## [](dcei.engine.proto.EffectMorphTroop.target_unit)**Target Unit**  {Target-Unit}
 The type of unit to morph into.
 
 [](manual-wiki-start)
 
 [](manual-wiki-end)
 
-## [](dcei.engine.proto.EffectMorphTroop.parameters)**Parameters**
-[](dcei.engine.proto.MorphParameters)**MessageType: [MorphParameters](https://github.com/funovus/editor-wiki/wiki/GenericMessage#morphparameters)**
+## [](dcei.engine.proto.EffectMorphTroop.parameters)**Parameters**  {Parameters}
+[](dcei.engine.proto.MorphParameters)**MessageType: [MorphParameters](GenericMessage#morphparameters)**
 
 
 [](manual-wiki-start)

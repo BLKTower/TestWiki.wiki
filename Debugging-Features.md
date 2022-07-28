@@ -37,7 +37,7 @@ The most useful of these settings is the "Selected Unit Info" setting, which giv
 
 
 ### Text Commands
-Using the "Is Dev" setting also allows you to send text commands by pressing "Enter" in the Play Window. These commands can trigger events via [DCEI.TriggerAdddTextCommandEvent()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Events-Input#triggeraddtextcommandevent).
+Using the "Is Dev" setting also allows you to send text commands by pressing "Enter" in the Play Window. These commands can trigger events via [DCEI.TriggerAdddTextCommandEvent()](Trigger-API-Reference-DCEI-Events-Input#triggeraddtextcommandevent).
 
 ## Trigger Debugging
 
@@ -76,7 +76,7 @@ Press F6 in the play window to dump a log file (search for "Trigger profiling" i
 ## Data Debugging
 
 ### Debug Draw
-For effects, the easiest way to debug complicated effect trees is to use area searches with [Debug Draw](https://github.com/crunchystudio/editor-wiki/wiki/Data-Effect-Area-Search#debug-draw) enabled.
+For effects, the easiest way to debug complicated effect trees is to use area searches with [Debug Draw](Data-Effect-Area-Search#debug-draw) enabled.
 
 ### Actor Logging
-For actors, you can use the [Log action](https://github.com/crunchystudio/editor-wiki/wiki/Data-ActorEvent#log) to print messages to the Player Logs Window, similar to trigger debugging.
+For actors, you can use the [Log action](Data-ActorEvent#log) to print messages to the Player Logs Window, similar to trigger debugging.

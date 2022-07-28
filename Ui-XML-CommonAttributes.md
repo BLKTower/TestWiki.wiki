@@ -61,7 +61,7 @@
 
 ***
 
-# [Ui XML Reference](https://github.com/funovus/editor-wiki/wiki/Ui-XML)\\CommonAttributes
+# [Ui XML Reference](Ui-XML)\\CommonAttributes
 
 [](overview-start)
 
@@ -80,7 +80,7 @@ Attributes commonly available to most custom UI frames created in XML.
 [](description-start)
 Used to enable data binding of other XML attributes (where supported) by adding xmlns:bind="https://platform.wildsky.dev/xml/ui/bind" to the top level frame of a UI element. Attribute binding can be used to bind constants or state variables to XML attributes that update automatically on state change.
 
-Attributes marked with **Supports data binding** indicate that the attribute can be bound to states, with some frames having unique bindings such as [buttons' onClick](https://github.com/funovus/editor-wiki/wiki/Ui-XML-Button#bindonclick).
+Attributes marked with **Supports data binding** indicate that the attribute can be bound to states, with some frames having unique bindings such as [buttons' onClick](Ui-XML-Button#bindonclick).
 [](description-end)
 
 #### Example Usage
@@ -98,7 +98,7 @@ Attributes marked with **Supports data binding** indicate that the attribute can
 ```
 State variables can be declared using XML tag "State" and assgined an initial value (right now only boolean/number/string types are supported). To bind attributes to state variables, first add a declaration for the "bind" XML namespace to the outer most XML tag and then use "bind:xxx" attributes to bind attributes to a Lua expression. In the lua expression you can reference the current UI state variables through a Lua table named "state".
 
-To access UI state variables in trigger, use [GetXmlUiState()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#getxmluistate). E.g.:
+To access UI state variables in trigger, use [GetXmlUiState()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#getxmluistate). E.g.:
 ```lua
 local state = DCEI.GetXmlUiState(ui)
 state.red = true
@@ -135,7 +135,7 @@ The ID of the UI frame.
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [FindXmlUiById()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#findxmluibyid)
+- [FindXmlUiById()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#findxmluibyid)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -161,8 +161,8 @@ The active status of the UI frame, where `true` is active and `false` is inactiv
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [IsActive()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#isactive)
-- [SetActive()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#setactive)
+- [IsActive()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#isactive)
+- [SetActive()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#setactive)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -188,8 +188,8 @@ The width of the UI frame.
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [GetFrameWidth()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#getframewidth)
-- [SetSize()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setsize)
+- [GetFrameWidth()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#getframewidth)
+- [SetSize()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setsize)
 
 #### Related UI XML Properties:
 - [matchParentWidth](#matchparentwidth)
@@ -218,8 +218,8 @@ The height of the UI frame.
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [GetFrameHeight()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#getframeheight)
-- [SetSize()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setsize)
+- [GetFrameHeight()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#getframeheight)
+- [SetSize()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setsize)
 
 #### Related UI XML Properties:
 - [matchParentHeight](#matchparentheight)
@@ -248,7 +248,7 @@ The minimum width of the UI frame.
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetMinSize()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setminsize)
+- [SetMinSize()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setminsize)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -276,7 +276,7 @@ The maximum width of the UI frame.
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetMaxSize()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setmaxsize)
+- [SetMaxSize()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setmaxsize)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -302,7 +302,7 @@ The minimum height of the UI frame.
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetMinSize()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setminsize)
+- [SetMinSize()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setminsize)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -330,7 +330,7 @@ The maximum height of the UI frame.
 
 [](extra-section-start)
 Related Trigger Function(s):
-- [SetMaxSize()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setmaxsize)
+- [SetMaxSize()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setmaxsize)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -356,7 +356,7 @@ The background image of the UI frame. This background image can be tinted by [ba
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetBackgroundImage()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimage)
+- [SetBackgroundImage()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimage)
 
 #### Related UI XML Properties:
 - [backgroundImageExpression](#backgroundimageexpression)
@@ -389,7 +389,7 @@ The padding of the UI frame.
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetPadding()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setpadding)
+- [SetPadding()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setpadding)
 
 #### Related UI XML Properties:
 - [paddingLeft](#paddingleft)
@@ -423,7 +423,7 @@ Note that setting left/right alignment won't work for frames that have their hor
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetLeftAlignmentInParent()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setleftalignmentinparent)
+- [SetLeftAlignmentInParent()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setleftalignmentinparent)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -451,7 +451,7 @@ Note that setting left/right alignment won't work for frames that have their hor
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetRightAlignmentInParent()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setrightalignmentinparent)
+- [SetRightAlignmentInParent()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setrightalignmentinparent)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -479,7 +479,7 @@ Note that setting top/bottom alignment won't work for frames that have their ver
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetTopAlignmentInParent()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#settopalignmentinparent)
+- [SetTopAlignmentInParent()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#settopalignmentinparent)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -507,7 +507,7 @@ Note that setting top/bottom alignment won't work for frames that have their ver
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetBottomAlignmentInParent()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbottomalignmentinparent)
+- [SetBottomAlignmentInParent()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbottomalignmentinparent)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -533,7 +533,7 @@ The center alignment status of the UI frame in its parent, where `true` is cente
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetCenterAlignmentInParent()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setcenteralignmentinparent)
+- [SetCenterAlignmentInParent()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setcenteralignmentinparent)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -559,7 +559,7 @@ The horizontal offset of the UI frame in its parent.
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetHorizontalOffsetInParent](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#sethorizontaloffsetinparent)
+- [SetHorizontalOffsetInParent](Trigger-API-Reference-DCEI-Functions-Custom-UI2#sethorizontaloffsetinparent)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -585,7 +585,7 @@ The vertical offset of the UI frame in its parent.
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetVerticalOffsetInParent](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setverticaloffsetinparent)
+- [SetVerticalOffsetInParent](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setverticaloffsetinparent)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -611,7 +611,7 @@ The horizontal flip status of the UI frame, where `true` is flipped and `false` 
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [FlipHorizontal()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#fliphorizontal)
+- [FlipHorizontal()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#fliphorizontal)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -637,7 +637,7 @@ The vertical flip status of the UI frame, where `true` is flipped and `false` is
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [FlipVertical()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#flipvertical)
+- [FlipVertical()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#flipvertical)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -665,7 +665,7 @@ The match parent height status of the UI frame, where `true` is matching and `fa
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetMatchParent()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setmatchparent)
+- [SetMatchParent()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setmatchparent)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -693,7 +693,7 @@ The match parent width status of the UI frame, where `true` is matching and `fal
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetMatchParent()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setmatchparent)
+- [SetMatchParent()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setmatchparent)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -722,7 +722,7 @@ The left padding of the UI frame.
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetPaddingLeft()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setpaddingleft)
+- [SetPaddingLeft()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setpaddingleft)
 
 #### Related UI XML Properties:
 - [padding](#padding)
@@ -754,7 +754,7 @@ The right padding of the UI frame.
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetPaddingRight()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setpaddingright)
+- [SetPaddingRight()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setpaddingright)
 
 #### Related UI XML Properties:
 - [padding](#padding)
@@ -786,7 +786,7 @@ The top padding of the UI frame.
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetPaddingTop()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setpaddingtop)
+- [SetPaddingTop()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setpaddingtop)
 
 #### Related UI XML Properties:
 - [padding](#padding)
@@ -818,7 +818,7 @@ The bottom padding of the UI frame.
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetPaddingBottom()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setpaddingbottom)
+- [SetPaddingBottom()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setpaddingbottom)
 
 #### Related UI XML Properties:
 - [padding](#padding)
@@ -835,7 +835,7 @@ The bottom padding of the UI frame.
 
 #### Description
 [](description-start)
-The spacing of the UI frame's child elements. This function affects frames that automatically position their children, such as stacks or scrolls. For scrolls, this function should be called on the content frame returned by [GetScrollContent()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#getscrollcontent).
+The spacing of the UI frame's child elements. This function affects frames that automatically position their children, such as stacks or scrolls. For scrolls, this function should be called on the content frame returned by [GetScrollContent()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#getscrollcontent).
 [](description-end)
 
 #### Example Usage
@@ -850,7 +850,7 @@ The spacing of the UI frame's child elements. This function affects frames that 
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetSpacing()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setspacing)
+- [SetSpacing()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setspacing)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -878,7 +878,7 @@ The left alignment status for the UI frame's contents, where `true` is left-alig
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetLeftAlignment()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setleftalignment)
+- [SetLeftAlignment()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setleftalignment)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -906,7 +906,7 @@ The right alignment status for the UI frame's contents, where `true` is right-al
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetRightAlignment()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setrightalignment)
+- [SetRightAlignment()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setrightalignment)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -934,7 +934,7 @@ The top alignment status for the UI frame's contents, where `true` is top-aligne
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetTopAlignment()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#settopalignment)
+- [SetTopAlignment()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#settopalignment)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -962,7 +962,7 @@ The bottom alignment status for the UI frame's contents, where `true` is bottom-
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetBottomAlignment()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbottomalignment)
+- [SetBottomAlignment()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbottomalignment)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -990,7 +990,7 @@ The center alignment status for the UI frame's contents, where `true` is center-
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetCenterAlignment()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setcenteralignment)
+- [SetCenterAlignment()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setcenteralignment)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -1016,8 +1016,8 @@ The alpha value for the UI frame. This controls the transparency of the frame, a
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetFrameAlpha()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#setframealpha)
-- [AnimateAlpha()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#animatealpha)
+- [SetFrameAlpha()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#setframealpha)
+- [AnimateAlpha()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#animatealpha)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -1043,7 +1043,7 @@ This ratio determines the size of the frame based on the size of its background 
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [UseImageSizeRatio()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#useimagesizeratio)
+- [UseImageSizeRatio()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#useimagesizeratio)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -1069,7 +1069,7 @@ The image size ratio for the UI frame. Functionally identical to [useImageSizeRa
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [UseImageSizeRatio()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#useimagesizeratio)
+- [UseImageSizeRatio()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#useimagesizeratio)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -1083,7 +1083,7 @@ The image size ratio for the UI frame. Functionally identical to [useImageSizeRa
 
 #### Description
 [](description-start)
-The background image expression for the UI frame. Expressions use data bound by [BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata).
+The background image expression for the UI frame. Expressions use data bound by [BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata).
 [](description-end)
 
 #### Example Usage
@@ -1091,7 +1091,7 @@ The background image expression for the UI frame. Expressions use data bound by 
 ```xml
 <Frame backgroundImageExpression="data.image" useImageSizeRatio="1" />
 ```
-Where "data.image" is [data bound](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) in lua:
+Where "data.image" is [data bound](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) in lua:
 ```lua
 local data = {image = "cart"}
 DCEI.BindData("data", data)
@@ -1100,8 +1100,8 @@ DCEI.BindData("data", data)
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetBackgroundImageExpression()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimageexpression)
-- [BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata)
+- [SetBackgroundImageExpression()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimageexpression)
+- [BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata)
 
 #### Related UI XML Properties:
 - [backgroundImage](#backgroundimage)
@@ -1130,8 +1130,8 @@ The background image fill amount for the UI frame, from 0-1.
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetBackgroundImageFillAmount()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillamount)
-- [GetBackgroundImageFillAmount()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#getbackgroundimagefillamount)
+- [SetBackgroundImageFillAmount()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillamount)
+- [GetBackgroundImageFillAmount()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#getbackgroundimagefillamount)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -1163,7 +1163,7 @@ Horizontal fill origin right:
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetBackgroundImageFillHorizontal()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillhorizontal)
+- [SetBackgroundImageFillHorizontal()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillhorizontal)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -1195,7 +1195,7 @@ Vertical fill origin top:
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetBackgroundImageFillVertical()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillvertical)
+- [SetBackgroundImageFillVertical()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillvertical)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -1233,7 +1233,7 @@ Radial fill origin left:
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetBackgroundImageFillRadial()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillradial)
+- [SetBackgroundImageFillRadial()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillradial)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -1287,7 +1287,7 @@ Radial fill origin left:
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetBackgroundImageFillOrigin()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillorigin)
+- [SetBackgroundImageFillOrigin()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillorigin)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -1301,7 +1301,7 @@ Radial fill origin left:
 
 #### Description
 [](description-start)
-The background image fill amount expression for the UI frame. Expressions use data bound by [BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata).
+The background image fill amount expression for the UI frame. Expressions use data bound by [BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata).
 [](description-end)
 
 #### Example Usage
@@ -1309,7 +1309,7 @@ The background image fill amount expression for the UI frame. Expressions use da
 ```xml
 <Frame backgroundImage="cart" backgroundImageFillAmountExpression="data.fill" useImageSizeRatio="1" />
 ```
-Where "data.fill" is [data bound](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) in lua:
+Where "data.fill" is [data bound](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) in lua:
 ```lua
 local data = {fill = 0.5}
 DCEI.BindData("data", data)
@@ -1318,8 +1318,8 @@ DCEI.BindData("data", data)
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetBackgroundImageFillAmountExpression()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillamountexpression)
-- [BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata)
+- [SetBackgroundImageFillAmountExpression()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillamountexpression)
+- [BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -1345,7 +1345,7 @@ The background image tiling status for the UI frame. By default this is true for
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetBackgroundImageTiled()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagetiled)
+- [SetBackgroundImageTiled()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagetiled)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -1394,7 +1394,7 @@ On the left, the cart image only displays the bottom right corner as that is all
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetPixelsPerUnitMultiplier()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setpixelsperunitmultiplier)
+- [SetPixelsPerUnitMultiplier()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setpixelsperunitmultiplier)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -1408,7 +1408,7 @@ On the left, the cart image only displays the bottom right corner as that is all
 
 #### Description
 [](description-start)
-The width expression for the UI frame. Expressions use data bound by [BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata).
+The width expression for the UI frame. Expressions use data bound by [BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata).
 [](description-end)
 
 #### Example Usage
@@ -1416,7 +1416,7 @@ The width expression for the UI frame. Expressions use data bound by [BindData()
 ```xml
 <Frame backgroundImage="cart" width="data.width" height="data.height" />
 ```
-Where "data.width" is [data bound](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) in lua:
+Where "data.width" is [data bound](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) in lua:
 ```lua
 local data = {width = 100, height = 100}
 DCEI.BindData("data", data)
@@ -1425,8 +1425,8 @@ DCEI.BindData("data", data)
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetWidthExpression()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setwidthexpression)
-- [BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata)
+- [SetWidthExpression()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setwidthexpression)
+- [BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -1440,7 +1440,7 @@ DCEI.BindData("data", data)
 
 #### Description
 [](description-start)
-The height expression for the UI frame. Expressions use data bound by [BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata).
+The height expression for the UI frame. Expressions use data bound by [BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata).
 [](description-end)
 
 #### Example Usage
@@ -1448,7 +1448,7 @@ The height expression for the UI frame. Expressions use data bound by [BindData(
 ```xml
 <Frame backgroundImage="cart" width="data.width" height="data.height" />
 ```
-Where "data.height" is [data bound](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) in lua:
+Where "data.height" is [data bound](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) in lua:
 ```lua
 local data = {width = 100, height = 100}
 DCEI.BindData("data", data)
@@ -1457,8 +1457,8 @@ DCEI.BindData("data", data)
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetHeightExpression()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setheightexpression)
-- [BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata)
+- [SetHeightExpression()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setheightexpression)
+- [BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -1482,7 +1482,7 @@ The background image color or tint for the UI frame, using RGBA values (valid va
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetBackgroundImageColor()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagecolor)
+- [SetBackgroundImageColor()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagecolor)
 
 #### Related UI XML Properties:
 - [backgroundImage](#backgroundimage)
@@ -1497,7 +1497,7 @@ The background image color or tint for the UI frame, using RGBA values (valid va
 
 #### Description
 [](description-start)
-The background image color's R value expression for the UI frame. Expressions use data bound by [BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata).
+The background image color's R value expression for the UI frame. Expressions use data bound by [BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata).
 [](description-end)
 
 #### Example Usage
@@ -1505,7 +1505,7 @@ The background image color's R value expression for the UI frame. Expressions us
 ```xml
 <Frame backgroundImage="cart" backgroundImageColorExpressionR="data.R" backgroundImageColorExpressionG="data.G" backgroundImageColorExpressionB="data.B" backgroundImageColorExpressionA="data.A" useImageSizeRatio="1" />
 ```
-Where "data.R", "data.G", "data.B", and "data.A" are [data bound](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) in lua:
+Where "data.R", "data.G", "data.B", and "data.A" are [data bound](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) in lua:
 ```lua
 local data = {R = 1, G = 1, B = 1, A = 1}
 DCEI.BindData("data", data)
@@ -1514,8 +1514,8 @@ DCEI.BindData("data", data)
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetBackgroundImageColorExpression()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagecolorexpression)
-- [BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata)
+- [SetBackgroundImageColorExpression()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagecolorexpression)
+- [BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -1527,7 +1527,7 @@ DCEI.BindData("data", data)
 
 #### Description
 [](description-start)
-The background image color's G value expression for the UI frame. Expressions use data bound by [BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata).
+The background image color's G value expression for the UI frame. Expressions use data bound by [BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata).
 [](description-end)
 
 #### Example Usage
@@ -1535,7 +1535,7 @@ The background image color's G value expression for the UI frame. Expressions us
 ```xml
 <Frame backgroundImage="cart" backgroundImageColorExpressionR="data.R" backgroundImageColorExpressionG="data.G" backgroundImageColorExpressionB="data.B" backgroundImageColorExpressionA="data.A" useImageSizeRatio="1" />
 ```
-Where "data.R", "data.G", "data.B", and "data.A" are [data bound](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) in lua:
+Where "data.R", "data.G", "data.B", and "data.A" are [data bound](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) in lua:
 ```lua
 local data = {R = 1, G = 1, B = 1, A = 1}
 DCEI.BindData("data", data)
@@ -1544,8 +1544,8 @@ DCEI.BindData("data", data)
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetBackgroundImageColorExpression()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagecolorexpression)
-- [BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata)
+- [SetBackgroundImageColorExpression()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagecolorexpression)
+- [BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -1557,7 +1557,7 @@ DCEI.BindData("data", data)
 
 #### Description
 [](description-start)
-The background image color's B value expression for the UI frame. Expressions use data bound by [BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata).
+The background image color's B value expression for the UI frame. Expressions use data bound by [BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata).
 [](description-end)
 
 #### Example Usage
@@ -1565,7 +1565,7 @@ The background image color's B value expression for the UI frame. Expressions us
 ```xml
 <Frame backgroundImage="cart" backgroundImageColorExpressionR="data.R" backgroundImageColorExpressionG="data.G" backgroundImageColorExpressionB="data.B" backgroundImageColorExpressionA="data.A" useImageSizeRatio="1" />
 ```
-Where "data.R", "data.G", "data.B", and "data.A" are [data bound](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) in lua:
+Where "data.R", "data.G", "data.B", and "data.A" are [data bound](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) in lua:
 ```lua
 local data = {R = 1, G = 1, B = 1, A = 1}
 DCEI.BindData("data", data)
@@ -1574,8 +1574,8 @@ DCEI.BindData("data", data)
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetBackgroundImageColorExpression()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagecolorexpression)
-- [BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata)
+- [SetBackgroundImageColorExpression()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagecolorexpression)
+- [BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -1587,7 +1587,7 @@ DCEI.BindData("data", data)
 
 #### Description
 [](description-start)
-The background image color's A value expression for the UI frame. Expressions use data bound by [BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata).
+The background image color's A value expression for the UI frame. Expressions use data bound by [BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata).
 [](description-end)
 
 #### Example Usage
@@ -1595,7 +1595,7 @@ The background image color's A value expression for the UI frame. Expressions us
 ```xml
 <Frame backgroundImage="cart" backgroundImageColorExpressionR="data.R" backgroundImageColorExpressionG="data.G" backgroundImageColorExpressionB="data.B" backgroundImageColorExpressionA="data.A" useImageSizeRatio="1" />
 ```
-Where "data.R", "data.G", "data.B", and "data.A" are [data bound](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) in lua:
+Where "data.R", "data.G", "data.B", and "data.A" are [data bound](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) in lua:
 ```lua
 local data = {R = 1, G = 1, B = 1, A = 1}
 DCEI.BindData("data", data)
@@ -1604,8 +1604,8 @@ DCEI.BindData("data", data)
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetBackgroundImageColorExpression()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagecolorexpression)
-- [BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata)
+- [SetBackgroundImageColorExpression()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagecolorexpression)
+- [BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -1631,7 +1631,7 @@ The background image gray scale status for the UI frame, where `true` means the 
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetBackgroundImageGrayScale()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagegrayscale)
+- [SetBackgroundImageGrayScale()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagegrayscale)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -1657,7 +1657,7 @@ The tooltip text for the UI frame. Child frame tooltips will show over parent fr
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetTooltipText()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#settooltiptext)
+- [SetTooltipText()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#settooltiptext)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -1687,7 +1687,7 @@ The input blocking status for the UI frame, where `true` means input is being bl
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetBlockInput()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#setblockinput)
+- [SetBlockInput()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#setblockinput)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -1699,7 +1699,7 @@ The input blocking status for the UI frame, where `true` means input is being bl
 
 #### Description
 [](description-start)
-The [3D rotation](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3) for the UI frame.
+The [3D rotation](Trigger-API-Reference-DCEI-Types#float3) for the UI frame.
 [](description-end)
 
 #### Example Usage
@@ -1718,7 +1718,7 @@ To help visualize the rotation axis, the above example usage creates the followi
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetRotation3D()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#setrotation3d)
+- [SetRotation3D()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#setrotation3d)
 [](extra-section-end)
 
 [](manual-wiki-end)

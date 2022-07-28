@@ -98,7 +98,7 @@
 </details></td></tr></tbody></table>
 
 ***
-# [Trigger API Reference](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference)\\Core Functions
+# [Trigger API Reference](Trigger-API-Reference)\\Core Functions
 
 These functions are available from the built-in `core` trigger library and are implemented in Lua. These functions provide utility and shortcuts rather than strictly providing any new functionality.
 
@@ -170,7 +170,7 @@ DCEI.SetBackgroundImageColor(DCEI.GetUiRoot(), faded_black[1], faded_black[2], f
 CreateEffect( effect_name, x, y )
 ```
 
-Creates an [effect](https://github.com/crunchystudio/editor-wiki/wiki/Data-Effect) at a location. The effect will be executed as if by a neutral caster unit.
+Creates an [effect](Data-Effect) at a location. The effect will be executed as if by a neutral caster unit.
 
 #### Example Usage
 ```lua
@@ -226,7 +226,7 @@ SetGameSpeed( speed )
 
 Sets the game speed. Game speed is clamped between `0` and `3`. 
 
-This function uses a combination of [DCEI.SetUpdateFrequency()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Game#setupdatefrequency) and [DCEI.SetSpeedFactor()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Game#setspeedfactor) to achieve the specified speed in one handy function.
+This function uses a combination of [DCEI.SetUpdateFrequency()](Trigger-API-Reference-DCEI-Functions-Game#setupdatefrequency) and [DCEI.SetSpeedFactor()](Trigger-API-Reference-DCEI-Functions-Game#setspeedfactor) to achieve the specified speed in one handy function.
 
 #### Example Usage
 ```lua
@@ -267,7 +267,7 @@ core.ClearGameSpeed()
 HookupJoystick( unit )
 ```
 
-Hooks up a joystick to a unit and hides the joystick offscreen. This function is intended to quickly test unit movement and provides no customization options. To create your own joystick movement system, see the [Joystick Events](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Events-Input#triggeraddjoystickevent).
+Hooks up a joystick to a unit and hides the joystick offscreen. This function is intended to quickly test unit movement and provides no customization options. To create your own joystick movement system, see the [Joystick Events](Trigger-API-Reference-DCEI-Events-Input#triggeraddjoystickevent).
 
 #### Example Usage
 ```lua
@@ -742,7 +742,7 @@ DCEI.CreateUnitAsync(1, 1, unit_type, pos.x, pos.y)
 
 ## Timers
 
-Timers are useful for implementing various time-related gameplay functionality and using many timers is more performant than many [DCEI Timer Events](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Events-Timer).
+Timers are useful for implementing various time-related gameplay functionality and using many timers is more performant than many [DCEI Timer Events](Trigger-API-Reference-DCEI-Events-Timer).
 
 Creating a new timer by itself won't do anything, but they can be used in conjunction with the common [timer methods](#timer-methods) to accomplish things such as tracking how much time it takes for players to clear a level or to refresh a shop item in 20 minutes.
 
@@ -1153,7 +1153,7 @@ core.DamageUnit(unit, 5)
 GetUnitId( unit )
 ```
 
-Returns a unique unit id as a `string`, which is useful for [data binding](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI#bindunit). The returned id will never change and never be associated with another unit.
+Returns a unique unit id as a `string`, which is useful for [data binding](Trigger-API-Reference-DCEI-Functions-Custom-UI#bindunit). The returned id will never change and never be associated with another unit.
 
 #### Example Usage
 ```lua
@@ -1227,7 +1227,7 @@ core.MakeUnitFacePoint(unit, pos.x, pos.y, 0.5)
 SetBehaviorCount( unit, behavior, count )
 ```
 
-Sets the stack count of a [behavior](https://github.com/crunchystudio/editor-wiki/wiki/Data-Behavior) on the `unit`.
+Sets the stack count of a [behavior](Data-Behavior) on the `unit`.
 
 #### Example Usage
 ```lua
@@ -1254,7 +1254,7 @@ SendActorMessage( unit, action, ... )
 
 Sends an actor message to the specified unit. This function a variable number of arguments depending on the parameter of the actor message. Available actions and their parameters are listed in [supported actions](#supported-actions) below. Note that the parameters are listed **in order**.
 
-See [actor actions](https://github.com/crunchystudio/editor-wiki/wiki/Data-ActorEvent#actions) for details of each actor action.
+See [actor actions](Data-ActorEvent#actions) for details of each actor action.
 
 #### Supported Actions
 - **create**
@@ -1324,7 +1324,7 @@ core.AddToTableValue(fruits, "bananas", 4)
 AddToProtectedValue( key, amount )
 ```
 
-Adds the `amount` to the [protected value](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-General#getprotectedvalue) for the given `key`. Negative values are accepted. If the key doesn't exist, a new protected value will be created with the `amount` (though you will get a log error for attempting to read a non-existent key). Note that it is good practice to initialize protected value keys on map start.
+Adds the `amount` to the [protected value](Trigger-API-Reference-DCEI-Functions-General#getprotectedvalue) for the given `key`. Negative values are accepted. If the key doesn't exist, a new protected value will be created with the `amount` (though you will get a log error for attempting to read a non-existent key). Note that it is good practice to initialize protected value keys on map start.
 
 #### Example Usage
 ```lua
@@ -1391,7 +1391,7 @@ DCEI.LogMessage(print)
 LogDump( object )
 ```
 
-Logs the result of [Dump](#dump) with [DCEI.LogMessage()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Log#logmessage).
+Logs the result of [Dump](#dump) with [DCEI.LogMessage()](Trigger-API-Reference-DCEI-Functions-Log#logmessage).
 
 #### Example Usage
 ```lua
@@ -1405,7 +1405,7 @@ core.LogDump(array)
 LogDumpSimple( object )
 ```
 
-Logs the result of [DumpSimple](#dumpsimple) with [DCEI.LogMessage()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Log#logmessage).
+Logs the result of [DumpSimple](#dumpsimple) with [DCEI.LogMessage()](Trigger-API-Reference-DCEI-Functions-Log#logmessage).
 
 #### Example Usage
 ```lua

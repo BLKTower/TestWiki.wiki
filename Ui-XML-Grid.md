@@ -8,11 +8,11 @@
 
 ***
 
-# [Ui XML Reference](https://github.com/funovus/editor-wiki/wiki/Ui-XML)\\Grid
+# [Ui XML Reference](Ui-XML)\\Grid
 
 [](overview-start)
 
-Layout children frames in a grid automatically, based on the given cell width, cell height, frame width, and frame height. Grids require a [cellWidth](#cellwidth) and [cellHeight](#cellheight) to be set. By default, this frame type attempts to fill its parent size unless given explicit dimensions. When setting up a grid with [padding](https://github.com/funovus/editor-wiki/wiki/Ui-XML-CommonAttributes#padding) and [spacing](https://github.com/funovus/editor-wiki/wiki/Ui-XML-CommonAttributes#spacing), make sure to account for the added width/height when setting the grid's width/height.
+Layout children frames in a grid automatically, based on the given cell width, cell height, frame width, and frame height. Grids require a [cellWidth](#cellwidth) and [cellHeight](#cellheight) to be set. By default, this frame type attempts to fill its parent size unless given explicit dimensions. When setting up a grid with [padding](Ui-XML-CommonAttributes#padding) and [spacing](Ui-XML-CommonAttributes#spacing), make sure to account for the added width/height when setting the grid's width/height.
 
 
 
@@ -33,10 +33,10 @@ This XML produces the following UI:
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [NewGrid()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newgrid)
+- [NewGrid()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newgrid)
 
 #### Related UI XML Properties:
-- [spacing](https://github.com/funovus/editor-wiki/wiki/Ui-XML-CommonAttributes#spacing)
+- [spacing](Ui-XML-CommonAttributes#spacing)
 [](extra-section-end)
 
 [](overview-end)
@@ -71,7 +71,7 @@ The grid cell width. This is the width of the automatically created cells in a g
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetGridCellWidth()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#setgridcellwidth)
+- [SetGridCellWidth()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#setgridcellwidth)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -104,7 +104,7 @@ The grid cell height. This is the height of the automatically created cells in a
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetGridCellHeight()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#setgridcellheight)
+- [SetGridCellHeight()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#setgridcellheight)
 [](extra-section-end)
 
 [](manual-wiki-end)

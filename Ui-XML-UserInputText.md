@@ -10,11 +10,11 @@
 
 ***
 
-# [Ui XML Reference](https://github.com/funovus/editor-wiki/wiki/Ui-XML)\\UserInputText
+# [Ui XML Reference](Ui-XML)\\UserInputText
 
 [](overview-start)
 
-A text frame with user input text. The key difference between this frame and a normal [text frame](https://github.com/funovus/editor-wiki/wiki/Ui-XML-Text) is how it is rendered. This frame renders text using the user's system font, meaning the text may be blurrier than the standard text frame. The intended use for this frame is to display text the user has typed themselves (such as entering their username). By default, this frame type attempts to fill its parent.
+A text frame with user input text. The key difference between this frame and a normal [text frame](Ui-XML-Text) is how it is rendered. This frame renders text using the user's system font, meaning the text may be blurrier than the standard text frame. The intended use for this frame is to display text the user has typed themselves (such as entering their username). By default, this frame type attempts to fill its parent.
 
 #### Example Usage
 [](example-usage-start)
@@ -28,7 +28,7 @@ This XML produces the following UI:
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [NewUserInputText()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newuserinputtext)
+- [NewUserInputText()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newuserinputtext)
 [](extra-section-end)
 
 [](overview-end)
@@ -56,7 +56,7 @@ The text in the user input text frame.
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetUserInputText()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setuserinputtext)
+- [SetUserInputText()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setuserinputtext)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -82,7 +82,7 @@ The font size in the user input text frame.
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetUserInputTextFontSize()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setuserinputtextfontsize)
+- [SetUserInputTextFontSize()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setuserinputtextfontsize)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -108,7 +108,7 @@ The status of the text wrapping in the user input text frame, where `true` means
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetUserInputTextWrapping()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setuserinputtextwrapping)
+- [SetUserInputTextWrapping()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setuserinputtextwrapping)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -132,7 +132,7 @@ The text color in the user input text frame.
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetUserInputTextColor()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setuserinputtextcolor)
+- [SetUserInputTextColor()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setuserinputtextcolor)
 [](extra-section-end)
 
 [](manual-wiki-end)

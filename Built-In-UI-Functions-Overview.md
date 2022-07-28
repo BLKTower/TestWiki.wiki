@@ -1,5 +1,5 @@
 ## Overview
-This page covers the editor's currently available built-in UI functions. These are hardcoded functions you may find useful for quick prototyping. For more advanced UI, you'll want to [build your own](https://github.com/crunchystudio/editor-wiki/wiki/Custom-UI-Overview).
+This page covers the editor's currently available built-in UI functions. These are hardcoded functions you may find useful for quick prototyping. For more advanced UI, you'll want to [build your own](Custom-UI-Overview).
 
 Download the example map [here](https://github.com/crunchystudio/editor-wiki/files/6601705/Example_BuiltInUI.zip).
 

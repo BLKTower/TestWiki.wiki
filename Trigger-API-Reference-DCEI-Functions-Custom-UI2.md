@@ -1,7 +1,10 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
-- [Trigger API Reference\DCEI Functions\Custom UI (3/7)](#trigger-api-referencedcei-functionscustom-ui-37)
+- [Trigger API Reference\DCEI Functions\Custom UI (3/8)](#trigger-api-referencedcei-functionscustom-ui-38)
+  * [float GetScrollFrameScrollPosition(Transform ui)](#float-getscrollframescrollpositiontransform-ui)
+  * [void SetScrollFrameScrollPosition2D(Transform ui, Float2 position)](#void-setscrollframescrollposition2dtransform-ui-float2-position)
   * [Float2 GetScrollFrameScrollPosition2D(Transform ui)](#float2-getscrollframescrollposition2dtransform-ui)
   * [void SetScrollFrameScrollInertia(Transform ui, bool value)](#void-setscrollframescrollinertiatransform-ui-bool-value)
   * [void SetScrollFrameSCrollEnable(Transform ui, bool value)](#void-setscrollframescrollenabletransform-ui-bool-value)
@@ -17,41 +20,125 @@
   * [void SetTextFrameFontSize(Transform text, float size)](#void-settextframefontsizetransform-text-float-size)
   * [void SetTextFrameFontSizeMin(Transform text, float size)](#void-settextframefontsizemintransform-text-float-size)
   * [void SetTextFrameFontSizeMax(Transform text, float size)](#void-settextframefontsizemaxtransform-text-float-size)
+  * [void SetTextFrameColor(Transform text, ColorRGB color)](#void-settextframecolortransform-text-colorrgb-color)
   * [void SetTextFrameColorRGB(Transform text, ColorRGB color)](#void-settextframecolorrgbtransform-text-colorrgb-color)
   * [void SetTextFrameOutline(Transform text, bool outline)](#void-settextframeoutlinetransform-text-bool-outline)
   * [void SetTextFrameShadow(Transform text, bool enableShadow)](#void-settextframeshadowtransform-text-bool-enableshadow)
   * [void SetTextFrameOutlineOutside(Transform text, bool outside)](#void-settextframeoutlineoutsidetransform-text-bool-outside)
+  * [void SetTextFrameOutlineColor(Transform text, ColorRGBA color)](#void-settextframeoutlinecolortransform-text-colorrgba-color)
   * [void SetTextFrameOutlineColorRGBA(Transform text, ColorRGBA color)](#void-settextframeoutlinecolorrgbatransform-text-colorrgba-color)
   * [void SetTextFrameOutlineWidth(Transform text, float width)](#void-settextframeoutlinewidthtransform-text-float-width)
   * [void SetTextFrameOutlineSoftness(Transform text, float softness)](#void-settextframeoutlinesoftnesstransform-text-float-softness)
   * [void SetTextFrameShadowWidth(Transform text, float width)](#void-settextframeshadowwidthtransform-text-float-width)
+  * [void SetTextFrameShadowColor(Transform text, ColorRGBA color)](#void-settextframeshadowcolortransform-text-colorrgba-color)
   * [void SetTextFrameShadowColorRGBA(Transform text, ColorRGBA color)](#void-settextframeshadowcolorrgbatransform-text-colorrgba-color)
   * [void SetTextFrameShadowSoftness(Transform text, float softness)](#void-settextframeshadowsoftnesstransform-text-float-softness)
-  * [void SetTextFrameShadowDirection(Transform text, float x, float y)](#void-settextframeshadowdirectiontransform-text-float-x-float-y)
-  * [string GetInputFrameText(Transform text)](#string-getinputframetexttransform-text)
-  * [void SetInputFrameText(Transform text, string content)](#void-setinputframetexttransform-text-string-content)
-  * [void SetInputFrameFontSize(Transform text, float size)](#void-setinputframefontsizetransform-text-float-size)
-  * [void SetInputFrameColorRGB(Transform text, ColorRGB color)](#void-setinputframecolorrgbtransform-text-colorrgb-color)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [Trigger API Reference](https://github.com/BLKTower/TestWiki/wiki/Trigger-API-Reference)\\DCEI Functions\Custom UI (3/7)
+# [Trigger API Reference](Trigger-API-Reference)\\DCEI Functions\Custom UI (3/8) {Trigger-API-ReferenceDCEI-FunctionsCustom-UI-38}
 
 [](overview-start)
 ## See Also
-- [Trigger API Reference\DCEI Functions\Custom UI (1/4)](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0)
-- [Trigger API Reference\DCEI Functions\Custom UI (2/4)](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1)
-- [Trigger API Reference\DCEI Functions\Custom UI (4/4)](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3)
+- [Trigger API Reference\DCEI Functions\Custom UI (1/4)](Trigger-API-Reference-DCEI-Functions-Custom-UI0)
+- [Trigger API Reference\DCEI Functions\Custom UI (2/4)](Trigger-API-Reference-DCEI-Functions-Custom-UI1)
+- [Trigger API Reference\DCEI Functions\Custom UI (4/4)](Trigger-API-Reference-DCEI-Functions-Custom-UI3)
 [](overview-end)
 
-## Float2 GetScrollFrameScrollPosition2D(Transform ui)
+## float GetScrollFrameScrollPosition(Transform ui) {float-GetScrollFrameScrollPositionTransform-ui}
+```cs
+float GetScrollFrameScrollPosition(Transform ui)
+```
+#### Description
+[](description-start)
+Returns the position of a scroll frame.
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+- *Transform* `ui` the scroll frame (not the scroll content frame).
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+```lua
+local vscroll_frame = DCEI.NewVScroll(DCEI.GetUiRoot())
+DCEI.SetSize(vscroll_frame, 200, 300)
+DCEI.SetBackgroundImageColor(vscroll_frame, 1, 0, 0, 0.3)
+DCEI.SetScrollPosition(vscroll_frame, 300)
+
+local content = DCEI.GetScrollContent(vscroll_frame)
+local frame1 = DCEI.NewFrame(content)
+DCEI.SetSize(frame1, 150, 400)
+DCEI.SetBackgroundImageColor(frame1, 1, 0, 0, 1)
+
+local frame2 = DCEI.NewFrame(content)
+DCEI.SetSize(frame2, 150, 400)
+DCEI.SetBackgroundImageColor(frame2, 0, 0, 1, 1)
+
+local scroll_pos = DCEI.GetScrollPosition(vscroll_frame)
+DCEI.LogMessage(scroll_pos)
+```
+[](example-usage-end)
+
+[](extra-section-start)
+#### Related
+- [NewHScroll()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhscroll)
+- [NewVScroll()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvscroll)
+- [SetScrollPosition()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrollposition)
+[](extra-section-end)
+
+## void SetScrollFrameScrollPosition2D(Transform ui, Float2 position) {void-SetScrollFrameScrollPosition2DTransform-ui-Float2-position}
+```cs
+void SetScrollFrameScrollPosition2D(Transform ui, Float2 position)
+```
+#### Description
+[](description-start)
+Sets the position of a [Scroll](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newscroll) frame.
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+- *Transform* `ui` the scroll frame (not the scroll content frame).
+- *[Float2](Trigger-API-Reference-DCEI-Types#float2)* `position` the new scroll position.
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+```lua
+local scroll = DCEI.NewScroll(DCEI.GetUiRoot())
+DCEI.SetSize(scroll, 500, 500)
+DCEI.SetBackgroundImageColor(scroll, 1, 0, 0, 0.3)
+
+local content = DCEI.GetScrollContent(scroll)
+local big_content = DCEI.NewFrame(content)
+DCEI.SetSize(big_content, 1000, 1000)
+DCEI.SetBackgroundImageColor(big_content, 0, 0, 1, 0.4)
+
+local small_content = DCEI.NewFrame(content)
+DCEI.SetSize(small_content, 100, 100)
+DCEI.SetBackgroundImageColor(small_content, 0, 1, 0, 0.4)
+
+DCEI.SetScrollPosition2D(scroll, {x = 0, y = 500})
+```
+[](example-usage-end)
+
+[](extra-section-start)
+#### Related
+- [NewScroll()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newscroll)
+- [GetScrollPosition2D()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#getscrollposition2d)
+[](extra-section-end)
+
+## Float2 GetScrollFrameScrollPosition2D(Transform ui) {Float2-GetScrollFrameScrollPosition2DTransform-ui}
 ```cs
 Float2 GetScrollFrameScrollPosition2D(Transform ui)
 ```
 #### Description
 [](description-start)
-Returns the position of a [Scroll](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newscroll) frame.
+Returns the position of a [Scroll](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newscroll) frame.
 [](description-end)
 
 #### Parameters
@@ -83,11 +170,11 @@ DCEI.LogMessage("Scroll X position: " .. scroll_pos.x .. "\nScroll Y position: "
 
 [](extra-section-start)
 #### Related
-- [NewScroll()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newscroll)
-- [SetScrollPosition2D()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrollposition2d)
+- [NewScroll()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newscroll)
+- [SetScrollPosition2D()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrollposition2d)
 [](extra-section-end)
 
-## void SetScrollFrameScrollInertia(Transform ui, bool value)
+## void SetScrollFrameScrollInertia(Transform ui, bool value) {void-SetScrollFrameScrollInertiaTransform-ui-bool-value}
 ```cs
 void SetScrollFrameScrollInertia(Transform ui, bool value)
 ```
@@ -123,17 +210,17 @@ DCEI.SetBackgroundImageColor(small_content, 0, 1, 0, 0.4)
 
 [](extra-section-start)
 #### Related
-- [NewHScroll()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhscroll)
-- [NewVScroll()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvscroll)
-- [NewScroll()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newscroll)
-- [SetScrollDecelerationRate()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrolldecelerationrate)
+- [NewHScroll()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhscroll)
+- [NewVScroll()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvscroll)
+- [NewScroll()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newscroll)
+- [SetScrollDecelerationRate()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrolldecelerationrate)
 [](extra-section-end)
 
-## void SetScrollFrameSCrollEnable(Transform ui, bool value)
+## void SetScrollFrameSCrollEnable(Transform ui, bool value) {void-SetScrollFrameSCrollEnableTransform-ui-bool-value}
 ```cs
 void SetScrollFrameSCrollEnable(Transform ui, bool value)
 ```
-**Warning:** This api was deprecated at 7/11/2022, and will be removed after 90 days.
+**:warning:Warning:warning::** This api was deprecated at 7/11/2022, and will be removed after 90 days.
 
 #### Description
 [](description-start)
@@ -154,7 +241,7 @@ void SetScrollFrameSCrollEnable(Transform ui, bool value)
 
 [](extra-section-end)
 
-## void SetScrollFrameScrollEnable(Transform ui, bool value)
+## void SetScrollFrameScrollEnable(Transform ui, bool value) {void-SetScrollFrameScrollEnableTransform-ui-bool-value}
 ```cs
 void SetScrollFrameScrollEnable(Transform ui, bool value)
 ```
@@ -190,12 +277,12 @@ DCEI.SetBackgroundImageColor(small_content, 0, 1, 0, 0.4)
 
 [](extra-section-start)
 #### Related
-- [NewHScroll()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhscroll)
-- [NewVScroll()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvscroll)
-- [NewScroll()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newscroll))
+- [NewHScroll()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhscroll)
+- [NewVScroll()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvscroll)
+- [NewScroll()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newscroll))
 [](extra-section-end)
 
-## void SetScrollFrameScrollDecelerationRate(Transform ui, float value)
+## void SetScrollFrameScrollDecelerationRate(Transform ui, float value) {void-SetScrollFrameScrollDecelerationRateTransform-ui-float-value}
 ```cs
 void SetScrollFrameScrollDecelerationRate(Transform ui, float value)
 ```
@@ -231,13 +318,13 @@ DCEI.SetBackgroundImageColor(small_content, 0, 1, 0, 0.4)
 
 [](extra-section-start)
 #### Related
-- [NewHScroll()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhscroll)
-- [NewVScroll()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvscroll)
-- [NewScroll()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newscroll)
-- [SetScrollInertia()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrollinertia
+- [NewHScroll()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhscroll)
+- [NewVScroll()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvscroll)
+- [NewScroll()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newscroll)
+- [SetScrollInertia()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrollinertia
 [](extra-section-end)
 
-## void SetScrollFrameScrollContentAlignment(Transform ui, string value)
+## void SetScrollFrameScrollContentAlignment(Transform ui, string value) {void-SetScrollFrameScrollContentAlignmentTransform-ui-string-value}
 ```cs
 void SetScrollFrameScrollContentAlignment(Transform ui, string value)
 ```
@@ -268,12 +355,12 @@ DCEI.SetScrollContentAlignment(vscroll_frame, "right")
 
 [](extra-section-start)
 #### Related
-- [NewHScroll()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhscroll)
-- [NewVScroll()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvscroll)
-- [NewScroll()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newscroll)
+- [NewHScroll()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhscroll)
+- [NewVScroll()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvscroll)
+- [NewScroll()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newscroll)
 [](extra-section-end)
 
-## void SetTextFrameRtlSupport(Transform text, bool value)
+## void SetTextFrameRtlSupport(Transform text, bool value) {void-SetTextFrameRtlSupportTransform-text-bool-value}
 ```cs
 void SetTextFrameRtlSupport(Transform text, bool value)
 ```
@@ -298,10 +385,10 @@ DCEI.SetTextRtlSupport(text_frame, false)
 
 [](extra-section-start)
 #### Related
-- [NewText()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newtext)
+- [NewText()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newtext)
 [](extra-section-end)
 
-## void SetTextFrameAlignment(Transform text, string alignment)
+## void SetTextFrameAlignment(Transform text, string alignment) {void-SetTextFrameAlignmentTransform-text-string-alignment}
 ```cs
 void SetTextFrameAlignment(Transform text, string alignment)
 ```
@@ -334,10 +421,10 @@ DCEI.SetTextAlignment(text_frame, "end")
 
 [](extra-section-start)
 #### Related
-- [NewText()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newtext)
+- [NewText()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newtext)
 [](extra-section-end)
 
-## void SetTextFrameWrapping(Transform text, bool enable)
+## void SetTextFrameWrapping(Transform text, bool enable) {void-SetTextFrameWrappingTransform-text-bool-enable}
 ```cs
 void SetTextFrameWrapping(Transform text, bool enable)
 ```
@@ -367,10 +454,10 @@ DCEI.SetTextWrapping(text_frame, false)
 
 [](extra-section-start)
 #### Related
-- [NewText()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newtext)
+- [NewText()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newtext)
 [](extra-section-end)
 
-## void SetTextFrameOverflow(Transform text, bool enable)
+## void SetTextFrameOverflow(Transform text, bool enable) {void-SetTextFrameOverflowTransform-text-bool-enable}
 ```cs
 void SetTextFrameOverflow(Transform text, bool enable)
 ```
@@ -400,10 +487,10 @@ DCEI.SetTextOverflow(text_frame, false)
 
 [](extra-section-start)
 #### Related
-- [NewText()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newtext)
+- [NewText()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newtext)
 [](extra-section-end)
 
-## void SetTextFrameText(Transform text, string content)
+## void SetTextFrameText(Transform text, string content) {void-SetTextFrameTextTransform-text-string-content}
 ```cs
 void SetTextFrameText(Transform text, string content)
 ```
@@ -432,10 +519,10 @@ DCEI.SetText(label, text)
 
 [](extra-section-start)
 #### Related
-- [NewText()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newtext)
+- [NewText()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newtext)
 [](extra-section-end)
 
-## void SetTextFrameTextExpression(Transform text, string content)
+## void SetTextFrameTextExpression(Transform text, string content) {void-SetTextFrameTextExpressionTransform-text-string-content}
 ```cs
 void SetTextFrameTextExpression(Transform text, string content)
 ```
@@ -518,12 +605,12 @@ DCEI.SetTextExpression(stats.health_label, "{selected.Health.Max:K1}")
 
 [](extra-section-start)
 #### Related
-- [NewText()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newtext)
-- [BindUnit()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit)
-- [BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata)
+- [NewText()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newtext)
+- [BindUnit()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit)
+- [BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata)
 [](extra-section-end)
 
-## void SetTextFrameFontSize(Transform text, float size)
+## void SetTextFrameFontSize(Transform text, float size) {void-SetTextFrameFontSizeTransform-text-float-size}
 ```cs
 void SetTextFrameFontSize(Transform text, float size)
 ```
@@ -553,10 +640,10 @@ DCEI.SetTextFontSize(text_frame, 50)
 
 [](extra-section-start)
 #### Related
-- [NewText()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newtext)
+- [NewText()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newtext)
 [](extra-section-end)
 
-## void SetTextFrameFontSizeMin(Transform text, float size)
+## void SetTextFrameFontSizeMin(Transform text, float size) {void-SetTextFrameFontSizeMinTransform-text-float-size}
 ```cs
 void SetTextFrameFontSizeMin(Transform text, float size)
 ```
@@ -587,10 +674,10 @@ DCEI.SetSize(text_frame, 50, 30)
 
 [](extra-section-start)
 #### Related
-- [NewText()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newtext)
+- [NewText()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newtext)
 [](extra-section-end)
 
-## void SetTextFrameFontSizeMax(Transform text, float size)
+## void SetTextFrameFontSizeMax(Transform text, float size) {void-SetTextFrameFontSizeMaxTransform-text-float-size}
 ```cs
 void SetTextFrameFontSizeMax(Transform text, float size)
 ```
@@ -621,12 +708,12 @@ DCEI.SetSize(text_frame, 100, 30)
 
 [](extra-section-start)
 #### Related
-- [NewText()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newtext)
+- [NewText()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newtext)
 [](extra-section-end)
 
-## void SetTextFrameColorRGB(Transform text, ColorRGB color)
+## void SetTextFrameColor(Transform text, ColorRGB color) {void-SetTextFrameColorTransform-text-ColorRGB-color}
 ```cs
-void SetTextFrameColorRGB(Transform text, ColorRGB color)
+void SetTextFrameColor(Transform text, ColorRGB color)
 ```
 #### Description
 [](description-start)
@@ -647,7 +734,32 @@ void SetTextFrameColorRGB(Transform text, ColorRGB color)
 
 [](extra-section-end)
 
-## void SetTextFrameOutline(Transform text, bool outline)
+## void SetTextFrameColorRGB(Transform text, ColorRGB color) {void-SetTextFrameColorRGBTransform-text-ColorRGB-color}
+```cs
+void SetTextFrameColorRGB(Transform text, ColorRGB color)
+```
+**:warning:Warning:warning::** This api was deprecated at 7/19/2022, and will be removed after 90 days.
+
+#### Description
+[](description-start)
+
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void SetTextFrameOutline(Transform text, bool outline) {void-SetTextFrameOutlineTransform-text-bool-outline}
 ```cs
 void SetTextFrameOutline(Transform text, bool outline)
 ```
@@ -677,10 +789,10 @@ DCEI.SetTextOutline(text_frame, false)
 
 [](extra-section-start)
 #### Related
-- [NewText()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newtext)
+- [NewText()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newtext)
 [](extra-section-end)
 
-## void SetTextFrameShadow(Transform text, bool enableShadow)
+## void SetTextFrameShadow(Transform text, bool enableShadow) {void-SetTextFrameShadowTransform-text-bool-enableShadow}
 ```cs
 void SetTextFrameShadow(Transform text, bool enableShadow)
 ```
@@ -710,10 +822,10 @@ DCEI.SetTextShadow(text_frame, false)
 
 [](extra-section-start)
 #### Related
-- [NewText()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newtext)
+- [NewText()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newtext)
 [](extra-section-end)
 
-## void SetTextFrameOutlineOutside(Transform text, bool outside)
+## void SetTextFrameOutlineOutside(Transform text, bool outside) {void-SetTextFrameOutlineOutsideTransform-text-bool-outside}
 ```cs
 void SetTextFrameOutlineOutside(Transform text, bool outside)
 ```
@@ -743,12 +855,12 @@ DCEI.SetTextOutlineOutside(text_frame, false)
 
 [](extra-section-start)
 #### Related
-- [NewText()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newtext)
+- [NewText()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newtext)
 [](extra-section-end)
 
-## void SetTextFrameOutlineColorRGBA(Transform text, ColorRGBA color)
+## void SetTextFrameOutlineColor(Transform text, ColorRGBA color) {void-SetTextFrameOutlineColorTransform-text-ColorRGBA-color}
 ```cs
-void SetTextFrameOutlineColorRGBA(Transform text, ColorRGBA color)
+void SetTextFrameOutlineColor(Transform text, ColorRGBA color)
 ```
 #### Description
 [](description-start)
@@ -769,7 +881,32 @@ void SetTextFrameOutlineColorRGBA(Transform text, ColorRGBA color)
 
 [](extra-section-end)
 
-## void SetTextFrameOutlineWidth(Transform text, float width)
+## void SetTextFrameOutlineColorRGBA(Transform text, ColorRGBA color) {void-SetTextFrameOutlineColorRGBATransform-text-ColorRGBA-color}
+```cs
+void SetTextFrameOutlineColorRGBA(Transform text, ColorRGBA color)
+```
+**:warning:Warning:warning::** This api was deprecated at 7/19/2022, and will be removed after 90 days.
+
+#### Description
+[](description-start)
+
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void SetTextFrameOutlineWidth(Transform text, float width) {void-SetTextFrameOutlineWidthTransform-text-float-width}
 ```cs
 void SetTextFrameOutlineWidth(Transform text, float width)
 ```
@@ -800,10 +937,10 @@ DCEI.SetTextOutlineWidth(text_frame, 10)
 
 [](extra-section-start)
 #### Related
-- [NewText()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newtext)
+- [NewText()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newtext)
 [](extra-section-end)
 
-## void SetTextFrameOutlineSoftness(Transform text, float softness)
+## void SetTextFrameOutlineSoftness(Transform text, float softness) {void-SetTextFrameOutlineSoftnessTransform-text-float-softness}
 ```cs
 void SetTextFrameOutlineSoftness(Transform text, float softness)
 ```
@@ -834,10 +971,10 @@ DCEI.SetTextOutlineSoftness(text_frame, 0.5)
 
 [](extra-section-start)
 #### Related
-- [NewText()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newtext)
+- [NewText()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newtext)
 [](extra-section-end)
 
-## void SetTextFrameShadowWidth(Transform text, float width)
+## void SetTextFrameShadowWidth(Transform text, float width) {void-SetTextFrameShadowWidthTransform-text-float-width}
 ```cs
 void SetTextFrameShadowWidth(Transform text, float width)
 ```
@@ -868,12 +1005,12 @@ DCEI.SetTextShadowWidth(text_frame, 10)
 
 [](extra-section-start)
 #### Related
-- [NewText()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newtext)
+- [NewText()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newtext)
 [](extra-section-end)
 
-## void SetTextFrameShadowColorRGBA(Transform text, ColorRGBA color)
+## void SetTextFrameShadowColor(Transform text, ColorRGBA color) {void-SetTextFrameShadowColorTransform-text-ColorRGBA-color}
 ```cs
-void SetTextFrameShadowColorRGBA(Transform text, ColorRGBA color)
+void SetTextFrameShadowColor(Transform text, ColorRGBA color)
 ```
 #### Description
 [](description-start)
@@ -894,7 +1031,32 @@ void SetTextFrameShadowColorRGBA(Transform text, ColorRGBA color)
 
 [](extra-section-end)
 
-## void SetTextFrameShadowSoftness(Transform text, float softness)
+## void SetTextFrameShadowColorRGBA(Transform text, ColorRGBA color) {void-SetTextFrameShadowColorRGBATransform-text-ColorRGBA-color}
+```cs
+void SetTextFrameShadowColorRGBA(Transform text, ColorRGBA color)
+```
+**:warning:Warning:warning::** This api was deprecated at 7/19/2022, and will be removed after 90 days.
+
+#### Description
+[](description-start)
+
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void SetTextFrameShadowSoftness(Transform text, float softness) {void-SetTextFrameShadowSoftnessTransform-text-float-softness}
 ```cs
 void SetTextFrameShadowSoftness(Transform text, float softness)
 ```
@@ -925,154 +1087,6 @@ DCEI.SetTextShadowSoftness(text_frame, 1)
 
 [](extra-section-start)
 #### Related
-- [NewText()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newtext)
-[](extra-section-end)
-
-## void SetTextFrameShadowDirection(Transform text, float x, float y)
-```cs
-void SetTextFrameShadowDirection(Transform text, float x, float y)
-```
-#### Description
-[](description-start)
-Sets the direction for a text frame's text shadow. The coordinate's direction is based on the unit circle. The magnitude of the offset has a small effect on the shadow length.
-[](description-end)
-
-#### Parameters
-[](parameters-start)
-- *Transform* `text` the text frame.
-- *float* `x` the X coordinate.
-- *float* `y` the Y coordinate.
-[](parameters-end)
-
-#### Example Usage
-[](example-usage-start)
-```lua
-local frame = DCEI.NewFrame(DCEI.GetUiRoot())
-DCEI.SetBackgroundImageColor(frame, 1, 1, 0, 0.5)
-
-local text_frame = DCEI.NewText(frame)
-DCEI.SetText(text_frame, "Text")
-DCEI.SetSize(text_frame, 200, 100)
-DCEI.SetTextFontSize(text_frame, 50)
-DCEI.SetTextShadowDirection(text_frame, 100, 100)
-```
-[](example-usage-end)
-
-[](extra-section-start)
-#### Related
-- [NewText()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newtext)
-[](extra-section-end)
-
-## string GetInputFrameText(Transform text)
-```cs
-string GetInputFrameText(Transform text)
-```
-#### Description
-[](description-start)
-Returns the text entered into an input text frame.
-[](description-end)
-
-#### Parameters
-[](parameters-start)
-- *Transform* `text` the input frame.
-[](parameters-end)
-
-#### Example Usage
-[](example-usage-start)
-```lua
-local input_frame = DCEI.NewInput(DCEI.GetUiRoot())
-DCEI.SetSize(input_frame, 100, 50)
-DCEI.SetInputText(input_frame, "Input Frame")
-
-local input = DCEI.GetInputText(input_frame)
-DCEI.LogMessage(input)
-```
-[](example-usage-end)
-
-[](extra-section-start)
-#### Related
-- [NewInput()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newinput)
-[](extra-section-end)
-
-## void SetInputFrameText(Transform text, string content)
-```cs
-void SetInputFrameText(Transform text, string content)
-```
-#### Description
-[](description-start)
-Sets the text for an input frame.
-[](description-end)
-
-#### Parameters
-[](parameters-start)
-- *Transform* `text` the input frame.
-- *string* `content` the text to set.
-[](parameters-end)
-
-#### Example Usage
-[](example-usage-start)
-```lua
-local input_frame = DCEI.NewInput(DCEI.GetUiRoot())
-DCEI.SetSize(input_frame, 100, 50)
-DCEI.SetInputText(input_frame, "Input Frame")
-```
-[](example-usage-end)
-
-[](extra-section-start)
-#### Related
-- [NewInput()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newinput)
-[](extra-section-end)
-
-## void SetInputFrameFontSize(Transform text, float size)
-```cs
-void SetInputFrameFontSize(Transform text, float size)
-```
-#### Description
-[](description-start)
-Sets the text size for an input frame.
-[](description-end)
-
-#### Parameters
-[](parameters-start)
-- *Transform* `text` the input frame.
-- *float* `size` the new text size.
-[](parameters-end)
-
-#### Example Usage
-[](example-usage-start)
-```lua
-local input_frame = DCEI.NewInput(DCEI.GetUiRoot())
-DCEI.SetSize(input_frame, 100, 50)
-DCEI.SetInputText(input_frame, "Input Frame")
-DCEI.SetInputTextFontSize(input_frame, 50)
-```
-[](example-usage-end)
-
-[](extra-section-start)
-#### Related
-- [NewInput()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newinput)
-[](extra-section-end)
-
-## void SetInputFrameColorRGB(Transform text, ColorRGB color)
-```cs
-void SetInputFrameColorRGB(Transform text, ColorRGB color)
-```
-#### Description
-[](description-start)
-
-[](description-end)
-
-#### Parameters
-[](parameters-start)
-
-[](parameters-end)
-
-#### Example Usage
-[](example-usage-start)
-
-[](example-usage-end)
-
-[](extra-section-start)
-
+- [NewText()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newtext)
 [](extra-section-end)
 

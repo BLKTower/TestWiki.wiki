@@ -1,7 +1,8 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
-- [Trigger API Reference\DCEI Functions\Custom UI (1/7)](#trigger-api-referencedcei-functionscustom-ui-17)
+- [Trigger API Reference\DCEI Functions\Custom UI (1/8)](#trigger-api-referencedcei-functionscustom-ui-18)
   * [Transform GetUiRootFrame()](#transform-getuirootframe)
   * [Float2 GetUiCanvasSize(bool ignoreSafeArea)](#float2-getuicanvassizebool-ignoresafearea)
   * [float SetUiSizeMultiplier(float multiplier)](#float-setuisizemultiplierfloat-multiplier)
@@ -32,22 +33,24 @@
   * [Transform CreateScrollFrame(Transform parent)](#transform-createscrollframetransform-parent)
   * [int GetFrameIndexInParent(Transform item)](#int-getframeindexinparenttransform-item)
   * [void SetFrameIndexInParent(Transform item, int index)](#void-setframeindexinparenttransform-item-int-index)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [Trigger API Reference](https://github.com/BLKTower/TestWiki/wiki/Trigger-API-Reference)\\DCEI Functions\Custom UI (1/7)
+# [Trigger API Reference](Trigger-API-Reference)\\DCEI Functions\Custom UI (1/8) {Trigger-API-ReferenceDCEI-FunctionsCustom-UI-18}
 
 [](overview-start)
 - UI frames will either have a default size of 0 and expand to fit any children or attempt to fill their parent.
 - Placing a frame that attempts to fill its parent inside a frame with a default size of 0 will cause the parent frame to expand to fill their parent.
 ## See Also
-- [Trigger API Reference\DCEI Functions\Custom UI (2/4)](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1)
-- [Trigger API Reference\DCEI Functions\Custom UI (3/4)](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2)
-- [Trigger API Reference\DCEI Functions\Custom UI (4/4)](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3)
+- [Trigger API Reference\DCEI Functions\Custom UI (2/4)](Trigger-API-Reference-DCEI-Functions-Custom-UI1)
+- [Trigger API Reference\DCEI Functions\Custom UI (3/4)](Trigger-API-Reference-DCEI-Functions-Custom-UI2)
+- [Trigger API Reference\DCEI Functions\Custom UI (4/4)](Trigger-API-Reference-DCEI-Functions-Custom-UI3)
 [](overview-end)
 
-## Transform GetUiRootFrame()
+## Transform GetUiRootFrame() {Transform-GetUiRootFrame}
 ```cs
 Transform GetUiRootFrame()
 ```
@@ -67,7 +70,7 @@ local ui_root = DCEI.GetUiRoot()
 
 [](extra-section-end)
 
-## Float2 GetUiCanvasSize(bool ignoreSafeArea)
+## Float2 GetUiCanvasSize(bool ignoreSafeArea) {Float2-GetUiCanvasSizebool-ignoreSafeArea}
 ```cs
 Float2 GetUiCanvasSize(bool ignoreSafeArea)
 ```
@@ -93,7 +96,7 @@ DCEI.LogMessage("UI canvas X dim: " .. ui_canvas_size.x .. " Y dim: " .. ui_canv
 
 [](extra-section-end)
 
-## float SetUiSizeMultiplier(float multiplier)
+## float SetUiSizeMultiplier(float multiplier) {float-SetUiSizeMultiplierfloat-multiplier}
 ```cs
 float SetUiSizeMultiplier(float multiplier)
 ```
@@ -119,7 +122,7 @@ DCEI.SetUiSizeMultiplier(multiplier)
 
 [](extra-section-end)
 
-## Transform GetUiRootFrameForPlayer(int player)
+## Transform GetUiRootFrameForPlayer(int player) {Transform-GetUiRootFrameForPlayerint-player}
 ```cs
 Transform GetUiRootFrameForPlayer(int player)
 ```
@@ -144,7 +147,7 @@ local ui_root = DCEI.GetUiRootForPlayer(1)
 
 [](extra-section-end)
 
-## void DestroyFrame(Transform ui)
+## void DestroyFrame(Transform ui) {void-DestroyFrameTransform-ui}
 ```cs
 void DestroyFrame(Transform ui)
 ```
@@ -170,7 +173,7 @@ DCEI.Destroy(frame)
 
 [](extra-section-end)
 
-## bool FrameExists(Transform ui)
+## bool FrameExists(Transform ui) {bool-FrameExistsTransform-ui}
 ```cs
 bool FrameExists(Transform ui)
 ```
@@ -196,7 +199,7 @@ DCEI.LogMessage("Root UI exists: " .. tostring(ui_exists))
 
 [](extra-section-end)
 
-## Transform GetParentFrame(Transform item)
+## Transform GetParentFrame(Transform item) {Transform-GetParentFrameTransform-item}
 ```cs
 Transform GetParentFrame(Transform item)
 ```
@@ -221,7 +224,7 @@ local parent_frame = DCEI.GetParentFrame(frame)
 
 [](extra-section-end)
 
-## Transform CreateFrame(Transform parent)
+## Transform CreateFrame(Transform parent) {Transform-CreateFrameTransform-parent}
 ```cs
 Transform CreateFrame(Transform parent)
 ```
@@ -249,7 +252,7 @@ DCEI.SetBackgroundImageColor(frame, 1, 0, 0, 1)
 
 [](extra-section-end)
 
-## float GetFrameWidth(Transform ui)
+## float GetFrameWidth(Transform ui) {float-GetFrameWidthTransform-ui}
 ```cs
 float GetFrameWidth(Transform ui)
 ```
@@ -275,7 +278,7 @@ DCEI.LogMessage("The width of the root UI frame is: " .. root_width)
 
 [](extra-section-end)
 
-## float GetFrameHeight(Transform ui)
+## float GetFrameHeight(Transform ui) {float-GetFrameHeightTransform-ui}
 ```cs
 float GetFrameHeight(Transform ui)
 ```
@@ -301,7 +304,7 @@ DCEI.LogMessage("The height of the root UI frame is: " .. root_height)
 
 [](extra-section-end)
 
-## void SetFrameUseImageSizeRatio(Transform ui, float ratio)
+## void SetFrameUseImageSizeRatio(Transform ui, float ratio) {void-SetFrameUseImageSizeRatioTransform-ui-float-ratio}
 ```cs
 void SetFrameUseImageSizeRatio(Transform ui, float ratio)
 ```
@@ -327,16 +330,16 @@ DCEI.UseImageSizeRatio(frame, 2)
 
 [](extra-section-start)
 #### Related
-- [SetBackgroundImage()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimage)
+- [SetBackgroundImage()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimage)
 [](extra-section-end)
 
-## void SetFrameAlpha(Transform ui, float alpha)
+## void SetFrameAlpha(Transform ui, float alpha) {void-SetFrameAlphaTransform-ui-float-alpha}
 ```cs
 void SetFrameAlpha(Transform ui, float alpha)
 ```
 #### Description
 [](description-start)
-Sets the transparency for the given UI frame and all of its children. This option with have a compounding effect with an alpha value set by [SetBackgroundImageColor()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2). Child frames cannot be made less transparent than their parent with this function.
+Sets the transparency for the given UI frame and all of its children. This option with have a compounding effect with an alpha value set by [SetBackgroundImageColor()](Trigger-API-Reference-DCEI-Functions-Custom-UI2). Child frames cannot be made less transparent than their parent with this function.
 [](description-end)
 
 #### Parameters
@@ -359,7 +362,7 @@ DCEI.SetFrameAlpha(frame, 0.5)
 
 [](extra-section-end)
 
-## Transform CreateMaskFrame(Transform parent)
+## Transform CreateMaskFrame(Transform parent) {Transform-CreateMaskFrameTransform-parent}
 ```cs
 Transform CreateMaskFrame(Transform parent)
 ```
@@ -390,11 +393,11 @@ DCEI.SetSize(frame, 200, 200)
 
 [](extra-section-start)
 #### Related
-- [SetBackgroundImage()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimage)
-- [NewStencilMask()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newstencilmask)
+- [SetBackgroundImage()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimage)
+- [NewStencilMask()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newstencilmask)
 [](extra-section-end)
 
-## Transform CreateStencilMaskFrame(Transform parent)
+## Transform CreateStencilMaskFrame(Transform parent) {Transform-CreateStencilMaskFrameTransform-parent}
 ```cs
 Transform CreateStencilMaskFrame(Transform parent)
 ```
@@ -429,12 +432,12 @@ DCEI.SetBackgroundImageColor(frame_to_stencil, 0, 0, 0, 0.5)
 
 [](extra-section-start)
 #### Related
-- [NewMask()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newmask)
-- [SetBackgroundImage()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimage)
-- [SetStencilMaskOnlyAffectChildren()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#setstencilmaskonlyaffectchildren)
+- [NewMask()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newmask)
+- [SetBackgroundImage()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimage)
+- [SetStencilMaskOnlyAffectChildren()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#setstencilmaskonlyaffectchildren)
 [](extra-section-end)
 
-## Transform CreateHighlightFrame(Transform parent)
+## Transform CreateHighlightFrame(Transform parent) {Transform-CreateHighlightFrameTransform-parent}
 ```cs
 Transform CreateHighlightFrame(Transform parent)
 ```
@@ -461,7 +464,7 @@ DCEI.SetSize(frame, 100, 100)
 
 [](extra-section-end)
 
-## Transform CreateCameraFrame(Transform parent)
+## Transform CreateCameraFrame(Transform parent) {Transform-CreateCameraFrameTransform-parent}
 ```cs
 Transform CreateCameraFrame(Transform parent)
 ```
@@ -497,20 +500,20 @@ DCEI.SetCameraFrameRotation(camera, 35, 0, 0)
 
 [](extra-section-start)
 #### Related
-- [SetCameraFrameSize()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframesize)
-- [SetCameraFramePosition()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframeposition)
-- [SetCameraFrameRotation()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframerotation)
-- [AnimateCameraFramePosition()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#animatecameraframeposition)
-- [AnimateCameraFrameRotation()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#animatecameraframerotation)
-- [AnimateCameraFrameOrthographicSize()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#animatecameraframeorthographicsize)
-- [SetCameraFrameCullingMask()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframecullingmask)
-- [SetUiCameraBackgroundColor()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#setuicamerabackgroundcolor)
-- [SetCameraFrameOrthographic()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframeorthographic)
-- [SetCameraFrameOrthographicSize()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframeorthographicsize)
-- [NewMiniMapFrame()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newminimapframe)
+- [SetCameraFrameSize()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframesize)
+- [SetCameraFramePosition()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframeposition)
+- [SetCameraFrameRotation()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframerotation)
+- [AnimateCameraFramePosition()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#animatecameraframeposition)
+- [AnimateCameraFrameRotation()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#animatecameraframerotation)
+- [AnimateCameraFrameOrthographicSize()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#animatecameraframeorthographicsize)
+- [SetCameraFrameCullingMask()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframecullingmask)
+- [SetUiCameraBackgroundColor()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#setuicamerabackgroundcolor)
+- [SetCameraFrameOrthographic()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframeorthographic)
+- [SetCameraFrameOrthographicSize()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframeorthographicsize)
+- [NewMiniMapFrame()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newminimapframe)
 [](extra-section-end)
 
-## Transform CreateVStackFrame(Transform parent)
+## Transform CreateVStackFrame(Transform parent) {Transform-CreateVStackFrameTransform-parent}
 ```cs
 Transform CreateVStackFrame(Transform parent)
 ```
@@ -555,13 +558,13 @@ DCEI.SetBackgroundImageColor(frame5, 1, 1, 0, 1)
 
 [](extra-section-start)
 #### Related
-- [SetReverseLayoutOrder()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setreverselayoutorder)
-- [SetSpacing()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setspacing)
+- [SetReverseLayoutOrder()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setreverselayoutorder)
+- [SetSpacing()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setspacing)
 - [GetFrameIndexInParent()](#getframeindexinparent)
 - [SetFrameIndexInParent()](#setframeindexinparent)
 [](extra-section-end)
 
-## Transform CreateHStackFrame(Transform parent)
+## Transform CreateHStackFrame(Transform parent) {Transform-CreateHStackFrameTransform-parent}
 ```cs
 Transform CreateHStackFrame(Transform parent)
 ```
@@ -606,19 +609,19 @@ DCEI.SetBackgroundImageColor(frame5, 1, 1, 0, 1)
 
 [](extra-section-start)
 #### Related
-- [SetReverseLayoutOrder()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setreverselayoutorder)
-- [SetSpacing()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setspacing)
+- [SetReverseLayoutOrder()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setreverselayoutorder)
+- [SetSpacing()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setspacing)
 - [GetFrameIndexInParent()](#getframeindexinparent)
 - [SetFrameIndexInParent()](#setframeindexinparent)
 [](extra-section-end)
 
-## Transform CreateGridFrame(Transform parent)
+## Transform CreateGridFrame(Transform parent) {Transform-CreateGridFrameTransform-parent}
 ```cs
 Transform CreateGridFrame(Transform parent)
 ```
 #### Description
 [](description-start)
-Creates a new grid. This frame will arrange child frames in a grid by determining the number of rows/columns automatically from the cellWidth and cellHeight properties. This should be followed by [SetGridCellHeight()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#setgridcellheight) and [SetGridCellWidth()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#setgridcellwidth) to set the aforementioned properties, as it does not have default values for either.
+Creates a new grid. This frame will arrange child frames in a grid by determining the number of rows/columns automatically from the cellWidth and cellHeight properties. This should be followed by [SetGridCellHeight()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#setgridcellheight) and [SetGridCellWidth()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#setgridcellwidth) to set the aforementioned properties, as it does not have default values for either.
 [](description-end)
 
 #### Parameters
@@ -651,15 +654,15 @@ DCEI.SetSize(content4, 100, 100)
 
 [](extra-section-start)
 #### Related
-- [SetGridCellHeight()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#setgridcellheight)
-- [SetGridCellWidth()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#setgridcellwidth)
-- [SetReverseLayoutOrder()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setreverselayoutorder)
-- [SetSpacing()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setspacing)
+- [SetGridCellHeight()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#setgridcellheight)
+- [SetGridCellWidth()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#setgridcellwidth)
+- [SetReverseLayoutOrder()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setreverselayoutorder)
+- [SetSpacing()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setspacing)
 - [GetFrameIndexInParent()](#getframeindexinparent)
 - [SetFrameIndexInParent()](#setframeindexinparent)
 [](extra-section-end)
 
-## void SetGridFrameLeftAlignment(Transform ui)
+## void SetGridFrameLeftAlignment(Transform ui) {void-SetGridFrameLeftAlignmentTransform-ui}
 ```cs
 void SetGridFrameLeftAlignment(Transform ui)
 ```
@@ -691,7 +694,7 @@ DCEI.SetBackgroundImageColor(frame2, 0, 1, 1, 0.4)
 
 [](extra-section-end)
 
-## void SetGridFrameRightAlignment(Transform ui)
+## void SetGridFrameRightAlignment(Transform ui) {void-SetGridFrameRightAlignmentTransform-ui}
 ```cs
 void SetGridFrameRightAlignment(Transform ui)
 ```
@@ -723,7 +726,7 @@ DCEI.SetBackgroundImageColor(frame2, 0, 1, 1, 0.4)
 
 [](extra-section-end)
 
-## void SetGridFrameHorizontalCenterAlignment(Transform ui)
+## void SetGridFrameHorizontalCenterAlignment(Transform ui) {void-SetGridFrameHorizontalCenterAlignmentTransform-ui}
 ```cs
 void SetGridFrameHorizontalCenterAlignment(Transform ui)
 ```
@@ -755,7 +758,7 @@ DCEI.SetBackgroundImageColor(frame2, 0, 1, 1, 0.4)
 
 [](extra-section-end)
 
-## void SetGridFrameTopAlignment(Transform ui)
+## void SetGridFrameTopAlignment(Transform ui) {void-SetGridFrameTopAlignmentTransform-ui}
 ```cs
 void SetGridFrameTopAlignment(Transform ui)
 ```
@@ -787,7 +790,7 @@ DCEI.SetBackgroundImageColor(frame2, 0, 1, 1, 0.4)
 
 [](extra-section-end)
 
-## void SetGridFrameBottomAlignment(Transform ui)
+## void SetGridFrameBottomAlignment(Transform ui) {void-SetGridFrameBottomAlignmentTransform-ui}
 ```cs
 void SetGridFrameBottomAlignment(Transform ui)
 ```
@@ -819,7 +822,7 @@ DCEI.SetBackgroundImageColor(frame2, 0, 1, 1, 0.4)
 
 [](extra-section-end)
 
-## void SetGridFrameVerticalCenterAlignment(Transform ui)
+## void SetGridFrameVerticalCenterAlignment(Transform ui) {void-SetGridFrameVerticalCenterAlignmentTransform-ui}
 ```cs
 void SetGridFrameVerticalCenterAlignment(Transform ui)
 ```
@@ -851,13 +854,13 @@ DCEI.SetBackgroundImageColor(frame2, 0, 1, 1, 0.4)
 
 [](extra-section-end)
 
-## Transform CreateHScrollFrame(Transform parent)
+## Transform CreateHScrollFrame(Transform parent) {Transform-CreateHScrollFrameTransform-parent}
 ```cs
 Transform CreateHScrollFrame(Transform parent)
 ```
 #### Description
 [](description-start)
-Creates a new horizontal scrolling frame. This frame functions similarly to a [HStack](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhstack), in that it will arrange its child frames horizontally, however this frame also supports horizontal scrolling if the contents would be larger than the size of the scroll frame. Do not place content inside this frame directly, instead use [GetScrollContent()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#getscrollcontent) to fetch the content frame. By default, this frame type attempts to fill its parent size unless given explicit dimensions.
+Creates a new horizontal scrolling frame. This frame functions similarly to a [HStack](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhstack), in that it will arrange its child frames horizontally, however this frame also supports horizontal scrolling if the contents would be larger than the size of the scroll frame. Do not place content inside this frame directly, instead use [GetScrollContent()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#getscrollcontent) to fetch the content frame. By default, this frame type attempts to fill its parent size unless given explicit dimensions.
 [](description-end)
 
 #### Parameters
@@ -900,24 +903,24 @@ DCEI.SetBackgroundImage(frame5, "frame01_yellow")
 
 [](extra-section-start)
 #### Related
-- [HStack](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhstack)
-- [GetScrollContent()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#getscrollcontent)
-- [SetScrollPosition()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrollposition)
-- [GetScrollPosition()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#getscrollposition)
-- [SetScrollInertia()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrollinertia)
-- [SetEnableScroll()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setenablescroll)
-- [SetScrollDecelerationRate()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrolldecelerationrate)
-- [SetScrollContentAlignment()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrollcontentalignment)
-- [AnimateScrollPosition()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#animatescrollposition)
+- [HStack](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhstack)
+- [GetScrollContent()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#getscrollcontent)
+- [SetScrollPosition()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrollposition)
+- [GetScrollPosition()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#getscrollposition)
+- [SetScrollInertia()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrollinertia)
+- [SetEnableScroll()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setenablescroll)
+- [SetScrollDecelerationRate()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrolldecelerationrate)
+- [SetScrollContentAlignment()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrollcontentalignment)
+- [AnimateScrollPosition()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#animatescrollposition)
 [](extra-section-end)
 
-## Transform CreateVScrollFrame(Transform parent)
+## Transform CreateVScrollFrame(Transform parent) {Transform-CreateVScrollFrameTransform-parent}
 ```cs
 Transform CreateVScrollFrame(Transform parent)
 ```
 #### Description
 [](description-start)
-Creates a new vertically scrolling frame. This frame functions similarly to a [VStack](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvstack), in that it will arrange its child frames vertically, however this frame also supports vertical scrolling if the contents would be larger than the size of the scroll frame. Do not place content inside this frame directly, instead use [GetScrollContent()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#getscrollcontent) to fetch the content frame. By default, this frame type attempts to fill its parent size unless given explicit dimensions.
+Creates a new vertically scrolling frame. This frame functions similarly to a [VStack](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvstack), in that it will arrange its child frames vertically, however this frame also supports vertical scrolling if the contents would be larger than the size of the scroll frame. Do not place content inside this frame directly, instead use [GetScrollContent()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#getscrollcontent) to fetch the content frame. By default, this frame type attempts to fill its parent size unless given explicit dimensions.
 [](description-end)
 
 #### Parameters
@@ -960,24 +963,24 @@ DCEI.SetBackgroundImage(frame5, "frame01_yellow")
 
 [](extra-section-start)
 #### Related
-- [VStack](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvstack)
-- [GetScrollContent()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#getscrollcontent)
-- [SetScrollPosition()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrollposition)
-- [GetScrollPosition()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#getscrollposition)
-- [SetScrollInertia()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrollinertia)
-- [SetEnableScroll()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setenablescroll)
-- [SetScrollDecelerationRate()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrolldecelerationrate)
-- [SetScrollContentAlignment()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrollcontentalignment)
-- [AnimateScrollPosition()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#animatescrollposition)
+- [VStack](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvstack)
+- [GetScrollContent()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#getscrollcontent)
+- [SetScrollPosition()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrollposition)
+- [GetScrollPosition()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#getscrollposition)
+- [SetScrollInertia()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrollinertia)
+- [SetEnableScroll()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setenablescroll)
+- [SetScrollDecelerationRate()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrolldecelerationrate)
+- [SetScrollContentAlignment()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrollcontentalignment)
+- [AnimateScrollPosition()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#animatescrollposition)
 [](extra-section-end)
 
-## Transform CreateScrollFrame(Transform parent)
+## Transform CreateScrollFrame(Transform parent) {Transform-CreateScrollFrameTransform-parent}
 ```cs
 Transform CreateScrollFrame(Transform parent)
 ```
 #### Description
 [](description-start)
-Creates a horizontally and vertically scrolling frame. Useful for making scrollable maps. Do not place content inside this frame directly, instead use [GetScrollContent()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#getscrollcontent)] to fetch the content frame. By default, this frame type attempts to fill its parent size unless given explicit dimensions.
+Creates a horizontally and vertically scrolling frame. Useful for making scrollable maps. Do not place content inside this frame directly, instead use [GetScrollContent()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#getscrollcontent)] to fetch the content frame. By default, this frame type attempts to fill its parent size unless given explicit dimensions.
 [](description-end)
 
 #### Parameters
@@ -1006,17 +1009,17 @@ DCEI.SetBackgroundImageColor(small_content, 0, 1, 0, 0.4)
 
 [](extra-section-start)
 #### Related
-- [GetScrollContent()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#getscrollcontent)
-- [SetScrollPosition2D()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrollposition2d)
-- [GetScrollPosition2D()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#Getscrollposition2d)
-- [SetScrollInertia()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrollinertia)
-- [SetEnableScroll()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setenablescroll)
-- [SetScrollDecelerationRate()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrolldecelerationrate)
-- [SetScrollContentAlignment()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrollcontentalignment)
-- [AnimateScrollPosition2D()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#animatescrollposition2d)
+- [GetScrollContent()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#getscrollcontent)
+- [SetScrollPosition2D()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrollposition2d)
+- [GetScrollPosition2D()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#Getscrollposition2d)
+- [SetScrollInertia()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrollinertia)
+- [SetEnableScroll()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setenablescroll)
+- [SetScrollDecelerationRate()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrolldecelerationrate)
+- [SetScrollContentAlignment()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrollcontentalignment)
+- [AnimateScrollPosition2D()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#animatescrollposition2d)
 [](extra-section-end)
 
-## int GetFrameIndexInParent(Transform item)
+## int GetFrameIndexInParent(Transform item) {int-GetFrameIndexInParentTransform-item}
 ```cs
 int GetFrameIndexInParent(Transform item)
 ```
@@ -1061,7 +1064,7 @@ DCEI.LogMessage("The child index of 'frame4' is: " .. frame_index)
 
 [](extra-section-end)
 
-## void SetFrameIndexInParent(Transform item, int index)
+## void SetFrameIndexInParent(Transform item, int index) {void-SetFrameIndexInParentTransform-item-int-index}
 ```cs
 void SetFrameIndexInParent(Transform item, int index)
 ```

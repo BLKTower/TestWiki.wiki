@@ -10,11 +10,11 @@
 
 ***
 
-# [Ui XML Reference](https://github.com/funovus/editor-wiki/wiki/Ui-XML)\\VScroll
+# [Ui XML Reference](Ui-XML)\\VScroll
 
 [](overview-start)
 
-A scrollable frame that stacks children frames vertically. By default, this frame type attempts to fill its parent size unless given explicit dimensions. To set [padding](https://github.com/funovus/editor-wiki/wiki/Ui-XML-CommonAttributes#padding) and [spacing](https://github.com/funovus/editor-wiki/wiki/Ui-XML-CommonAttributes#spacing) for the child frames, the child frames should be placed in a [ScrollContent](https://github.com/funovus/editor-wiki/wiki/Ui-XML-ScrollContent) element. Unlike the Trigger API version, placing the child frames directly under the VScroll itself (omitting the ScrollContent) will still work.
+A scrollable frame that stacks children frames vertically. By default, this frame type attempts to fill its parent size unless given explicit dimensions. To set [padding](Ui-XML-CommonAttributes#padding) and [spacing](Ui-XML-CommonAttributes#spacing) for the child frames, the child frames should be placed in a [ScrollContent](Ui-XML-ScrollContent) element. Unlike the Trigger API version, placing the child frames directly under the VScroll itself (omitting the ScrollContent) will still work.
 
 #### Example Usage
 [](example-usage-start)
@@ -35,11 +35,11 @@ This XML produces the following UI:
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [NewVScroll()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvscroll)
+- [NewVScroll()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvscroll)
 
 #### Related UI XML Properties:
-- [spacing](https://github.com/funovus/editor-wiki/wiki/Ui-XML-CommonAttributes#spacing)
-- [ScrollContent](https://github.com/funovus/editor-wiki/wiki/Ui-XML-ScrollContent)
+- [spacing](Ui-XML-CommonAttributes#spacing)
+- [ScrollContent](Ui-XML-ScrollContent)
 [](extra-section-end)
 
 [](overview-end)
@@ -74,7 +74,7 @@ The inertia status of the VScroll frame, where `true` is enabled and `false` is 
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetScrollInertia()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrollinertia)
+- [SetScrollInertia()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrollinertia)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -110,7 +110,7 @@ VScroll deceleration from the above example usage:
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetScrollDecelerationRate()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrolldecelerationrate)
+- [SetScrollDecelerationRate()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrolldecelerationrate)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -142,7 +142,7 @@ The reverse status of the VScroll frame, where `true` reverses the order in whic
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetReverseLayoutOrder()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setreverselayoutorder)
+- [SetReverseLayoutOrder()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setreverselayoutorder)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -174,7 +174,7 @@ The content alignment of the VScroll frame. This value determines where the init
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetScrollContentAlignment()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrollcontentalignment)
+- [SetScrollContentAlignment()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrollcontentalignment)
 [](extra-section-end)
 
 [](manual-wiki-end)

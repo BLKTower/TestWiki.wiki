@@ -1,5 +1,6 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
 - [Trigger API Reference\DCEI Functions\Tutorial](#trigger-api-referencedcei-functionstutorial)
   * [void ShowPositionHelper(float x, float z)](#void-showpositionhelperfloat-x-float-z)
@@ -9,17 +10,19 @@
   * [void WhitelistPosition(float x, float z, float radius)](#void-whitelistpositionfloat-x-float-z-float-radius)
   * [void WhitelistUi(Transform ui)](#void-whitelistuitransform-ui)
   * [void UnblockGameWorld()](#void-unblockgameworld)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [Trigger API Reference](https://github.com/BLKTower/TestWiki/wiki/Trigger-API-Reference)\\DCEI Functions\Tutorial
+# [Trigger API Reference](Trigger-API-Reference)\\DCEI Functions\Tutorial {Trigger-API-ReferenceDCEI-FunctionsTutorial}
 
 [](overview-start)
 
 [](overview-end)
 
-## void ShowPositionHelper(float x, float z)
+## void ShowPositionHelper(float x, float z) {void-ShowPositionHelperfloat-x-float-z}
 ```cs
 void ShowPositionHelper(float x, float z)
 ```
@@ -45,7 +48,7 @@ DCEI.ShowPositionHelper(16, 16)
 
 [](extra-section-end)
 
-## void HidePositionHelper()
+## void HidePositionHelper() {void-HidePositionHelper}
 ```cs
 void HidePositionHelper()
 ```
@@ -65,7 +68,7 @@ DCEI.HidePositionHelper()
 
 [](extra-section-end)
 
-## void BlockGameWorld()
+## void BlockGameWorld() {void-BlockGameWorld}
 ```cs
 void BlockGameWorld()
 ```
@@ -85,7 +88,7 @@ DCEI.BlockGameWorld()
 
 [](extra-section-end)
 
-## void WhitelistUnit(unit u)
+## void WhitelistUnit(unit u) {void-WhitelistUnitunit-u}
 ```cs
 void WhitelistUnit(unit u)
 ```
@@ -110,7 +113,7 @@ DCEI.WhitelistUnit(unit)
 
 [](extra-section-end)
 
-## void WhitelistPosition(float x, float z, float radius)
+## void WhitelistPosition(float x, float z, float radius) {void-WhitelistPositionfloat-x-float-z-float-radius}
 ```cs
 void WhitelistPosition(float x, float z, float radius)
 ```
@@ -137,7 +140,7 @@ DCEI.WhitelistPosition(20, 16, 2)
 
 [](extra-section-end)
 
-## void WhitelistUi(Transform ui)
+## void WhitelistUi(Transform ui) {void-WhitelistUiTransform-ui}
 ```cs
 void WhitelistUi(Transform ui)
 ```
@@ -162,7 +165,7 @@ DCEI.WhitelistUi(button)
 
 [](extra-section-end)
 
-## void UnblockGameWorld()
+## void UnblockGameWorld() {void-UnblockGameWorld}
 ```cs
 void UnblockGameWorld()
 ```

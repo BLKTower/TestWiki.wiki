@@ -1,15 +1,18 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
 - [Trigger API Reference\DCEI Functions\Event](#trigger-api-referencedcei-functionsevent)
   * [void Event.Log(string key, object table)](#void-eventlogstring-key-object-table)
   * [void Event.SetUserProperty(string key, object value)](#void-eventsetuserpropertystring-key-object-value)
   * [void Event.SetGameState(string state)](#void-eventsetgamestatestring-state)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [Trigger API Reference](https://github.com/BLKTower/TestWiki/wiki/Trigger-API-Reference)\\DCEI Functions\Event
+# [Trigger API Reference](Trigger-API-Reference)\\DCEI Functions\Event {Trigger-API-ReferenceDCEI-FunctionsEvent}
 
 [](overview-start)
 Used for live game analytics.
@@ -19,7 +22,7 @@ Notes: there are some restrictions on event names, parameter names, and values:
 - Parameter value must be less than 100 characters.
 [](overview-end)
 
-## void Event.Log(string key, object table)
+## void Event.Log(string key, object table) {void-EventLogstring-key-object-table}
 ```cs
 void Event.Log(string key, object table)
 ```
@@ -52,7 +55,7 @@ DCEI.Event.Log(key, table)
 
 [](extra-section-end)
 
-## void Event.SetUserProperty(string key, object value)
+## void Event.SetUserProperty(string key, object value) {void-EventSetUserPropertystring-key-object-value}
 ```cs
 void Event.SetUserProperty(string key, object value)
 ```
@@ -81,7 +84,7 @@ DCEI.Event.SetUserProperty(key, value)
 
 [](extra-section-end)
 
-## void Event.SetGameState(string state)
+## void Event.SetGameState(string state) {void-EventSetGameStatestring-state}
 ```cs
 void Event.SetGameState(string state)
 ```

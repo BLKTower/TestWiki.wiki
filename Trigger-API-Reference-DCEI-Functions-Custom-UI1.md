@@ -1,7 +1,8 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
-- [Trigger API Reference\DCEI Functions\Custom UI (2/7)](#trigger-api-referencedcei-functionscustom-ui-27)
+- [Trigger API Reference\DCEI Functions\Custom UI (2/8)](#trigger-api-referencedcei-functionscustom-ui-28)
   * [int GetChildrenFrameCount(Transform parent)](#int-getchildrenframecounttransform-parent)
   * [Transform CreateButtonFrame(Transform parent)](#transform-createbuttonframetransform-parent)
   * [Transform CreateTextFrame(Transform parent)](#transform-createtextframetransform-parent)
@@ -23,29 +24,31 @@
   * [Tweener AnimateCameraFrameViewportRotation(Transform ui, float x, float y, float z, float duration, string ease)](#tweener-animatecameraframeviewportrotationtransform-ui-float-x-float-y-float-z-float-duration-string-ease)
   * [Tweener AnimateCameraFrameOrthographicViewportSize(Transform ui, float size, float duration, string ease)](#tweener-animatecameraframeorthographicviewportsizetransform-ui-float-size-float-duration-string-ease)
   * [void SetCameraFrameCullingMask(Transform ui, int mask)](#void-setcameraframecullingmasktransform-ui-int-mask)
+  * [void SetCameraFrameBackgroundColor(Transform ui, ColorRGBA color)](#void-setcameraframebackgroundcolortransform-ui-colorrgba-color)
   * [void SetCameraFrameBackgroundColorRGBA(Transform ui, ColorRGBA color)](#void-setcameraframebackgroundcolorrgbatransform-ui-colorrgba-color)
   * [void SetCameraFrameViewportOrthographic(Transform ui, bool set)](#void-setcameraframeviewportorthographictransform-ui-bool-set)
   * [void SetCameraFrameOrthographicViewportSize(Transform ui, float size)](#void-setcameraframeorthographicviewportsizetransform-ui-float-size)
   * [Transform CreateMiniMapFrame(Transform parent, bool hideTerrain)](#transform-createminimapframetransform-parent-bool-hideterrain)
+  * [void SetCameraFrameEffectColor(Transform ui, ColorRGB color, float saturation, float contrast, float brightness)](#void-setcameraframeeffectcolortransform-ui-colorrgb-color-float-saturation-float-contrast-float-brightness)
   * [void SetCameraFrameEffectColorRGB(Transform ui, ColorRGB color, float saturation, float contrast, float brightness)](#void-setcameraframeeffectcolorrgbtransform-ui-colorrgb-color-float-saturation-float-contrast-float-brightness)
   * [Transform GetScrollFrameContent(Transform parent)](#transform-getscrollframecontenttransform-parent)
   * [void SetScrollFrameScrollPosition(Transform ui, float position)](#void-setscrollframescrollpositiontransform-ui-float-position)
-  * [float GetScrollFrameScrollPosition(Transform ui)](#float-getscrollframescrollpositiontransform-ui)
-  * [void SetScrollFrameScrollPosition2D(Transform ui, Float2 position)](#void-setscrollframescrollposition2dtransform-ui-float2-position)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [Trigger API Reference](https://github.com/BLKTower/TestWiki/wiki/Trigger-API-Reference)\\DCEI Functions\Custom UI (2/7)
+# [Trigger API Reference](Trigger-API-Reference)\\DCEI Functions\Custom UI (2/8) {Trigger-API-ReferenceDCEI-FunctionsCustom-UI-28}
 
 [](overview-start)
 ## See Also
-- [Trigger API Reference\DCEI Functions\Custom UI (1/4)](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0)
-- [Trigger API Reference\DCEI Functions\Custom UI (3/4)](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2)
-- [Trigger API Reference\DCEI Functions\Custom UI (4/4)](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3)
+- [Trigger API Reference\DCEI Functions\Custom UI (1/4)](Trigger-API-Reference-DCEI-Functions-Custom-UI0)
+- [Trigger API Reference\DCEI Functions\Custom UI (3/4)](Trigger-API-Reference-DCEI-Functions-Custom-UI2)
+- [Trigger API Reference\DCEI Functions\Custom UI (4/4)](Trigger-API-Reference-DCEI-Functions-Custom-UI3)
 [](overview-end)
 
-## int GetChildrenFrameCount(Transform parent)
+## int GetChildrenFrameCount(Transform parent) {int-GetChildrenFrameCountTransform-parent}
 ```cs
 int GetChildrenFrameCount(Transform parent)
 ```
@@ -99,7 +102,7 @@ DCEI.LogMessage("The number of child frames for 'hscroll_frame': " .. child_fram
 
 [](extra-section-end)
 
-## Transform CreateButtonFrame(Transform parent)
+## Transform CreateButtonFrame(Transform parent) {Transform-CreateButtonFrameTransform-parent}
 ```cs
 Transform CreateButtonFrame(Transform parent)
 ```
@@ -123,20 +126,20 @@ DCEI.SetSize(button, 120, 50)
 
 [](extra-section-start)
 #### Related
-- [SetEnableButtonExpression()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setenablebuttonexpression)
-- [SetOnDownCallback()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setondowncallback)
-- [SetOnUpCallback()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setonupcallback)
-- [SetOnClickCallback()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setonclickcallback)
-- [SetButtonClickSound()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbuttonclicksound)
-- [SetPauseButton()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#setpausebutton)
-- [SetPauseMenuResumeButton()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#setpausemenuresumebutton)
-- [SetPauseMenuQuitButton()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#setpausemenuquitbutton)
-- [SetPauseMenuRestartButton()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#setpausemenurestartbutton)
-- [SetPauseMenuPlayLevelButton()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#setpausemenuplaylevelbutton)
-- [SetPauseMenuSettingsButton()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#setpausemenusettingsbutton)
+- [SetEnableButtonExpression()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setenablebuttonexpression)
+- [SetOnDownCallback()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setondowncallback)
+- [SetOnUpCallback()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setonupcallback)
+- [SetOnClickCallback()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setonclickcallback)
+- [SetButtonClickSound()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbuttonclicksound)
+- [SetPauseButton()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#setpausebutton)
+- [SetPauseMenuResumeButton()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#setpausemenuresumebutton)
+- [SetPauseMenuQuitButton()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#setpausemenuquitbutton)
+- [SetPauseMenuRestartButton()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#setpausemenurestartbutton)
+- [SetPauseMenuPlayLevelButton()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#setpausemenuplaylevelbutton)
+- [SetPauseMenuSettingsButton()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#setpausemenusettingsbutton)
 [](extra-section-end)
 
-## Transform CreateTextFrame(Transform parent)
+## Transform CreateTextFrame(Transform parent) {Transform-CreateTextFrameTransform-parent}
 ```cs
 Transform CreateTextFrame(Transform parent)
 ```
@@ -160,29 +163,29 @@ DCEI.SetText(text, "Button")
 
 [](extra-section-start)
 #### Related
-- [SetTextRtlSupport()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextrtlsupport)
-- [SetTextAlignment()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextalignment)
-- [SetTextWrapping()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextwrapping)
-- [SetTextOverflow()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextoverflow)
-- [SetText()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settext)
-- [SetTextExpression()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextexpression)
-- [SetTextFontSize()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextfontsize)
-- [SetTextFontSizeMin()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextfontsizemin)
-- [SetTextFontSizeMax()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextfontsizemax)
-- [SetTextColor()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextcolor)
-- [SetTextOutline()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextoutline)
-- [SetTextShadow()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextshadow)
-- [SetTextOutlineOutside()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextoutlineoutside)
-- [SetTextOutlineColor()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextoutlinecolor)
-- [SetTextOutlineWidth()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextoutlinewidth)
-- [SetTextOutlineSoftness()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextoutlinesoftness)
-- [SetTextShadowWidth()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextshadowwidth)
-- [SetTextShadowColor()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextshadowcolor)
-- [SetTextShadowSoftness()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextshadowsoftness)
-- [SetTextShadowDirection()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextshadowdirection)
+- [SetTextRtlSupport()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextrtlsupport)
+- [SetTextAlignment()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextalignment)
+- [SetTextWrapping()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextwrapping)
+- [SetTextOverflow()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextoverflow)
+- [SetText()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settext)
+- [SetTextExpression()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextexpression)
+- [SetTextFontSize()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextfontsize)
+- [SetTextFontSizeMin()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextfontsizemin)
+- [SetTextFontSizeMax()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextfontsizemax)
+- [SetTextColor()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextcolor)
+- [SetTextOutline()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextoutline)
+- [SetTextShadow()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextshadow)
+- [SetTextOutlineOutside()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextoutlineoutside)
+- [SetTextOutlineColor()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextoutlinecolor)
+- [SetTextOutlineWidth()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextoutlinewidth)
+- [SetTextOutlineSoftness()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextoutlinesoftness)
+- [SetTextShadowWidth()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextshadowwidth)
+- [SetTextShadowColor()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextshadowcolor)
+- [SetTextShadowSoftness()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextshadowsoftness)
+- [SetTextShadowDirection()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextshadowdirection)
 [](extra-section-end)
 
-## Transform CreateUserInputTextFrame(Transform parent)
+## Transform CreateUserInputTextFrame(Transform parent) {Transform-CreateUserInputTextFrameTransform-parent}
 ```cs
 Transform CreateUserInputTextFrame(Transform parent)
 ```
@@ -207,13 +210,13 @@ DCEI.SetUserInputText(input_text, "pretend I'm user input text")
 
 [](extra-section-start)
 #### Related
-- [SetUserInputText()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setuserinputtext)
-- [SetUserInputTextFontSize()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setuserinputtextfontsize)
-- [SetUserInputTextColor()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setuserinputtextcolor)
-- [SetUserInputTextWrapping()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setuserinputtextwrapping)
+- [SetUserInputText()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setuserinputtext)
+- [SetUserInputTextFontSize()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setuserinputtextfontsize)
+- [SetUserInputTextColor()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setuserinputtextcolor)
+- [SetUserInputTextWrapping()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setuserinputtextwrapping)
 [](extra-section-end)
 
-## Transform CreateInputFrame(Transform parent)
+## Transform CreateInputFrame(Transform parent) {Transform-CreateInputFrameTransform-parent}
 ```cs
 Transform CreateInputFrame(Transform parent)
 ```
@@ -237,19 +240,19 @@ DCEI.SetSize(input, 300, 50)
 
 [](extra-section-start)
 #### Related
-- [GetInputText()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#getinputtext)
-- [SetInputText()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setinputtext)
-- [SetInputTextFontSize()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setinputtextfontsize)
-- [SetInputTextColor()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setinputtextcolor)
-- [SetInputTextOutline()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setinputtextoutline)
-- [SetInputTextWrapping()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setinputtextwrapping)
-- [SetInputPlaceholder()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setinputplaceholder)
-- [SetInputPlaceholderFontSize()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setinputplaceholderfontsize)
-- [SetInputPlaceholderColor()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setinputplaceholdercolor)
-- [SetInputPlaceholderOutline()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setinputplaceholderoutline)
+- [GetInputText()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#getinputtext)
+- [SetInputText()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setinputtext)
+- [SetInputTextFontSize()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setinputtextfontsize)
+- [SetInputTextColor()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setinputtextcolor)
+- [SetInputTextOutline()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setinputtextoutline)
+- [SetInputTextWrapping()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setinputtextwrapping)
+- [SetInputPlaceholder()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setinputplaceholder)
+- [SetInputPlaceholderFontSize()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setinputplaceholderfontsize)
+- [SetInputPlaceholderColor()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setinputplaceholdercolor)
+- [SetInputPlaceholderOutline()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setinputplaceholderoutline)
 [](extra-section-end)
 
-## Transform CreateFrameFromXml(Transform parent, string name)
+## Transform CreateFrameFromXml(Transform parent, string name) {Transform-CreateFrameFromXmlTransform-parent-string-name}
 ```cs
 Transform CreateFrameFromXml(Transform parent, string name)
 ```
@@ -274,11 +277,11 @@ local custom_ui_frame = DCEI.NewUiFromXml(DCEI.GetUiRoot(), "MyCustomUi")
 
 [](extra-section-start)
 #### Related
-- [Using XML For UI Guide](https://github.com/funovus/editor-wiki/wiki/Using-XML-For-UI)
-- [UI XML Attributes](https://github.com/funovus/editor-wiki/wiki/Ui-XML)
+- [Using XML For UI Guide](Using-XML-For-UI)
+- [UI XML Attributes](Ui-XML)
 [](extra-section-end)
 
-## void UpdateFrame(Transform ui, object callback)
+## void UpdateFrame(Transform ui, object callback) {void-UpdateFrameTransform-ui-object-callback}
 ```cs
 void UpdateFrame(Transform ui, object callback)
 ```
@@ -311,13 +314,13 @@ DCEI.UpdateUi(inactive_parent, CreateChildFrame)
 
 [](extra-section-end)
 
-## object GetFrameState(Transform ui)
+## object GetFrameState(Transform ui) {object-GetFrameStateTransform-ui}
 ```cs
 object GetFrameState(Transform ui)
 ```
 #### Description
 [](description-start)
-Returns the XML UI [state](https://github.com/funovus/editor-wiki/wiki/Ui-XML-State) as a table for the given UI element. Updating the table values in script will update the state of the UI element.
+Returns the XML UI [state](Ui-XML-State) as a table for the given UI element. Updating the table values in script will update the state of the UI element.
 [](description-end)
 
 #### Parameters
@@ -340,7 +343,7 @@ state.mode = "default"
 
 [](extra-section-end)
 
-## Transform GetChildFrameById(Transform ui, string id)
+## Transform GetChildFrameById(Transform ui, string id) {Transform-GetChildFrameByIdTransform-ui-string-id}
 ```cs
 Transform GetChildFrameById(Transform ui, string id)
 ```
@@ -367,7 +370,7 @@ local background_frame = DCEI.FindXmlUiById(parent, "Background")
 
 [](extra-section-end)
 
-## object GetXmlFrames()
+## object GetXmlFrames() {object-GetXmlFrames}
 ```cs
 object GetXmlFrames()
 ```
@@ -387,7 +390,7 @@ local xml_frames = DCEI.GetXmlFrames()
 
 [](extra-section-end)
 
-## object GetChildrenFramesIdAndFrameType(Transform ui)
+## object GetChildrenFramesIdAndFrameType(Transform ui) {object-GetChildrenFramesIdAndFrameTypeTransform-ui}
 ```cs
 object GetChildrenFramesIdAndFrameType(Transform ui)
 ```
@@ -413,7 +416,7 @@ local child_frames = DCEI.GetXmlUiChildrenFrames(parent)
 
 [](extra-section-end)
 
-## bool IsUiRootFrame(Transform ui)
+## bool IsUiRootFrame(Transform ui) {bool-IsUiRootFrameTransform-ui}
 ```cs
 bool IsUiRootFrame(Transform ui)
 ```
@@ -441,7 +444,7 @@ DCEI.LogMessage(tostring(xml_root))
 
 [](extra-section-end)
 
-## void SetCameraFrameViewportSize(Transform ui, int x, int y, bool discardDepth)
+## void SetCameraFrameViewportSize(Transform ui, int x, int y, bool discardDepth) {void-SetCameraFrameViewportSizeTransform-ui-int-x-int-y-bool-discardDepth}
 ```cs
 void SetCameraFrameViewportSize(Transform ui, int x, int y, bool discardDepth)
 ```
@@ -486,10 +489,10 @@ DCEI.TriggerAddTimerEventElapsed(
 
 [](extra-section-start)
 #### Related
-- [NewCameraFrame()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newcameraframe)
+- [NewCameraFrame()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newcameraframe)
 [](extra-section-end)
 
-## void SetCameraFrameViewportPosition(Transform ui, float x, float y, float z)
+## void SetCameraFrameViewportPosition(Transform ui, float x, float y, float z) {void-SetCameraFrameViewportPositionTransform-ui-float-x-float-y-float-z}
 ```cs
 void SetCameraFrameViewportPosition(Transform ui, float x, float y, float z)
 ```
@@ -534,10 +537,10 @@ DCEI.TriggerAddTimerEventElapsed(
 
 [](extra-section-start)
 #### Related
-- [NewCameraFrame()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newcameraframe)
+- [NewCameraFrame()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newcameraframe)
 [](extra-section-end)
 
-## void SetCameraFrameViewportRotation(Transform ui, float x, float y, float z)
+## void SetCameraFrameViewportRotation(Transform ui, float x, float y, float z) {void-SetCameraFrameViewportRotationTransform-ui-float-x-float-y-float-z}
 ```cs
 void SetCameraFrameViewportRotation(Transform ui, float x, float y, float z)
 ```
@@ -582,10 +585,10 @@ DCEI.TriggerAddTimerEventElapsed(
 
 [](extra-section-start)
 #### Related
-- [NewCameraFrame()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newcameraframe)
+- [NewCameraFrame()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newcameraframe)
 [](extra-section-end)
 
-## void SetGridFrameCellWidth(Transform ui, float width)
+## void SetGridFrameCellWidth(Transform ui, float width) {void-SetGridFrameCellWidthTransform-ui-float-width}
 ```cs
 void SetGridFrameCellWidth(Transform ui, float width)
 ```
@@ -609,10 +612,10 @@ DCEI.SetGridCellWidth(test, 100)
 
 [](extra-section-start)
 #### Related
-- [NewGrid()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newgrid)
+- [NewGrid()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newgrid)
 [](extra-section-end)
 
-## void SetGridFrameCellHeight(Transform ui, float height)
+## void SetGridFrameCellHeight(Transform ui, float height) {void-SetGridFrameCellHeightTransform-ui-float-height}
 ```cs
 void SetGridFrameCellHeight(Transform ui, float height)
 ```
@@ -636,16 +639,16 @@ DCEI.SetGridCellHeight(test, 100)
 
 [](extra-section-start)
 #### Related
-- [NewGrid()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newgrid)
+- [NewGrid()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newgrid)
 [](extra-section-end)
 
-## Tweener AnimateCameraFrameViewportPosition(Transform ui, float x, float y, float z, float duration, string ease)
+## Tweener AnimateCameraFrameViewportPosition(Transform ui, float x, float y, float z, float duration, string ease) {Tweener-AnimateCameraFrameViewportPositionTransform-ui-float-x-float-y-float-z-float-duration-string-ease}
 ```cs
 Tweener AnimateCameraFrameViewportPosition(Transform ui, float x, float y, float z, float duration, string ease)
 ```
 #### Description
 [](description-start)
-Animates a camera frame UI to a new position. Returns the UI animation for use in [SetAnimationLoops()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#setanimationloops) and [StopAnimationLoops()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops).
+Animates a camera frame UI to a new position. Returns the UI animation for use in [SetAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#setanimationloops) and [StopAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops).
 [](description-end)
 
 #### Parameters
@@ -718,18 +721,18 @@ DCEI.SetOnClickCallback(
 
 [](extra-section-start)
 #### Related
-- [NewCameraFrame()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newcameraframe)
-- [SetAnimationLoops()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#setanimationloops)
-- [StopAnimationLoops()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops)
+- [NewCameraFrame()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newcameraframe)
+- [SetAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#setanimationloops)
+- [StopAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops)
 [](extra-section-end)
 
-## Tweener AnimateCameraFrameViewportRotation(Transform ui, float x, float y, float z, float duration, string ease)
+## Tweener AnimateCameraFrameViewportRotation(Transform ui, float x, float y, float z, float duration, string ease) {Tweener-AnimateCameraFrameViewportRotationTransform-ui-float-x-float-y-float-z-float-duration-string-ease}
 ```cs
 Tweener AnimateCameraFrameViewportRotation(Transform ui, float x, float y, float z, float duration, string ease)
 ```
 #### Description
 [](description-start)
-Animates a camera frame UI to a new rotation. Returns the UI animation for use in [SetAnimationLoops()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#setanimationloops) and [StopAnimationLoops()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops).
+Animates a camera frame UI to a new rotation. Returns the UI animation for use in [SetAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#setanimationloops) and [StopAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops).
 [](description-end)
 
 #### Parameters
@@ -802,18 +805,18 @@ DCEI.SetOnClickCallback(
 
 [](extra-section-start)
 #### Related
-- [NewCameraFrame()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newcameraframe)
-- [SetAnimationLoops()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#setanimationloops)
-- [StopAnimationLoops()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops)
+- [NewCameraFrame()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newcameraframe)
+- [SetAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#setanimationloops)
+- [StopAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops)
 [](extra-section-end)
 
-## Tweener AnimateCameraFrameOrthographicViewportSize(Transform ui, float size, float duration, string ease)
+## Tweener AnimateCameraFrameOrthographicViewportSize(Transform ui, float size, float duration, string ease) {Tweener-AnimateCameraFrameOrthographicViewportSizeTransform-ui-float-size-float-duration-string-ease}
 ```cs
 Tweener AnimateCameraFrameOrthographicViewportSize(Transform ui, float size, float duration, string ease)
 ```
 #### Description
 [](description-start)
-Animates a camera frame UI to a new orthographic size. Returns the UI animation for use in [SetAnimationLoops()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#setanimationloops) and [StopAnimationLoops()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops).
+Animates a camera frame UI to a new orthographic size. Returns the UI animation for use in [SetAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#setanimationloops) and [StopAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops).
 [](description-end)
 
 #### Parameters
@@ -864,14 +867,14 @@ local animation = DCEI.AnimateCameraFrameOrthographicSize(camera, 2, 5, "Linear"
 
 [](extra-section-start)
 #### Related
-- [NewCameraFrame()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newcameraframe)
-- [SetAnimationLoops()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#setanimationloops)
-- [StopAnimationLoops()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops)
+- [NewCameraFrame()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newcameraframe)
+- [SetAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#setanimationloops)
+- [StopAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops)
 - [SetCameraFrameOrthographic()](#setcameraframeorthographic)
 - [SetCameraFrameOrthographicSize()](#setcameraframeorthographicsize)
 [](extra-section-end)
 
-## void SetCameraFrameCullingMask(Transform ui, int mask)
+## void SetCameraFrameCullingMask(Transform ui, int mask) {void-SetCameraFrameCullingMaskTransform-ui-int-mask}
 ```cs
 void SetCameraFrameCullingMask(Transform ui, int mask)
 ```
@@ -908,12 +911,12 @@ DCEI.SetCameraFrameCullingMask(camera, 1)
 
 [](extra-section-start)
 #### Related
-- [NewCameraFrame()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newcameraframe)
+- [NewCameraFrame()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newcameraframe)
 [](extra-section-end)
 
-## void SetCameraFrameBackgroundColorRGBA(Transform ui, ColorRGBA color)
+## void SetCameraFrameBackgroundColor(Transform ui, ColorRGBA color) {void-SetCameraFrameBackgroundColorTransform-ui-ColorRGBA-color}
 ```cs
-void SetCameraFrameBackgroundColorRGBA(Transform ui, ColorRGBA color)
+void SetCameraFrameBackgroundColor(Transform ui, ColorRGBA color)
 ```
 #### Description
 [](description-start)
@@ -934,7 +937,32 @@ void SetCameraFrameBackgroundColorRGBA(Transform ui, ColorRGBA color)
 
 [](extra-section-end)
 
-## void SetCameraFrameViewportOrthographic(Transform ui, bool set)
+## void SetCameraFrameBackgroundColorRGBA(Transform ui, ColorRGBA color) {void-SetCameraFrameBackgroundColorRGBATransform-ui-ColorRGBA-color}
+```cs
+void SetCameraFrameBackgroundColorRGBA(Transform ui, ColorRGBA color)
+```
+**:warning:Warning:warning::** This api was deprecated at 7/19/2022, and will be removed after 90 days.
+
+#### Description
+[](description-start)
+
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void SetCameraFrameViewportOrthographic(Transform ui, bool set) {void-SetCameraFrameViewportOrthographicTransform-ui-bool-set}
 ```cs
 void SetCameraFrameViewportOrthographic(Transform ui, bool set)
 ```
@@ -972,11 +1000,11 @@ DCEI.SetCameraFrameOrthographicSize(camera, 1)
 
 [](extra-section-start)
 #### Related
-- [NewCameraFrame()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newcameraframe)
-- [SetCameraFrameOrthographicSize()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframeorthographicsize)
+- [NewCameraFrame()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newcameraframe)
+- [SetCameraFrameOrthographicSize()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframeorthographicsize)
 [](extra-section-end)
 
-## void SetCameraFrameOrthographicViewportSize(Transform ui, float size)
+## void SetCameraFrameOrthographicViewportSize(Transform ui, float size) {void-SetCameraFrameOrthographicViewportSizeTransform-ui-float-size}
 ```cs
 void SetCameraFrameOrthographicViewportSize(Transform ui, float size)
 ```
@@ -1021,11 +1049,11 @@ DCEI.TriggerAddTimerEventElapsed(
 
 [](extra-section-start)
 #### Related
-- [NewCameraFrame()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newcameraframe)
-- [SetCameraFrameOrthographic()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframeorthographic)
+- [NewCameraFrame()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newcameraframe)
+- [SetCameraFrameOrthographic()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframeorthographic)
 [](extra-section-end)
 
-## Transform CreateMiniMapFrame(Transform parent, bool hideTerrain)
+## Transform CreateMiniMapFrame(Transform parent, bool hideTerrain) {Transform-CreateMiniMapFrameTransform-parent-bool-hideTerrain}
 ```cs
 Transform CreateMiniMapFrame(Transform parent, bool hideTerrain)
 ```
@@ -1051,23 +1079,23 @@ DCEI.SetSize(minimap, 200, 200)
 
 [](extra-section-start)
 #### Related
-- [SetCameraFrameSize()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframesize)
-- [SetCameraFramePosition()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframeposition)
-- [SetCameraFrameRotation()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframerotation)
-- [AnimateCameraFramePosition()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#animatecameraframeposition)
-- [AnimateCameraFrameRotation()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#animatecameraframerotation)
-- [AnimateCameraFrameOrthographicSize()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#animatecameraframeorthographicsize)
-- [SetCameraFrameCullingMask()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframecullingmask)
-- [SetUiCameraBackgroundColor()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#setuicamerabackgroundcolor)
-- [SetCameraFrameOrthographic()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframeorthographic)
-- [SetCameraFrameOrthographicSize()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframeorthographicsize)
-- [NewMiniMapFrame()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newminimapframe)
-- [Unit Mini Map Config](https://github.com/funovus/editor-wiki/wiki/Data-Unit#mini-map-config)
+- [SetCameraFrameSize()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframesize)
+- [SetCameraFramePosition()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframeposition)
+- [SetCameraFrameRotation()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframerotation)
+- [AnimateCameraFramePosition()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#animatecameraframeposition)
+- [AnimateCameraFrameRotation()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#animatecameraframerotation)
+- [AnimateCameraFrameOrthographicSize()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#animatecameraframeorthographicsize)
+- [SetCameraFrameCullingMask()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframecullingmask)
+- [SetUiCameraBackgroundColor()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#setuicamerabackgroundcolor)
+- [SetCameraFrameOrthographic()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframeorthographic)
+- [SetCameraFrameOrthographicSize()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframeorthographicsize)
+- [NewMiniMapFrame()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newminimapframe)
+- [Unit Mini Map Config](Data-Unit#mini-map-config)
 [](extra-section-end)
 
-## void SetCameraFrameEffectColorRGB(Transform ui, ColorRGB color, float saturation, float contrast, float brightness)
+## void SetCameraFrameEffectColor(Transform ui, ColorRGB color, float saturation, float contrast, float brightness) {void-SetCameraFrameEffectColorTransform-ui-ColorRGB-color-float-saturation-float-contrast-float-brightness}
 ```cs
-void SetCameraFrameEffectColorRGB(Transform ui, ColorRGB color, float saturation, float contrast, float brightness)
+void SetCameraFrameEffectColor(Transform ui, ColorRGB color, float saturation, float contrast, float brightness)
 ```
 #### Description
 [](description-start)
@@ -1088,7 +1116,32 @@ void SetCameraFrameEffectColorRGB(Transform ui, ColorRGB color, float saturation
 
 [](extra-section-end)
 
-## Transform GetScrollFrameContent(Transform parent)
+## void SetCameraFrameEffectColorRGB(Transform ui, ColorRGB color, float saturation, float contrast, float brightness) {void-SetCameraFrameEffectColorRGBTransform-ui-ColorRGB-color-float-saturation-float-contrast-float-brightness}
+```cs
+void SetCameraFrameEffectColorRGB(Transform ui, ColorRGB color, float saturation, float contrast, float brightness)
+```
+**:warning:Warning:warning::** This api was deprecated at 7/19/2022, and will be removed after 90 days.
+
+#### Description
+[](description-start)
+
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## Transform GetScrollFrameContent(Transform parent) {Transform-GetScrollFrameContentTransform-parent}
 ```cs
 Transform GetScrollFrameContent(Transform parent)
 ```
@@ -1112,18 +1165,18 @@ local content = DCEI.GetScrollContent(scroll)
 
 [](extra-section-start)
 #### Related
-- [NewHScroll()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhscroll)
-- [NewVScroll()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvscroll)
-- [NewScroll()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newscroll)
+- [NewHScroll()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhscroll)
+- [NewVScroll()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvscroll)
+- [NewScroll()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newscroll)
 [](extra-section-end)
 
-## void SetScrollFrameScrollPosition(Transform ui, float position)
+## void SetScrollFrameScrollPosition(Transform ui, float position) {void-SetScrollFrameScrollPositionTransform-ui-float-position}
 ```cs
 void SetScrollFrameScrollPosition(Transform ui, float position)
 ```
 #### Description
 [](description-start)
-Sets the scroll position for an [HScroll](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhscroll) or [VScroll](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvscroll) frames.
+Sets the scroll position for an [HScroll](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhscroll) or [VScroll](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvscroll) frames.
 [](description-end)
 
 #### Parameters
@@ -1153,92 +1206,8 @@ DCEI.SetBackgroundImageColor(frame2, 0, 0, 1, 1)
 
 [](extra-section-start)
 #### Related
-- [NewHScroll()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhscroll)
-- [NewVScroll()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvscroll)
-- [GetScrollPosition()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#getscrollposition)
-[](extra-section-end)
-
-## float GetScrollFrameScrollPosition(Transform ui)
-```cs
-float GetScrollFrameScrollPosition(Transform ui)
-```
-#### Description
-[](description-start)
-Returns the position of a scroll frame.
-[](description-end)
-
-#### Parameters
-[](parameters-start)
-- *Transform* `ui` the scroll frame (not the scroll content frame).
-[](parameters-end)
-
-#### Example Usage
-[](example-usage-start)
-```lua
-local vscroll_frame = DCEI.NewVScroll(DCEI.GetUiRoot())
-DCEI.SetSize(vscroll_frame, 200, 300)
-DCEI.SetBackgroundImageColor(vscroll_frame, 1, 0, 0, 0.3)
-DCEI.SetScrollPosition(vscroll_frame, 300)
-
-local content = DCEI.GetScrollContent(vscroll_frame)
-local frame1 = DCEI.NewFrame(content)
-DCEI.SetSize(frame1, 150, 400)
-DCEI.SetBackgroundImageColor(frame1, 1, 0, 0, 1)
-
-local frame2 = DCEI.NewFrame(content)
-DCEI.SetSize(frame2, 150, 400)
-DCEI.SetBackgroundImageColor(frame2, 0, 0, 1, 1)
-
-local scroll_pos = DCEI.GetScrollPosition(vscroll_frame)
-DCEI.LogMessage(scroll_pos)
-```
-[](example-usage-end)
-
-[](extra-section-start)
-#### Related
-- [NewHScroll()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhscroll)
-- [NewVScroll()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvscroll)
-- [SetScrollPosition()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrollposition)
-[](extra-section-end)
-
-## void SetScrollFrameScrollPosition2D(Transform ui, Float2 position)
-```cs
-void SetScrollFrameScrollPosition2D(Transform ui, Float2 position)
-```
-#### Description
-[](description-start)
-Sets the position of a [Scroll](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newscroll) frame.
-[](description-end)
-
-#### Parameters
-[](parameters-start)
-- *Transform* `ui` the scroll frame (not the scroll content frame).
-- *[Float2](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float2)* `position` the new scroll position.
-[](parameters-end)
-
-#### Example Usage
-[](example-usage-start)
-```lua
-local scroll = DCEI.NewScroll(DCEI.GetUiRoot())
-DCEI.SetSize(scroll, 500, 500)
-DCEI.SetBackgroundImageColor(scroll, 1, 0, 0, 0.3)
-
-local content = DCEI.GetScrollContent(scroll)
-local big_content = DCEI.NewFrame(content)
-DCEI.SetSize(big_content, 1000, 1000)
-DCEI.SetBackgroundImageColor(big_content, 0, 0, 1, 0.4)
-
-local small_content = DCEI.NewFrame(content)
-DCEI.SetSize(small_content, 100, 100)
-DCEI.SetBackgroundImageColor(small_content, 0, 1, 0, 0.4)
-
-DCEI.SetScrollPosition2D(scroll, {x = 0, y = 500})
-```
-[](example-usage-end)
-
-[](extra-section-start)
-#### Related
-- [NewScroll()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newscroll)
-- [GetScrollPosition2D()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#getscrollposition2d)
+- [NewHScroll()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhscroll)
+- [NewVScroll()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvscroll)
+- [GetScrollPosition()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#getscrollposition)
 [](extra-section-end)
 

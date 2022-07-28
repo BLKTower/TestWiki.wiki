@@ -19,7 +19,7 @@
 
 ***
 
-# [Ui XML Reference](https://github.com/funovus/editor-wiki/wiki/Ui-XML)\\Input
+# [Ui XML Reference](Ui-XML)\\Input
 
 [](overview-start)
 
@@ -37,7 +37,7 @@ This XML produces the following UI:
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [NewInput()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newinput)
+- [NewInput()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newinput)
 [](extra-section-end)
 
 [](overview-end)
@@ -63,8 +63,8 @@ The text in the input frame.
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetInputText()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setinputtext)
-- [GetInputText()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#getinputtext)
+- [SetInputText()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setinputtext)
+- [GetInputText()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#getinputtext)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -143,7 +143,7 @@ The font size for the input frame.
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetInputTextFontSize()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setinputtextfontsize)
+- [SetInputTextFontSize()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setinputtextfontsize)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -167,7 +167,7 @@ The font color for the input frame.
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetInputTextColor()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setinputtextcolor)
+- [SetInputTextColor()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setinputtextcolor)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -193,7 +193,7 @@ The text outline status for the input frame, where `true` enables the text outli
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetInputTextOutline()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setinputtextoutline)
+- [SetInputTextOutline()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setinputtextoutline)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -219,7 +219,7 @@ The font wrapping status for the input frame, where `true` enables font wrapping
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetInputTextWrapping()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setinputtextwrapping)
+- [SetInputTextWrapping()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setinputtextwrapping)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -245,7 +245,7 @@ The placeholder text for the input frame. This text is bolded and italicized by 
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetInputPlaceholder()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setinputplaceholder)
+- [SetInputPlaceholder()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setinputplaceholder)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -297,7 +297,7 @@ The placeholder text font size for the input frame.
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetInputPlaceholderFontSize()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setinputplaceholderfontsize)
+- [SetInputPlaceholderFontSize()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setinputplaceholderfontsize)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -321,7 +321,7 @@ The placeholder text color for the input frame.
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetInputPlaceholderColor()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setinputplaceholdercolor)
+- [SetInputPlaceholderColor()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setinputplaceholdercolor)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -374,7 +374,7 @@ The placeholder text outline status for the input frame, where `true` enables th
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetInputPlaceholderOutline()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setinputplaceholderoutline)
+- [SetInputPlaceholderOutline()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setinputplaceholderoutline)
 [](extra-section-end)
 
 [](manual-wiki-end)

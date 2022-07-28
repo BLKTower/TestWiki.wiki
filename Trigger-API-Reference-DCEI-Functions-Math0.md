@@ -1,21 +1,24 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
 - [Trigger API Reference\DCEI Functions\Math](#trigger-api-referencedcei-functionsmath)
   * [float Random(float min, float max)](#float-randomfloat-min-float-max)
   * [object CreateRandomGenerator(int seed)](#object-createrandomgeneratorint-seed)
   * [int NextRandomInteger(object generator, int max)](#int-nextrandomintegerobject-generator-int-max)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [Trigger API Reference](https://github.com/BLKTower/TestWiki/wiki/Trigger-API-Reference)\\DCEI Functions\Math
+# [Trigger API Reference](Trigger-API-Reference)\\DCEI Functions\Math {Trigger-API-ReferenceDCEI-FunctionsMath}
 
 [](overview-start)
 
 [](overview-end)
 
-## float Random(float min, float max)
+## float Random(float min, float max) {float-Randomfloat-min-float-max}
 ```cs
 float Random(float min, float max)
 ```
@@ -41,7 +44,7 @@ local random_float = DCEI.Random(1, 10)
 
 [](extra-section-end)
 
-## object CreateRandomGenerator(int seed)
+## object CreateRandomGenerator(int seed) {object-CreateRandomGeneratorint-seed}
 ```cs
 object CreateRandomGenerator(int seed)
 ```
@@ -66,7 +69,7 @@ local random_gen = DCEI.NewRandomGenerator(12345)
 
 [](extra-section-end)
 
-## int NextRandomInteger(object generator, int max)
+## int NextRandomInteger(object generator, int max) {int-NextRandomIntegerobject-generator-int-max}
 ```cs
 int NextRandomInteger(object generator, int max)
 ```
@@ -77,7 +80,7 @@ Returns the next random integer between 1 and the given `max` value, given a ran
 
 #### Parameters
 [](parameters-start)
-- *object* `generator` a random generator created by [NewRandomGenerator()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Math0#newrandomgenerator).
+- *object* `generator` a random generator created by [NewRandomGenerator()](Trigger-API-Reference-DCEI-Functions-Math0#newrandomgenerator).
 - *int* `max` the bounds on the value that can be generated. This number can be negative.
 [](parameters-end)
 

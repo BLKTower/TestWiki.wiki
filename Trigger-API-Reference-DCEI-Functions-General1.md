@@ -1,26 +1,29 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
 - [Trigger API Reference\DCEI Functions\General (2/2)](#trigger-api-referencedcei-functionsgeneral-22)
   * [void EnableNavmeshCut(string prop_tag, bool enable)](#void-enablenavmeshcutstring-prop_tag-bool-enable)
   * [object GetCardDamageStats()](#object-getcarddamagestats)
   * [void ResetCardDamageStats()](#void-resetcarddamagestats)
-  * [void TriggerOnFocusChange(TypedCallback<bool> callback)](#void-triggeronfocuschangetypedcallback<bool>-callback)
+  * [void TriggerOnFocusChange(TypedCallback\<bool> callback)](#void-triggeronfocuschangetypedcallbackbool-callback)
   * [void GarbageCollect()](#void-garbagecollect)
   * [int GetLuaMemorySize()](#int-getluamemorysize)
   * [double GetLevelDataLoadingTime()](#double-getleveldataloadingtime)
   * [void Wait(float time, bool useRealTime)](#void-waitfloat-time-bool-userealtime)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [Trigger API Reference](https://github.com/BLKTower/TestWiki/wiki/Trigger-API-Reference)\\DCEI Functions\General (2/2)
+# [Trigger API Reference](Trigger-API-Reference)\\DCEI Functions\General (2/2) {Trigger-API-ReferenceDCEI-FunctionsGeneral-22}
 
 [](overview-start)
 
 [](overview-end)
 
-## void EnableNavmeshCut(string prop_tag, bool enable)
+## void EnableNavmeshCut(string prop_tag, bool enable) {void-EnableNavmeshCutstring-prop_tag-bool-enable}
 ```cs
 void EnableNavmeshCut(string prop_tag, bool enable)
 ```
@@ -44,7 +47,7 @@ DCEI.SetPropVisibility("prop_test", true)
 
 [](extra-section-end)
 
-## object GetCardDamageStats()
+## object GetCardDamageStats() {object-GetCardDamageStats}
 ```cs
 object GetCardDamageStats()
 ```
@@ -64,7 +67,7 @@ local card_damage_stats = DCEI.GetCardDamageStats()
 
 [](extra-section-end)
 
-## void ResetCardDamageStats()
+## void ResetCardDamageStats() {void-ResetCardDamageStats}
 ```cs
 void ResetCardDamageStats()
 ```
@@ -84,7 +87,7 @@ DCEI.ResetCardDamageStats()
 
 [](extra-section-end)
 
-## void TriggerOnFocusChange(TypedCallback<bool> callback)
+## void TriggerOnFocusChange(TypedCallback\<bool> callback) {void-TriggerOnFocusChangeTypedCallbackbool-callback}
 ```cs
 void TriggerOnFocusChange(TypedCallback<bool> callback)
 ```
@@ -113,7 +116,7 @@ DCEI.TriggerOnFocusChange(OnFocusChange)
 
 [](extra-section-end)
 
-## void GarbageCollect()
+## void GarbageCollect() {void-GarbageCollect}
 ```cs
 void GarbageCollect()
 ```
@@ -133,7 +136,7 @@ DCEI.GarbageCollect()
 
 [](extra-section-end)
 
-## int GetLuaMemorySize()
+## int GetLuaMemorySize() {int-GetLuaMemorySize}
 ```cs
 int GetLuaMemorySize()
 ```
@@ -153,7 +156,7 @@ DCEI.LogMessage(DCEI.GetLuaMemorySize())
 
 [](extra-section-end)
 
-## double GetLevelDataLoadingTime()
+## double GetLevelDataLoadingTime() {double-GetLevelDataLoadingTime}
 ```cs
 double GetLevelDataLoadingTime()
 ```
@@ -173,13 +176,13 @@ DCEI.LogMessage(DCEI.GetLevelDataLoadingTime())
 
 [](extra-section-end)
 
-## void Wait(float time, bool useRealTime)
+## void Wait(float time, bool useRealTime) {void-Waitfloat-time-bool-useRealTime}
 ```cs
 void Wait(float time, bool useRealTime)
 ```
 #### Description
 [](description-start)
-Waits for the given amount of time. Note that Wait cannot be used inside [simple](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Events-Unit0#triggeraddunitspawnevent) callback functions or main body.
+Waits for the given amount of time. Note that Wait cannot be used inside [simple](Trigger-API-Reference-DCEI-Events-Unit0#triggeraddunitspawnevent) callback functions or main body.
 [](description-end)
 
 #### Parameters

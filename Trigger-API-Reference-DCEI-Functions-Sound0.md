@@ -1,5 +1,6 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
 - [Trigger API Reference\DCEI Functions\Sound](#trigger-api-referencedcei-functionssound)
   * [bool IsMusicEnabled()](#bool-ismusicenabled)
@@ -10,17 +11,19 @@
   * [void ResumeMusic()](#void-resumemusic)
   * [void PlaySound(string nameOrPath, float volume)](#void-playsoundstring-nameorpath-float-volume)
   * [void PlaySoundForPlayer(string nameOrPath, int playerId, float volume)](#void-playsoundforplayerstring-nameorpath-int-playerid-float-volume)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [Trigger API Reference](https://github.com/BLKTower/TestWiki/wiki/Trigger-API-Reference)\\DCEI Functions\Sound
+# [Trigger API Reference](Trigger-API-Reference)\\DCEI Functions\Sound {Trigger-API-ReferenceDCEI-FunctionsSound}
 
 [](overview-start)
 
 [](overview-end)
 
-## bool IsMusicEnabled()
+## bool IsMusicEnabled() {bool-IsMusicEnabled}
 ```cs
 bool IsMusicEnabled()
 ```
@@ -38,7 +41,7 @@ Returns if the music is enabled or not.
 
 [](extra-section-end)
 
-## bool IsSoundEnabled()
+## bool IsSoundEnabled() {bool-IsSoundEnabled}
 ```cs
 bool IsSoundEnabled()
 ```
@@ -56,13 +59,13 @@ Returns if the sound is enabled.
 
 [](extra-section-end)
 
-## void PlayMusic(string name, bool smoothTransition)
+## void PlayMusic(string name, bool smoothTransition) {void-PlayMusicstring-name-bool-smoothTransition}
 ```cs
 void PlayMusic(string name, bool smoothTransition)
 ```
 #### Description
 [](description-start)
-Plays the specified song on repeat. This will replace the default music played. Music must be declared in [Music Settings](https://github.com/crunchystudio/editor-wiki/wiki/Data-Setting#music-settings).
+Plays the specified song on repeat. This will replace the default music played. Music must be declared in [Music Settings](Data-Setting#music-settings).
 [](description-end)
 
 #### Parameters
@@ -90,7 +93,7 @@ DCEI.PlayMusic("Boss1", true)
 
 [](extra-section-end)
 
-## void SetMusicVolume(float volume)
+## void SetMusicVolume(float volume) {void-SetMusicVolumefloat-volume}
 ```cs
 void SetMusicVolume(float volume)
 ```
@@ -115,7 +118,7 @@ DCEI.SetMusicVolume(0.5)
 
 [](extra-section-end)
 
-## void PauseMusic()
+## void PauseMusic() {void-PauseMusic}
 ```cs
 void PauseMusic()
 ```
@@ -139,7 +142,7 @@ DCEI.TriggerAddMouseDownEvent(1, OnClickRMB)
 
 [](extra-section-end)
 
-## void ResumeMusic()
+## void ResumeMusic() {void-ResumeMusic}
 ```cs
 void ResumeMusic()
 ```
@@ -163,7 +166,7 @@ DCEI.TriggerAddMouseDownEvent(0, OnClickLMB)
 
 [](extra-section-end)
 
-## void PlaySound(string nameOrPath, float volume)
+## void PlaySound(string nameOrPath, float volume) {void-PlaySoundstring-nameOrPath-float-volume}
 ```cs
 void PlaySound(string nameOrPath, float volume)
 ```
@@ -189,7 +192,7 @@ DCEI.PlaySound("ancienttree_ability_01", 0.5)
 
 [](extra-section-end)
 
-## void PlaySoundForPlayer(string nameOrPath, int playerId, float volume)
+## void PlaySoundForPlayer(string nameOrPath, int playerId, float volume) {void-PlaySoundForPlayerstring-nameOrPath-int-playerId-float-volume}
 ```cs
 void PlaySoundForPlayer(string nameOrPath, int playerId, float volume)
 ```

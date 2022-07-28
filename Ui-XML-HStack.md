@@ -7,7 +7,7 @@
 
 ***
 
-# [Ui XML Reference](https://github.com/funovus/editor-wiki/wiki/Ui-XML)\\HStack
+# [Ui XML Reference](Ui-XML)\\HStack
 
 [](overview-start)
 
@@ -30,10 +30,10 @@ This XML produces the following UI:
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [NewHStack()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhstack)
+- [NewHStack()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhstack)
 
 #### Related UI XML Properties:
-- [spacing](https://github.com/funovus/editor-wiki/wiki/Ui-XML-CommonAttributes#spacing)
+- [spacing](Ui-XML-CommonAttributes#spacing)
 [](extra-section-end)
 
 [](overview-end)
@@ -67,7 +67,7 @@ The reverse status of the HStack frame, where `true` reverses the order in which
 [](extra-section-start)
 #### 
 Related Trigger Function(s):
-- [SetReverseLayoutOrder()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setreverselayoutorder)
+- [SetReverseLayoutOrder()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setreverselayoutorder)
 [](extra-section-end)
 
 [](manual-wiki-end)

@@ -120,5 +120,5 @@ Save again, and press "Play". If everything has gone according to plan, you shou
 Tutorial Map: [Tutorial 1–1 Unit](https://github.com/funovus/editor-wiki/tree/master/Wiki%20Demo%20Maps/Tutorials/Tutorial%201-1%20Unit)
 
 
-[Next Up: Tutorial 1–2: Creating A Weapon](https://github.com/crunchystudio/editor-wiki/wiki/Tutorial-1%E2%80%932)
+[Next Up: Tutorial 1–2: Creating A Weapon](Tutorial-1%E2%80%932)
 

@@ -71,4 +71,4 @@ And that's all! Now our weapon looks and sounds nicer!
 
 Tutorial Map: [Tutorial 1–3 Actors](https://github.com/funovus/editor-wiki/tree/master/Wiki%20Demo%20Maps/Tutorials/Tutorial%201-3%20Actors)
 
-[Next Up: Tutorial 1–4: Writing Triggers In Lua](https://github.com/crunchystudio/editor-wiki/wiki/Tutorial-1%E2%80%934)
+[Next Up: Tutorial 1–4: Writing Triggers In Lua](Tutorial-1%E2%80%934)

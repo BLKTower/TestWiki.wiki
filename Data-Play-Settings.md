@@ -26,11 +26,11 @@
 </details></td></tr></tbody></table>
 
 ***
-# [Data](https://github.com/crunchystudio/editor-wiki/wiki/Data)\Play Settings
+# [Data](Data)\Play Settings
 
 These settings provide some testing configurations for playing games through the editor, in addition to providing access to the local player's save data and log console.
 
-Note that all of these options are local to the editor, and are *not* saved as part of map data. This page is bundled under [data](https://github.com/crunchystudio/editor-wiki/wiki/Data) for convenience.
+Note that all of these options are local to the editor, and are *not* saved as part of map data. This page is bundled under [data](Data) for convenience.
 
 ## Resolution
 Sets the height and width of the play window. The play window must be closed for a new resolution to be applied.
@@ -60,19 +60,19 @@ Trigger context settings for Wild Sky.
 ## Other Settings 
 
 ### Level Name
-If the current opened project is a [mod](https://github.com/crunchystudio/editor-wiki/wiki/Data-Setting#type), the level referenced here will be played using the mod as a dependency. This is useful for testing mods.
+If the current opened project is a [mod](Data-Setting#type), the level referenced here will be played using the mod as a dependency. This is useful for testing mods.
 
 ### Simulate Online
-When checked, [DCEI.IsOnline()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Service#isonline) will return true in editor play mode.
+When checked, [DCEI.IsOnline()](Trigger-API-Reference-DCEI-Functions-Service#isonline) will return true in editor play mode.
 
 ### Simulate Ads
-When checked, the [DCEI.ShowAds()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Service#showads) callback will return successfully in editor play mode.
+When checked, the [DCEI.ShowAds()](Trigger-API-Reference-DCEI-Functions-Service#showads) callback will return successfully in editor play mode.
 
 ### Simulate Gems
-When set, [DCEI.GetGems()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Service#getgems) will return this value in editor play mode.
+When set, [DCEI.GetGems()](Trigger-API-Reference-DCEI-Functions-Service#getgems) will return this value in editor play mode.
 
 ### Simulate User Id
-When set, [DCEI.GetUserId()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Service#getuserid) will return this value in editor play mode.
+When set, [DCEI.GetUserId()](Trigger-API-Reference-DCEI-Functions-Service#getuserid) will return this value in editor play mode.
 
 ### Simulate Leaderboard Top Score
 When set, sets the top leaderboard score to this value in editor play mode.
@@ -84,7 +84,7 @@ Determines which leaderboard group is displayed in editor play mode. 0 is defaul
 When checked, trigger errors will be thrown as exceptions with a full stack trace. This is useful for gathering context while debugging (ie finding the error line number).
 
 ### Language
-Sets the localization langauge to use in editor play mode, affecting which text is returned by [DCEI.GetTranslationText()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Service#gettranslationtext). The play window must be closed for a new language to be applied.
+Sets the localization langauge to use in editor play mode, affecting which text is returned by [DCEI.GetTranslationText()](Trigger-API-Reference-DCEI-Functions-Service#gettranslationtext). The play window must be closed for a new language to be applied.
 
 ### Show Iphone X Frame
 When checked, overlays the iPhone X frame on top of the game view in editor play mode. Useful for adjusting to UI to work with the pesky notch.

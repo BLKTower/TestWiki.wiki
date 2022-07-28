@@ -1,5 +1,6 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
 - [Trigger API Reference\DCEI Functions\Terrain (1/2)](#trigger-api-referencedcei-functionsterrain-12)
   * [void EnableRoute(string routeName, bool enable)](#void-enableroutestring-routename-bool-enable)
@@ -23,26 +24,28 @@
   * [void SetWeather(int weatherStatus, float duration)](#void-setweatherint-weatherstatus-float-duration)
   * [int GetTimeOfTheDay()](#int-gettimeoftheday)
   * [void SetTimeOfTheDay(int timeOfTheDay, float duration)](#void-settimeofthedayint-timeoftheday-float-duration)
+  * [ColorRGB GetCurrentLightColor()](#colorrgb-getcurrentlightcolor)
   * [ColorRGB GetCurrentLightColorRGB()](#colorrgb-getcurrentlightcolorrgb)
+  * [void SetOverrideLightColor(ColorRGB color, float duration)](#void-setoverridelightcolorcolorrgb-color-float-duration)
   * [void SetOverrideLightColorRGB(ColorRGB color, float duration)](#void-setoverridelightcolorrgbcolorrgb-color-float-duration)
+  * [void SetSkyboxColor(ColorRGB color, float duration)](#void-setskyboxcolorcolorrgb-color-float-duration)
   * [void SetSkyboxColorRGB(ColorRGB color, float duration)](#void-setskyboxcolorrgbcolorrgb-color-float-duration)
   * [void ResetSkyboxColor(float duration)](#void-resetskyboxcolorfloat-duration)
+  * [int AddLine(Float3 startPos, Float3 endPos, float width, ColorRGBA color, bool rectCap)](#int-addlinefloat3-startpos-float3-endpos-float-width-colorrgba-color-bool-rectcap)
   * [int AddLineColorRGBA(Float3 startPos, Float3 endPos, float width, ColorRGBA color, bool rectCap)](#int-addlinecolorrgbafloat3-startpos-float3-endpos-float-width-colorrgba-color-bool-rectcap)
-  * [int AddLineWithSpriteColorRGBA(Float3 startPos, Float3 endPos, float width, ColorRGBA color, string spriteName, float tex_multiplier)](#int-addlinewithspritecolorrgbafloat3-startpos-float3-endpos-float-width-colorrgba-color-string-spritename-float-tex_multiplier)
-  * [void RemoveLine(int lineId)](#void-removelineint-lineid)
-  * [void MoveLineWithInterpolation(int lineId, Float3 startPos, Float3 endPos, float duration)](#void-movelinewithinterpolationint-lineid-float3-startpos-float3-endpos-float-duration)
-  * [void RemoveAllLines()](#void-removealllines)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [Trigger API Reference](https://github.com/BLKTower/TestWiki/wiki/Trigger-API-Reference)\\DCEI Functions\Terrain (1/2)
+# [Trigger API Reference](Trigger-API-Reference)\\DCEI Functions\Terrain (1/2) {Trigger-API-ReferenceDCEI-FunctionsTerrain-12}
 
 [](overview-start)
 
 [](overview-end)
 
-## void EnableRoute(string routeName, bool enable)
+## void EnableRoute(string routeName, bool enable) {void-EnableRoutestring-routeName-bool-enable}
 ```cs
 void EnableRoute(string routeName, bool enable)
 ```
@@ -68,7 +71,7 @@ DCEI.EnableRoute("test_route", true)
 
 [](extra-section-end)
 
-## Float2 GetMapSize()
+## Float2 GetMapSize() {Float2-GetMapSize}
 ```cs
 Float2 GetMapSize()
 ```
@@ -89,7 +92,7 @@ DCEI.LogMessage("Map Dim X: " .. map_dim.x .. " Map Dim Z: " .. map_dim.y)
 
 [](extra-section-end)
 
-## Float2 GetMapCenterPoint()
+## Float2 GetMapCenterPoint() {Float2-GetMapCenterPoint}
 ```cs
 Float2 GetMapCenterPoint()
 ```
@@ -110,7 +113,7 @@ DCEI.LogMessage("Map Center X: " .. map_center.x .. " Map Center Z: " .. map_cen
 
 [](extra-section-end)
 
-## int GetTerrainTypeAtPoint(float x, float z)
+## int GetTerrainTypeAtPoint(float x, float z) {int-GetTerrainTypeAtPointfloat-x-float-z}
 ```cs
 int GetTerrainTypeAtPoint(float x, float z)
 ```
@@ -136,7 +139,7 @@ local terrain_type = DCEI.GetTerrainTypeAtPoint(16, 16)
 
 [](extra-section-end)
 
-## float GetTerrainHeightAtPoint(float x, float z)
+## float GetTerrainHeightAtPoint(float x, float z) {float-GetTerrainHeightAtPointfloat-x-float-z}
 ```cs
 float GetTerrainHeightAtPoint(float x, float z)
 ```
@@ -162,7 +165,7 @@ local terrain_height = DCEI.GetTerrainHeightAtPoint(16, 16)
 
 [](extra-section-end)
 
-## void ChangePropLayerDisplay(string layerName, bool display)
+## void ChangePropLayerDisplay(string layerName, bool display) {void-ChangePropLayerDisplaystring-layerName-bool-display}
 ```cs
 void ChangePropLayerDisplay(string layerName, bool display)
 ```
@@ -188,13 +191,13 @@ DCEI.ChangePropLayerDisplay("layer_1", false)
 
 [](extra-section-end)
 
-## void LoadPropLayer(string layerName, bool initialDisplay)
+## void LoadPropLayer(string layerName, bool initialDisplay) {void-LoadPropLayerstring-layerName-bool-initialDisplay}
 ```cs
 void LoadPropLayer(string layerName, bool initialDisplay)
 ```
 #### Description
 [](description-start)
-Loads the prop layer into memory. If prop layer has already been loaded, does nothing. Layers may need to be unloaded via [DCEI.UnloadPropLayer(string layerName)](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Terrain0#unloadproplayer) first.
+Loads the prop layer into memory. If prop layer has already been loaded, does nothing. Layers may need to be unloaded via [DCEI.UnloadPropLayer(string layerName)](Trigger-API-Reference-DCEI-Functions-Terrain0#unloadproplayer) first.
 [](description-end)
 
 #### Parameters
@@ -217,17 +220,17 @@ DCEI.TriggerAddUnitEnterRegionEvent(DCEI.UnitAny, DCEI.RegionAny, OnRegionEnter)
 
 [](extra-section-start)
  #### Related
-- [UnloadPropLayer()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Terrain0#unloadproplayer)
-- [GetPropLayerLoadStatus()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Terrain0#getproplayerloadstatus)
+- [UnloadPropLayer()](Trigger-API-Reference-DCEI-Functions-Terrain0#unloadproplayer)
+- [GetPropLayerLoadStatus()](Trigger-API-Reference-DCEI-Functions-Terrain0#getproplayerloadstatus)
 [](extra-section-end)
 
-## void UnloadPropLayer(string layerName)
+## void UnloadPropLayer(string layerName) {void-UnloadPropLayerstring-layerName}
 ```cs
 void UnloadPropLayer(string layerName)
 ```
 #### Description
 [](description-start)
-Unloads the given prop layer from memory, preventing it from being displayed. Prop layers unloaded can be reloaded via [DCEI.LoadPropLayer(string layerName, bool initialDisplay)](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Terrain0#loadproplayer).
+Unloads the given prop layer from memory, preventing it from being displayed. Prop layers unloaded can be reloaded via [DCEI.LoadPropLayer(string layerName, bool initialDisplay)](Trigger-API-Reference-DCEI-Functions-Terrain0#loadproplayer).
 [](description-end)
 
 #### Parameters
@@ -249,11 +252,11 @@ DCEI.TriggerAddUnitEnterRegionEvent(DCEI.UnitAny, DCEI.RegionAny, OnRegionEnter)
 
 [](extra-section-start)
  #### Related
-- [LoadPropLayer()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Terrain0#loadproplayer)
-- [GetPropLayerLoadStatus()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Terrain0#getproplayerloadstatus)
+- [LoadPropLayer()](Trigger-API-Reference-DCEI-Functions-Terrain0#loadproplayer)
+- [GetPropLayerLoadStatus()](Trigger-API-Reference-DCEI-Functions-Terrain0#getproplayerloadstatus)
 [](extra-section-end)
 
-## bool GetPropLayerLoadStatus(string layerName)
+## bool GetPropLayerLoadStatus(string layerName) {bool-GetPropLayerLoadStatusstring-layerName}
 ```cs
 bool GetPropLayerLoadStatus(string layerName)
 ```
@@ -282,17 +285,17 @@ DCEI.TriggerAddUnitEnterRegionEvent(DCEI.UnitAny, DCEI.RegionAny, OnRegionEnter)
 
 [](extra-section-start)
  #### Related
-- [UnloadPropLayer()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Terrain0#unloadproplayer)
-- [LoadPropLayer()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Terrain0#loadproplayer)
+- [UnloadPropLayer()](Trigger-API-Reference-DCEI-Functions-Terrain0#unloadproplayer)
+- [LoadPropLayer()](Trigger-API-Reference-DCEI-Functions-Terrain0#loadproplayer)
 [](extra-section-end)
 
-## Float3 GetTerrainChunkPosition(string chunkName)
+## Float3 GetTerrainChunkPosition(string chunkName) {Float3-GetTerrainChunkPositionstring-chunkName}
 ```cs
 Float3 GetTerrainChunkPosition(string chunkName)
 ```
 #### Description
 [](description-start)
-Returns the [3D position](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3) of a terrain chunk.
+Returns the [3D position](Trigger-API-Reference-DCEI-Types#float3) of a terrain chunk.
 [](description-end)
 
 #### Parameters
@@ -314,19 +317,19 @@ DCEI.LogMessage("Z: " .. terrain_chunk_pos.z)
 
 [](extra-section-end)
 
-## bool SetTerrainChunkPosition(string chunkName, Float3 pos)
+## bool SetTerrainChunkPosition(string chunkName, Float3 pos) {bool-SetTerrainChunkPositionstring-chunkName-Float3-pos}
 ```cs
 bool SetTerrainChunkPosition(string chunkName, Float3 pos)
 ```
 #### Description
 [](description-start)
-Sets the [position](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float2) of a terrain chunk. Returns true if the terrain chunk position was set successfully. 
+Sets the [position](Trigger-API-Reference-DCEI-Types#float2) of a terrain chunk. Returns true if the terrain chunk position was set successfully. 
 [](description-end)
 
 #### Parameters
 [](parameters-start)
 - *string* `chunkName` the name of the terrain chunk.
-- *[Float3](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3)* `pos` the new coordinates for the center of the terrain chunk.
+- *[Float3](Trigger-API-Reference-DCEI-Types#float3)* `pos` the new coordinates for the center of the terrain chunk.
 [](parameters-end)
 
 #### Example Usage
@@ -340,19 +343,19 @@ DCEI.LogMessage(tostring(DCEI.SetTerrainChunkPosition("terrain_chunk_0", {x = 16
 
 [](extra-section-end)
 
-## bool SetTerrainChunkPositionWithInterpolation(string chunkName, Float3 pos, float duration)
+## bool SetTerrainChunkPositionWithInterpolation(string chunkName, Float3 pos, float duration) {bool-SetTerrainChunkPositionWithInterpolationstring-chunkName-Float3-pos-float-duration}
 ```cs
 bool SetTerrainChunkPositionWithInterpolation(string chunkName, Float3 pos, float duration)
 ```
 #### Description
 [](description-start)
-Sets the [3D position](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3) of a terrain chunk while animating it to that position. Returns true if the position was set successfully.
+Sets the [3D position](Trigger-API-Reference-DCEI-Types#float3) of a terrain chunk while animating it to that position. Returns true if the position was set successfully.
 [](description-end)
 
 #### Parameters
 [](parameters-start)
 - *string* `chunkName` the name of the terrain chunk.
-- *[Float3](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3)* `pos` the new coordinates for the center of the terrain chunk.
+- *[Float3](Trigger-API-Reference-DCEI-Types#float3)* `pos` the new coordinates for the center of the terrain chunk.
 - *float* `duration` the time taken for the terrain chunk to reach its destination.
 [](parameters-end)
 
@@ -367,7 +370,7 @@ DCEI.LogMessage(tostring(DCEI.SetTerrainChunkPositionWithInterpolation("terrain_
 
 [](extra-section-end)
 
-## int InstantiateTerrainChunk(string chunkName, Float3 pos)
+## int InstantiateTerrainChunk(string chunkName, Float3 pos) {int-InstantiateTerrainChunkstring-chunkName-Float3-pos}
 ```cs
 int InstantiateTerrainChunk(string chunkName, Float3 pos)
 ```
@@ -379,7 +382,7 @@ Instantiates a terrain chunk at the given location and returns the instanceId of
 #### Parameters
 [](parameters-start)
 - *string* `chunkName` the name of the terrain chunk to create an instance of.
-- *[Float3](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3)* `pos` the coordinates for the center of the terrain chunk instance.
+- *[Float3](Trigger-API-Reference-DCEI-Types#float3)* `pos` the coordinates for the center of the terrain chunk instance.
 [](parameters-end)
 
 #### Example Usage
@@ -394,7 +397,7 @@ DCEI.LogMessage("Terrain Chunk instance ID: " .. terrain_chunk_instance)
 
 [](extra-section-end)
 
-## void DestroyTerrainChunkInstance(int instanceId)
+## void DestroyTerrainChunkInstance(int instanceId) {void-DestroyTerrainChunkInstanceint-instanceId}
 ```cs
 void DestroyTerrainChunkInstance(int instanceId)
 ```
@@ -419,13 +422,13 @@ DCEI.DestroyTerrainChunkInstance(1)
 
 [](extra-section-end)
 
-## Float3 GetTerrainChunkInstancePosition(int instanceId)
+## Float3 GetTerrainChunkInstancePosition(int instanceId) {Float3-GetTerrainChunkInstancePositionint-instanceId}
 ```cs
 Float3 GetTerrainChunkInstancePosition(int instanceId)
 ```
 #### Description
 [](description-start)
-Returns the [3D position](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3) of a terrain chunk instance.
+Returns the [3D position](Trigger-API-Reference-DCEI-Types#float3) of a terrain chunk instance.
 [](description-end)
 
 #### Parameters
@@ -444,19 +447,19 @@ local terrain_chunk_position = DCEI.GetTerrainChunkInstancePosition(1)
 
 [](extra-section-end)
 
-## bool SetTerrainChunkInstancePosition(int instanceId, Float3 pos)
+## bool SetTerrainChunkInstancePosition(int instanceId, Float3 pos) {bool-SetTerrainChunkInstancePositionint-instanceId-Float3-pos}
 ```cs
 bool SetTerrainChunkInstancePosition(int instanceId, Float3 pos)
 ```
 #### Description
 [](description-start)
-Sets the [3D position](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3) of a terrain chunk instance. Returns true if the position was set successfully.
+Sets the [3D position](Trigger-API-Reference-DCEI-Types#float3) of a terrain chunk instance. Returns true if the position was set successfully.
 [](description-end)
 
 #### Parameters
 [](parameters-start)
 - *int* `instanceId` the instanceId assigned to the terrain chunk instance.
-- *[Float3](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3)* `pos` the new coordinates for the center of the terrain chunk instance.
+- *[Float3](Trigger-API-Reference-DCEI-Types#float3)* `pos` the new coordinates for the center of the terrain chunk instance.
 [](parameters-end)
 
 #### Example Usage
@@ -470,19 +473,19 @@ DCEI.LogMessage(tostring(DCEI.SetTerrainChunkInstancePosition(1, {x = 11.5, y = 
 
 [](extra-section-end)
 
-## bool SetTerrainChunkInstancePositionWithInterpolation(int instanceId, Float3 pos, float duration)
+## bool SetTerrainChunkInstancePositionWithInterpolation(int instanceId, Float3 pos, float duration) {bool-SetTerrainChunkInstancePositionWithInterpolationint-instanceId-Float3-pos-float-duration}
 ```cs
 bool SetTerrainChunkInstancePositionWithInterpolation(int instanceId, Float3 pos, float duration)
 ```
 #### Description
 [](description-start)
-Sets the [3D position](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3) of a terrain chunk instance while animating it to that position. Returns true if the position was set successfully.
+Sets the [3D position](Trigger-API-Reference-DCEI-Types#float3) of a terrain chunk instance while animating it to that position. Returns true if the position was set successfully.
 [](description-end)
 
 #### Parameters
 [](parameters-start)
 - *int* `instanceId` the instanceId assigned to the terrain chunk instance.
-- *[Float3](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3)* `pos` the new coordinates for the center of the terrain chunk instance.
+- *[Float3](Trigger-API-Reference-DCEI-Types#float3)* `pos` the new coordinates for the center of the terrain chunk instance.
 - *float* `duration` the time taken for the terrain chunk instance to reach its destination.
 [](parameters-end)
 
@@ -497,7 +500,7 @@ DCEI.LogMessage(tostring(DCEI.SetTerrainChunkInstancePositionWithInterpolation(1
 
 [](extra-section-end)
 
-## int GetWeather()
+## int GetWeather() {int-GetWeather}
 ```cs
 int GetWeather()
 ```
@@ -520,7 +523,7 @@ local weather = DCEI.GetWeather()
 
 [](extra-section-end)
 
-## void SetWeather(int weatherStatus, float duration)
+## void SetWeather(int weatherStatus, float duration) {void-SetWeatherint-weatherStatus-float-duration}
 ```cs
 void SetWeather(int weatherStatus, float duration)
 ```
@@ -549,7 +552,7 @@ DCEI.SetWeather(1, 50)
 
 [](extra-section-end)
 
-## int GetTimeOfTheDay()
+## int GetTimeOfTheDay() {int-GetTimeOfTheDay}
 ```cs
 int GetTimeOfTheDay()
 ```
@@ -572,7 +575,7 @@ local time_lighting = DCEI.DCEI.GetTimeOfTheDay()
 
 [](extra-section-end)
 
-## void SetTimeOfTheDay(int timeOfTheDay, float duration)
+## void SetTimeOfTheDay(int timeOfTheDay, float duration) {void-SetTimeOfTheDayint-timeOfTheDay-float-duration}
 ```cs
 void SetTimeOfTheDay(int timeOfTheDay, float duration)
 ```
@@ -601,10 +604,30 @@ DCEI.SetTimeOfTheDay(2, 10)
 
 [](extra-section-end)
 
-## ColorRGB GetCurrentLightColorRGB()
+## ColorRGB GetCurrentLightColor() {ColorRGB-GetCurrentLightColor}
+```cs
+ColorRGB GetCurrentLightColor()
+```
+#### Description
+[](description-start)
+
+[](description-end)
+
+#### Example Usage
+[](example-usage-start)
+
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## ColorRGB GetCurrentLightColorRGB() {ColorRGB-GetCurrentLightColorRGB}
 ```cs
 ColorRGB GetCurrentLightColorRGB()
 ```
+**:warning:Warning:warning::** This api was deprecated at 7/19/2022, and will be removed after 90 days.
+
 #### Description
 [](description-start)
 Get the current light's RGB value
@@ -619,10 +642,35 @@ Get the current light's RGB value
 
 [](extra-section-end)
 
-## void SetOverrideLightColorRGB(ColorRGB color, float duration)
+## void SetOverrideLightColor(ColorRGB color, float duration) {void-SetOverrideLightColorColorRGB-color-float-duration}
+```cs
+void SetOverrideLightColor(ColorRGB color, float duration)
+```
+#### Description
+[](description-start)
+
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void SetOverrideLightColorRGB(ColorRGB color, float duration) {void-SetOverrideLightColorRGBColorRGB-color-float-duration}
 ```cs
 void SetOverrideLightColorRGB(ColorRGB color, float duration)
 ```
+**:warning:Warning:warning::** This api was deprecated at 7/19/2022, and will be removed after 90 days.
+
 #### Description
 [](description-start)
 Set light color RGB value for a period of time
@@ -642,10 +690,35 @@ Set light color RGB value for a period of time
 
 [](extra-section-end)
 
-## void SetSkyboxColorRGB(ColorRGB color, float duration)
+## void SetSkyboxColor(ColorRGB color, float duration) {void-SetSkyboxColorColorRGB-color-float-duration}
+```cs
+void SetSkyboxColor(ColorRGB color, float duration)
+```
+#### Description
+[](description-start)
+
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void SetSkyboxColorRGB(ColorRGB color, float duration) {void-SetSkyboxColorRGBColorRGB-color-float-duration}
 ```cs
 void SetSkyboxColorRGB(ColorRGB color, float duration)
 ```
+**:warning:Warning:warning::** This api was deprecated at 7/19/2022, and will be removed after 90 days.
+
 #### Description
 [](description-start)
 Set skybox RGB color value for a period of time.
@@ -665,7 +738,7 @@ Set skybox RGB color value for a period of time.
 
 [](extra-section-end)
 
-## void ResetSkyboxColor(float duration)
+## void ResetSkyboxColor(float duration) {void-ResetSkyboxColorfloat-duration}
 ```cs
 void ResetSkyboxColor(float duration)
 ```
@@ -690,10 +763,35 @@ DCEI.ResetSkyboxColor(10)
 
 [](extra-section-end)
 
-## int AddLineColorRGBA(Float3 startPos, Float3 endPos, float width, ColorRGBA color, bool rectCap)
+## int AddLine(Float3 startPos, Float3 endPos, float width, ColorRGBA color, bool rectCap) {int-AddLineFloat3-startPos-Float3-endPos-float-width-ColorRGBA-color-bool-rectCap}
+```cs
+int AddLine(Float3 startPos, Float3 endPos, float width, ColorRGBA color, bool rectCap)
+```
+#### Description
+[](description-start)
+
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## int AddLineColorRGBA(Float3 startPos, Float3 endPos, float width, ColorRGBA color, bool rectCap) {int-AddLineColorRGBAFloat3-startPos-Float3-endPos-float-width-ColorRGBA-color-bool-rectCap}
 ```cs
 int AddLineColorRGBA(Float3 startPos, Float3 endPos, float width, ColorRGBA color, bool rectCap)
 ```
+**:warning:Warning:warning::** This api was deprecated at 7/19/2022, and will be removed after 90 days.
+
 #### Description
 [](description-start)
 
@@ -707,102 +805,6 @@ int AddLineColorRGBA(Float3 startPos, Float3 endPos, float width, ColorRGBA colo
 #### Example Usage
 [](example-usage-start)
 
-[](example-usage-end)
-
-[](extra-section-start)
-
-[](extra-section-end)
-
-## int AddLineWithSpriteColorRGBA(Float3 startPos, Float3 endPos, float width, ColorRGBA color, string spriteName, float tex_multiplier)
-```cs
-int AddLineWithSpriteColorRGBA(Float3 startPos, Float3 endPos, float width, ColorRGBA color, string spriteName, float tex_multiplier)
-```
-#### Description
-[](description-start)
-
-[](description-end)
-
-#### Parameters
-[](parameters-start)
-
-[](parameters-end)
-
-#### Example Usage
-[](example-usage-start)
-
-[](example-usage-end)
-
-[](extra-section-start)
-
-[](extra-section-end)
-
-## void RemoveLine(int lineId)
-```cs
-void RemoveLine(int lineId)
-```
-#### Description
-[](description-start)
-Removes a line.
-[](description-end)
-
-#### Parameters
-[](parameters-start)
-- *int* `lineId` the ID of the line to remove.
-[](parameters-end)
-
-#### Example Usage
-[](example-usage-start)
-```lua
-DCEI.RemoveLine(1)
-```
-[](example-usage-end)
-
-[](extra-section-start)
-
-[](extra-section-end)
-
-## void MoveLineWithInterpolation(int lineId, Float3 startPos, Float3 endPos, float duration)
-```cs
-void MoveLineWithInterpolation(int lineId, Float3 startPos, Float3 endPos, float duration)
-```
-#### Description
-[](description-start)
-Moves a line's start and end points (and thus the line itself) to new locations over the given duration.
-[](description-end)
-
-#### Parameters
-[](parameters-start)
-- *int* `lineId` the ID of the line to move.
-- *[Float3](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3)* `startPos` the new starting coordinates for the line.
-- *[Float3](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3)* `endPos` the new ending coordinates for the line.
-- *float* `duration` the duration of the line's movement.
-[](parameters-end)
-
-#### Example Usage
-[](example-usage-start)
-```lua
-DCEI.MoveLineWithInterpolation(2, {x = 1, y = 1, z = 15}, {x = 30, y = 1, z = 15}, 3)
-```
-[](example-usage-end)
-
-[](extra-section-start)
-
-[](extra-section-end)
-
-## void RemoveAllLines()
-```cs
-void RemoveAllLines()
-```
-#### Description
-[](description-start)
-Removes all lines.
-[](description-end)
-
-#### Example Usage
-[](example-usage-start)
-```lua
-DCEI.RemoveAllLines()
-```
 [](example-usage-end)
 
 [](extra-section-start)

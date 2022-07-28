@@ -15,10 +15,10 @@
 
 ***
 
-# [](Setting)**[Data](https://github.com/crunchystudio/editor-wiki/wiki/Data)\Setting**
+# [](Setting)**[Data](Data)\Setting**
 
 [](manual-wiki-start)
-These settings provide some general configurations for your map, such as initial camera data, [mods](https://github.com/crunchystudio/editor-wiki/wiki/T–101-Working-With-Mods) and [transition maps](https://github.com/crunchystudio/editor-wiki/wiki/T–103-Working-With-Transition-Maps), and [declared assets](https://github.com/crunchystudio/editor-wiki/wiki/Tutorial-1–4#3-creating-units-in-triggers).
+These settings provide some general configurations for your map, such as initial camera data, [mods](T–101-Working-With-Mods) and [transition maps](T–103-Working-With-Transition-Maps), and [declared assets](Tutorial-1–4#3-creating-units-in-triggers).
 [](manual-wiki-end)
 
 ## [](dcei.engine.proto.MapSettings)**MapSettings**
@@ -41,7 +41,7 @@ Sets whether the game folder is a map or a mod.
 Defines which local dependency mods are used for this project.
 
 [](manual-wiki-start)
-See the **[dependency mod tutorial](https://github.com/crunchystudio/editor-wiki/wiki/T–101-Working-With-Mods)** for more info on working with mods. 
+See the **[dependency mod tutorial](T–101-Working-With-Mods)** for more info on working with mods. 
 [](manual-wiki-end)
 
 ### [](dcei.engine.proto.MapSettings.registry_dependencies)**Registry Dependencies**
@@ -54,7 +54,7 @@ Use the `^` prefix with the version number to automatically use the latest versi
 ### [](dcei.engine.proto.MapSettings.transition_maps)**Transition Maps**
 
 [](manual-wiki-start)
-Defines what maps can be traveled to from this map using **[DCEI.PlayLevel()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Map#playlevel)** or **[DCEI.PlayLevelWithData()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Map#playlevelwithdata)**.
+Defines what maps can be traveled to from this map using **[DCEI.PlayLevel()](Trigger-API-Reference-DCEI-Functions-Map#playlevel)** or **[DCEI.PlayLevelWithData()](Trigger-API-Reference-DCEI-Functions-Map#playlevelwithdata)**.
 Uses the same relative path convention as map dependencies. All transition maps must have the same dependencies as the origin map. Note that any game data (ie anything besides terrain and map script) in the transition maps will be ignored.
 [](manual-wiki-end)
 
@@ -102,7 +102,7 @@ Sets the display mode to be landscape (default) or portrait.
 ### [](dcei.engine.proto.InputSettings.key_mappings)**Key Mappings**
 
 [](manual-wiki-start)
-Defines key mappings that trigger **[DCEI.TriggerAddMappedKeyDownEvent()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Events-Input#triggeraddmappedkeydownevent)** events for PC and web games.
+Defines key mappings that trigger **[DCEI.TriggerAddMappedKeyDownEvent()](Trigger-API-Reference-DCEI-Events-Input#triggeraddmappedkeydownevent)** events for PC and web games.
 [](manual-wiki-end)
 
 #### [](dcei.engine.proto.InputSettings.KeyMapping.name)**Name**
@@ -224,13 +224,13 @@ Sets the camera mode as perspective (default) or orthographic.
 A list of soundtracks that can be played during the game. The first song listed will be used as the game's default track.
 
 [](manual-wiki-start)
-Additional songs listed here can be played using **[DCEI.PlayMusic()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Sound#playmusic)**.
+Additional songs listed here can be played using **[DCEI.PlayMusic()](Trigger-API-Reference-DCEI-Functions-Sound#playmusic)**.
 [](manual-wiki-end)
 
 ## [](dcei.engine.proto.WeatherSettings)**WeatherSettings**
 
 [](manual-wiki-start)
-Allows various weather effects to be applied with the **[Weather](#weather)** parameter or by using **[DCEI.SetWeather()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Terrain#setweather)**.
+Allows various weather effects to be applied with the **[Weather](#weather)** parameter or by using **[DCEI.SetWeather()](Trigger-API-Reference-DCEI-Functions-Terrain#setweather)**.
 [](manual-wiki-end)
 
 ### [](dcei.engine.proto.WeatherSettings.has_rain)**Has Rain**

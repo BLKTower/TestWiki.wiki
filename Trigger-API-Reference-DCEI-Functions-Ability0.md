@@ -1,5 +1,6 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
 - [Trigger API Reference\DCEI Functions\Ability](#trigger-api-referencedcei-functionsability)
   * [bool IsUnitAbilityEnabled(unit unit, string abilityName)](#bool-isunitabilityenabledunit-unit-string-abilityname)
@@ -15,22 +16,26 @@
   * [void CancelAbilities(unit unit)](#void-cancelabilitiesunit-unit)
   * [void EnterTargetingMode(unit unit, string abilityName)](#void-entertargetingmodeunit-unit-string-abilityname)
   * [void ExitTargetingMode()](#void-exittargetingmode)
+  * [void AddUnitAbility(string unitType, string abilityName)](#void-addunitabilitystring-unittype-string-abilityname)
   * [void AddUnitAbilitySync(string unitType, string abilityName)](#void-addunitabilitysyncstring-unittype-string-abilityname)
+  * [void RemoveUnitAbility(string unitType, string abilityName)](#void-removeunitabilitystring-unittype-string-abilityname)
   * [void RemoveUnitAbilitySync(string unitType, string abilityName)](#void-removeunitabilitysyncstring-unittype-string-abilityname)
   * [void CastAbilityAtPosition(string abilityName, unit caster, float x, float z, bool immediate)](#void-castabilityatpositionstring-abilityname-unit-caster-float-x-float-z-bool-immediate)
   * [void CastAbilityEffectAtPosition(string abilityName, unit caster, float x, float z)](#void-castabilityeffectatpositionstring-abilityname-unit-caster-float-x-float-z)
   * [void SetAbilityCurrentCharge(unit unit, string abilityName, int chargeCount, bool clampChargeCount)](#void-setabilitycurrentchargeunit-unit-string-abilityname-int-chargecount-bool-clampchargecount)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [Trigger API Reference](https://github.com/BLKTower/TestWiki/wiki/Trigger-API-Reference)\\DCEI Functions\Ability
+# [Trigger API Reference](Trigger-API-Reference)\\DCEI Functions\Ability {Trigger-API-ReferenceDCEI-FunctionsAbility}
 
 [](overview-start)
 
 [](overview-end)
 
-## bool IsUnitAbilityEnabled(unit unit, string abilityName)
+## bool IsUnitAbilityEnabled(unit unit, string abilityName) {bool-IsUnitAbilityEnabledunit-unit-string-abilityName}
 ```cs
 bool IsUnitAbilityEnabled(unit unit, string abilityName)
 ```
@@ -59,7 +64,7 @@ end
 
 [](extra-section-end)
 
-## float GetUnitAbilityCooldown(unit unit, string abilityName)
+## float GetUnitAbilityCooldown(unit unit, string abilityName) {float-GetUnitAbilityCooldownunit-unit-string-abilityName}
 ```cs
 float GetUnitAbilityCooldown(unit unit, string abilityName)
 ```
@@ -93,7 +98,7 @@ end
 
 [](extra-section-end)
 
-## AbilityCost GetAbilityCost(string abilityName)
+## AbilityCost GetAbilityCost(string abilityName) {AbilityCost-GetAbilityCoststring-abilityName}
 ```cs
 AbilityCost GetAbilityCost(string abilityName)
 ```
@@ -128,7 +133,7 @@ DCEI.TriggerAddUseAbilityEvent(DCEI.UnitAny, OnAbilityUse)
 
 [](extra-section-end)
 
-## bool UnitHasAbility(unit unit, string abilityName)
+## bool UnitHasAbility(unit unit, string abilityName) {bool-UnitHasAbilityunit-unit-string-abilityName}
 ```cs
 bool UnitHasAbility(unit unit, string abilityName)
 ```
@@ -157,7 +162,7 @@ end
 
 [](extra-section-end)
 
-## bool UnitTypeHasAbility(string unitType, string abilityName)
+## bool UnitTypeHasAbility(string unitType, string abilityName) {bool-UnitTypeHasAbilitystring-unitType-string-abilityName}
 ```cs
 bool UnitTypeHasAbility(string unitType, string abilityName)
 ```
@@ -186,7 +191,7 @@ end
 
 [](extra-section-end)
 
-## int GetUnitAbilityCurrentCharge(unit unit, string abilityName)
+## int GetUnitAbilityCurrentCharge(unit unit, string abilityName) {int-GetUnitAbilityCurrentChargeunit-unit-string-abilityName}
 ```cs
 int GetUnitAbilityCurrentCharge(unit unit, string abilityName)
 ```
@@ -215,7 +220,7 @@ end
 
 [](extra-section-end)
 
-## void SetUnitAbilityCooldown(unit unit, string abilityName, float seconds)
+## void SetUnitAbilityCooldown(unit unit, string abilityName, float seconds) {void-SetUnitAbilityCooldownunit-unit-string-abilityName-float-seconds}
 ```cs
 void SetUnitAbilityCooldown(unit unit, string abilityName, float seconds)
 ```
@@ -250,7 +255,7 @@ end
 
 [](extra-section-end)
 
-## void SetUnitAbilityMaxCooldown(unit unit, string abilityName, float seconds)
+## void SetUnitAbilityMaxCooldown(unit unit, string abilityName, float seconds) {void-SetUnitAbilityMaxCooldownunit-unit-string-abilityName-float-seconds}
 ```cs
 void SetUnitAbilityMaxCooldown(unit unit, string abilityName, float seconds)
 ```
@@ -285,7 +290,7 @@ end
 
 [](extra-section-end)
 
-## void CastAbilityAtUnit(string abilityName, unit caster, unit target, bool immediate)
+## void CastAbilityAtUnit(string abilityName, unit caster, unit target, bool immediate) {void-CastAbilityAtUnitstring-abilityName-unit-caster-unit-target-bool-immediate}
 ```cs
 void CastAbilityAtUnit(string abilityName, unit caster, unit target, bool immediate)
 ```
@@ -315,13 +320,13 @@ end
 
 [](extra-section-end)
 
-## void CastAbilityEffect(string abilityName, unit caster, unit target)
+## void CastAbilityEffect(string abilityName, unit caster, unit target) {void-CastAbilityEffectstring-abilityName-unit-caster-unit-target}
 ```cs
 void CastAbilityEffect(string abilityName, unit caster, unit target)
 ```
 #### Description
 [](description-start)
-Immediately casts the given ability's linked effect with the context provided. Unlike [CastAbility()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Ability0#castability), the unit does not need to have the ability bound in order for the effect to fire.
+Immediately casts the given ability's linked effect with the context provided. Unlike [CastAbility()](Trigger-API-Reference-DCEI-Functions-Ability0#castability), the unit does not need to have the ability bound in order for the effect to fire.
 [](description-end)
 
 #### Parameters
@@ -349,7 +354,7 @@ DCEI.TriggerAddEffectEvent("DoNothing", OnDoNothing, true)
 
 [](extra-section-end)
 
-## void CancelAbilities(unit unit)
+## void CancelAbilities(unit unit) {void-CancelAbilitiesunit-unit}
 ```cs
 void CancelAbilities(unit unit)
 ```
@@ -378,7 +383,7 @@ end
 
 [](extra-section-end)
 
-## void EnterTargetingMode(unit unit, string abilityName)
+## void EnterTargetingMode(unit unit, string abilityName) {void-EnterTargetingModeunit-unit-string-abilityName}
 ```cs
 void EnterTargetingMode(unit unit, string abilityName)
 ```
@@ -406,7 +411,7 @@ end
 
 [](extra-section-end)
 
-## void ExitTargetingMode()
+## void ExitTargetingMode() {void-ExitTargetingMode}
 ```cs
 void ExitTargetingMode()
 ```
@@ -429,10 +434,35 @@ end
 
 [](extra-section-end)
 
-## void AddUnitAbilitySync(string unitType, string abilityName)
+## void AddUnitAbility(string unitType, string abilityName) {void-AddUnitAbilitystring-unitType-string-abilityName}
+```cs
+void AddUnitAbility(string unitType, string abilityName)
+```
+#### Description
+[](description-start)
+
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void AddUnitAbilitySync(string unitType, string abilityName) {void-AddUnitAbilitySyncstring-unitType-string-abilityName}
 ```cs
 void AddUnitAbilitySync(string unitType, string abilityName)
 ```
+**:warning:Warning:warning::** This api was deprecated at 7/19/2022, and will be removed after 90 days.
+
 #### Description
 [](description-start)
 Adds an ability to a unit type.
@@ -457,10 +487,35 @@ end
 
 [](extra-section-end)
 
-## void RemoveUnitAbilitySync(string unitType, string abilityName)
+## void RemoveUnitAbility(string unitType, string abilityName) {void-RemoveUnitAbilitystring-unitType-string-abilityName}
+```cs
+void RemoveUnitAbility(string unitType, string abilityName)
+```
+#### Description
+[](description-start)
+
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void RemoveUnitAbilitySync(string unitType, string abilityName) {void-RemoveUnitAbilitySyncstring-unitType-string-abilityName}
 ```cs
 void RemoveUnitAbilitySync(string unitType, string abilityName)
 ```
+**:warning:Warning:warning::** This api was deprecated at 7/19/2022, and will be removed after 90 days.
+
 #### Description
 [](description-start)
 Removes an ability from a unit type.
@@ -485,7 +540,7 @@ end
 
 [](extra-section-end)
 
-## void CastAbilityAtPosition(string abilityName, unit caster, float x, float z, bool immediate)
+## void CastAbilityAtPosition(string abilityName, unit caster, float x, float z, bool immediate) {void-CastAbilityAtPositionstring-abilityName-unit-caster-float-x-float-z-bool-immediate}
 ```cs
 void CastAbilityAtPosition(string abilityName, unit caster, float x, float z, bool immediate)
 ```
@@ -523,13 +578,13 @@ end
 
 [](extra-section-end)
 
-## void CastAbilityEffectAtPosition(string abilityName, unit caster, float x, float z)
+## void CastAbilityEffectAtPosition(string abilityName, unit caster, float x, float z) {void-CastAbilityEffectAtPositionstring-abilityName-unit-caster-float-x-float-z}
 ```cs
 void CastAbilityEffectAtPosition(string abilityName, unit caster, float x, float z)
 ```
 #### Description
 [](description-start)
-Immediately casts the given ability's linked effect at a location with the context provided. Unlike [CastAbilityAtPosition()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Ability0#castabilityatposition), the unit does not need to have the ability bound in order for the effect to fire.
+Immediately casts the given ability's linked effect at a location with the context provided. Unlike [CastAbilityAtPosition()](Trigger-API-Reference-DCEI-Functions-Ability0#castabilityatposition), the unit does not need to have the ability bound in order for the effect to fire.
 [](description-end)
 
 #### Parameters
@@ -558,7 +613,7 @@ DCEI.TriggerAddCastAbilityEvent(DCEI.UnitAny, OnAbilityCast)
 
 [](extra-section-end)
 
-## void SetAbilityCurrentCharge(unit unit, string abilityName, int chargeCount, bool clampChargeCount)
+## void SetAbilityCurrentCharge(unit unit, string abilityName, int chargeCount, bool clampChargeCount) {void-SetAbilityCurrentChargeunit-unit-string-abilityName-int-chargeCount-bool-clampChargeCount}
 ```cs
 void SetAbilityCurrentCharge(unit unit, string abilityName, int chargeCount, bool clampChargeCount)
 ```

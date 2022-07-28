@@ -64,7 +64,7 @@ We'll add a comment here by writing `-- TRIGGERS`. Our code will ignore this lin
 
 ![8 create unit](https://user-images.githubusercontent.com/34138206/146069683-b3d770f4-92d7-4a5a-a782-2cff6bdd037c.png)
 
-SAVE again and hit play. You should see two heroes fighting enemies. Great! At this point you may be wondering what those parameters we used in CreateUnit() were. If we take a look at the CreateUnit() function in the [API Reference](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Unit0#createunit) we can find out: 
+SAVE again and hit play. You should see two heroes fighting enemies. Great! At this point you may be wondering what those parameters we used in CreateUnit() were. If we take a look at the CreateUnit() function in the [API Reference](Trigger-API-Reference-DCEI-Functions-Unit0#createunit) we can find out: 
 
  `CreateUnit(int teamId, int playerId, string unitTypeName, float x, float z, float dx, float dz)`
 
@@ -172,4 +172,4 @@ Look at how clean and readable that code is now!
 
 Tutorial Map: [Tutorial 1-4 Triggers](https://github.com/funovus/editor-wiki/tree/master/Wiki%20Demo%20Maps/Tutorials/Tutorial%201-4%20Triggers)
 
-[Next Up: Tutorial 1–5: Writing More Triggers In Lua](https://github.com/crunchystudio/editor-wiki/wiki/Tutorial-1%E2%80%935)
+[Next Up: Tutorial 1–5: Writing More Triggers In Lua](Tutorial-1%E2%80%935)

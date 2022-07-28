@@ -1,22 +1,25 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
 - [Data\Effect\Modify Unit](#dataeffectmodify-unit)
   * [Modify Unit Type](#modify-unit-type)
   * [Which Unit](#which-unit)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [](dcei.engine.proto.Effect.modify_unit)**[Data](https://github.com/funovus/editor-wiki/wiki/Data)\\[Effect](https://github.com/funovus/editor-wiki/wiki/Data-Effect)\Modify Unit**
+# [](dcei.engine.proto.Effect.modify_unit)**[Data](Data)\\[Effect](Data-Effect)\Modify Unit** {DataDataEffectData-EffectModify-Unit}
 Modifies properties on a unit such as mana, shield, or ability cooldown.
 
 [](manual-wiki-start)
 
 [](manual-wiki-end)
 
-## [](dcei.engine.proto.EffectModifyUnit.oneof_modify_unit_type)**Modify Unit Type**
-[](dcei.engine.proto.EffectModifyUnit.oneof_modify_unit_type)**SelectableType: [EffectModifyUnit.Modify Unit Type](https://github.com/funovus/editor-wiki/wiki/SelectableType#effectmodifyunitmodify-unit-type)**
+## [](dcei.engine.proto.EffectModifyUnit.oneof_modify_unit_type)**Modify Unit Type**  {Modify-Unit-Type}
+[](dcei.engine.proto.EffectModifyUnit.oneof_modify_unit_type)**SelectableType: [EffectModifyUnit.Modify Unit Type](SelectableType#effectmodifyunitmodify-unit-type)**
 
 Which unit property to modify.
 
@@ -24,7 +27,7 @@ Which unit property to modify.
 
 [](manual-wiki-end)
 
-## [](dcei.engine.proto.EffectModifyUnit.which_unit)**Which Unit**
+## [](dcei.engine.proto.EffectModifyUnit.which_unit)**Which Unit**  {Which-Unit}
 Which unit to modify
 
 [](manual-wiki-start)

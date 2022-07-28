@@ -1,8 +1,10 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
 - [Trigger API Reference\DCEI Functions\Region](#trigger-api-referencedcei-functionsregion)
   * [Region CreateRegion(float x, float z, float w, float h)](#region-createregionfloat-x-float-z-float-w-float-h)
+  * [void RemoveRegion(Region region)](#void-removeregionregion-region)
   * [void RemoveRegionSync(Region region)](#void-removeregionsyncregion-region)
   * [Region FindRegion(string name)](#region-findregionstring-name)
   * [bool RegionExists(string name)](#bool-regionexistsstring-name)
@@ -15,17 +17,19 @@
   * [void HideRegion(Region region)](#void-hideregionregion-region)
   * [void RevealRegion(Region region)](#void-revealregionregion-region)
   * [void MoveRegion(Region region, float x, float z)](#void-moveregionregion-region-float-x-float-z)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [Trigger API Reference](https://github.com/BLKTower/TestWiki/wiki/Trigger-API-Reference)\\DCEI Functions\Region
+# [Trigger API Reference](Trigger-API-Reference)\\DCEI Functions\Region {Trigger-API-ReferenceDCEI-FunctionsRegion}
 
 [](overview-start)
 
 [](overview-end)
 
-## Region CreateRegion(float x, float z, float w, float h)
+## Region CreateRegion(float x, float z, float w, float h) {Region-CreateRegionfloat-x-float-z-float-w-float-h}
 ```cs
 Region CreateRegion(float x, float z, float w, float h)
 ```
@@ -53,10 +57,35 @@ local region = DCEI.CreateRegion(16, 16, 4, 4)
 
 [](extra-section-end)
 
-## void RemoveRegionSync(Region region)
+## void RemoveRegion(Region region) {void-RemoveRegionRegion-region}
+```cs
+void RemoveRegion(Region region)
+```
+#### Description
+[](description-start)
+
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void RemoveRegionSync(Region region) {void-RemoveRegionSyncRegion-region}
 ```cs
 void RemoveRegionSync(Region region)
 ```
+**:warning:Warning:warning::** This api was deprecated at 7/19/2022, and will be removed after 90 days.
+
 #### Description
 [](description-start)
 Removes a region.
@@ -83,7 +112,7 @@ DCEI.TriggerAddUnitEnterRegionEvent(DCEI.UnitAny, region, OnRegionLeave)
 
 [](extra-section-end)
 
-## Region FindRegion(string name)
+## Region FindRegion(string name) {Region-FindRegionstring-name}
 ```cs
 Region FindRegion(string name)
 ```
@@ -108,7 +137,7 @@ local region = DCEI.FindRegion("region_a")
 
 [](extra-section-end)
 
-## bool RegionExists(string name)
+## bool RegionExists(string name) {bool-RegionExistsstring-name}
 ```cs
 bool RegionExists(string name)
 ```
@@ -139,7 +168,7 @@ if DCEI.RegionExists(region) then
 
 [](extra-section-end)
 
-## string GetRegionName(Region region)
+## string GetRegionName(Region region) {string-GetRegionNameRegion-region}
 ```cs
 string GetRegionName(Region region)
 ```
@@ -174,7 +203,7 @@ DCEI.TriggerAddUnitEnterRegionEvent(DCEI.UnitAny, DCEI.RegionAny, OnRegionEnter)
 
 [](extra-section-end)
 
-## Float2 GetRandomPointInRegion(Region region)
+## Float2 GetRandomPointInRegion(Region region) {Float2-GetRandomPointInRegionRegion-region}
 ```cs
 Float2 GetRandomPointInRegion(Region region)
 ```
@@ -200,7 +229,7 @@ local random_point = DCEI.GetRandomPointInRegion(region)
 
 [](extra-section-end)
 
-## Float2 GetCenterOfRegion(Region region)
+## Float2 GetCenterOfRegion(Region region) {Float2-GetCenterOfRegionRegion-region}
 ```cs
 Float2 GetCenterOfRegion(Region region)
 ```
@@ -226,7 +255,7 @@ local center_point = DCEI.GetCenterOfRegion(region)
 
 [](extra-section-end)
 
-## Float2 GetSizeOfRegion(Region region)
+## Float2 GetSizeOfRegion(Region region) {Float2-GetSizeOfRegionRegion-region}
 ```cs
 Float2 GetSizeOfRegion(Region region)
 ```
@@ -252,7 +281,7 @@ local region_size = DCEI.GetSizeOfRegion(region)
 
 [](extra-section-end)
 
-## bool CheckPointInRegion(Region region, float x, float z)
+## bool CheckPointInRegion(Region region, float x, float z) {bool-CheckPointInRegionRegion-region-float-x-float-z}
 ```cs
 bool CheckPointInRegion(Region region, float x, float z)
 ```
@@ -284,7 +313,7 @@ Returns true if coordinates are within the region.
 
 [](extra-section-end)
 
-## object GetUnitsInRegion(Region region)
+## object GetUnitsInRegion(Region region) {object-GetUnitsInRegionRegion-region}
 ```cs
 object GetUnitsInRegion(Region region)
 ```
@@ -310,7 +339,7 @@ local units_in_region = DCEI.GetUnitsInRegion(region)
 
 [](extra-section-end)
 
-## void HideRegion(Region region)
+## void HideRegion(Region region) {void-HideRegionRegion-region}
 ```cs
 void HideRegion(Region region)
 ```
@@ -336,7 +365,7 @@ DCEI.HideRegion(region)
 
 [](extra-section-end)
 
-## void RevealRegion(Region region)
+## void RevealRegion(Region region) {void-RevealRegionRegion-region}
 ```cs
 void RevealRegion(Region region)
 ```
@@ -363,7 +392,7 @@ DCEI.RevealRegion(region)
 
 [](extra-section-end)
 
-## void MoveRegion(Region region, float x, float z)
+## void MoveRegion(Region region, float x, float z) {void-MoveRegionRegion-region-float-x-float-z}
 ```cs
 void MoveRegion(Region region, float x, float z)
 ```

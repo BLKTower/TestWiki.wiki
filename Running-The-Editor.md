@@ -26,4 +26,4 @@ To get started making your own games (or modding the existing ones) you'll need 
 * **Data Editor**: used to create units, abilities, and all the good stuff
 * **Triggers**: written as lua script that controls the game logic, such as spawning units, victory/defeat conditions/etc.
 
-You can get started with our first tutorial series: [Tutorial 1–1: Creating A Unit](https://github.com/crunchystudio/editor-wiki/wiki/Tutorial-1%E2%80%931)
+You can get started with our first tutorial series: [Tutorial 1–1: Creating A Unit](Tutorial-1%E2%80%931)

@@ -1,21 +1,24 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
 - [Trigger API Reference\DCEI Functions\Map](#trigger-api-referencedcei-functionsmap)
   * [string GetLevelName()](#string-getlevelname)
   * [void PlayLevel(string path, string displayName, string data, object usedUnits)](#void-playlevelstring-path-string-displayname-string-data-object-usedunits)
   * [string GetPlayLevelData()](#string-getplayleveldata)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [Trigger API Reference](https://github.com/BLKTower/TestWiki/wiki/Trigger-API-Reference)\\DCEI Functions\Map
+# [Trigger API Reference](Trigger-API-Reference)\\DCEI Functions\Map {Trigger-API-ReferenceDCEI-FunctionsMap}
 
 [](overview-start)
 
 [](overview-end)
 
-## string GetLevelName()
+## string GetLevelName() {string-GetLevelName}
 ```cs
 string GetLevelName()
 ```
@@ -36,7 +39,7 @@ DCEI.LogMessage(level_name)
 
 [](extra-section-end)
 
-## void PlayLevel(string path, string displayName, string data, object usedUnits)
+## void PlayLevel(string path, string displayName, string data, object usedUnits) {void-PlayLevelstring-path-string-displayName-string-data-object-usedUnits}
 ```cs
 void PlayLevel(string path, string displayName, string data, object usedUnits)
 ```
@@ -64,7 +67,7 @@ DCEI.PlayLevel("Workshop 02 - Debugging & Foundations", nil, nil, nil)
 ```
 [](extra-section-end)
 
-## string GetPlayLevelData()
+## string GetPlayLevelData() {string-GetPlayLevelData}
 ```cs
 string GetPlayLevelData()
 ```

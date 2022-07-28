@@ -1,22 +1,25 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
 - [Trigger API Reference\DCEI Events\Timer](#trigger-api-referencedcei-eventstimer)
   * [void TriggerAddTimerEventElapsed(TypedCallback trigger, float time, bool useRealTime, bool simple)](#void-triggeraddtimereventelapsedtypedcallback-trigger-float-time-bool-userealtime-bool-simple)
   * [void OnMapStart(TypedCallback trigger)](#void-onmapstarttypedcallback-trigger)
   * [void TriggerAddTimerEventPeriodic(TypedCallback trigger, float period, int lifeCount, bool useRealTime, bool simple)](#void-triggeraddtimereventperiodictypedcallback-trigger-float-period-int-lifecount-bool-userealtime-bool-simple)
   * [void TriggerAddTimerEventPeriodicIndefinite(TypedCallback trigger, float period, bool useRealTime, bool simple)](#void-triggeraddtimereventperiodicindefinitetypedcallback-trigger-float-period-bool-userealtime-bool-simple)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [Trigger API Reference](https://github.com/BLKTower/TestWiki/wiki/Trigger-API-Reference)\\DCEI Events\Timer
+# [Trigger API Reference](Trigger-API-Reference)\\DCEI Events\Timer {Trigger-API-ReferenceDCEI-EventsTimer}
 
 [](overview-start)
 
 [](overview-end)
 
-## void TriggerAddTimerEventElapsed(TypedCallback trigger, float time, bool useRealTime, bool simple)
+## void TriggerAddTimerEventElapsed(TypedCallback trigger, float time, bool useRealTime, bool simple) {void-TriggerAddTimerEventElapsedTypedCallback-trigger-float-time-bool-useRealTime-bool-simple}
 ```cs
 void TriggerAddTimerEventElapsed(TypedCallback trigger, float time, bool useRealTime, bool simple)
 ```
@@ -48,7 +51,7 @@ end
 
 [](extra-section-end)
 
-## void OnMapStart(TypedCallback trigger)
+## void OnMapStart(TypedCallback trigger) {void-OnMapStartTypedCallback-trigger}
 ```cs
 void OnMapStart(TypedCallback trigger)
 ```
@@ -77,7 +80,7 @@ end
 
 [](extra-section-end)
 
-## void TriggerAddTimerEventPeriodic(TypedCallback trigger, float period, int lifeCount, bool useRealTime, bool simple)
+## void TriggerAddTimerEventPeriodic(TypedCallback trigger, float period, int lifeCount, bool useRealTime, bool simple) {void-TriggerAddTimerEventPeriodicTypedCallback-trigger-float-period-int-lifeCount-bool-useRealTime-bool-simple}
 ```cs
 void TriggerAddTimerEventPeriodic(TypedCallback trigger, float period, int lifeCount, bool useRealTime, bool simple)
 ```
@@ -110,7 +113,7 @@ DCEI.TriggerAddTimerEventPeriodic(A, 1, 15, false, true)
 
 [](extra-section-end)
 
-## void TriggerAddTimerEventPeriodicIndefinite(TypedCallback trigger, float period, bool useRealTime, bool simple)
+## void TriggerAddTimerEventPeriodicIndefinite(TypedCallback trigger, float period, bool useRealTime, bool simple) {void-TriggerAddTimerEventPeriodicIndefiniteTypedCallback-trigger-float-period-bool-useRealTime-bool-simple}
 ```cs
 void TriggerAddTimerEventPeriodicIndefinite(TypedCallback trigger, float period, bool useRealTime, bool simple)
 ```

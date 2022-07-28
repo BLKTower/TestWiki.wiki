@@ -13,7 +13,7 @@
 
 ***
 
-# [Ui XML Reference](https://github.com/funovus/editor-wiki/wiki/Ui-XML)\\Camera
+# [Ui XML Reference](Ui-XML)\\Camera
 
 [](overview-start)
 
@@ -33,7 +33,7 @@ This XML produces the following UI:
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [NewCameraFrame()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newcameraframe)
+- [NewCameraFrame()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newcameraframe)
 [](extra-section-end)
 
 [](overview-end)
@@ -59,7 +59,7 @@ The size for the camera frame - this is the resolution of the camera frame. This
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetCameraFrameSize()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframesize)
+- [SetCameraFrameSize()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframesize)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -83,7 +83,7 @@ The position for the camera frame's camera. The default position for a new camer
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetCameraFramePosition()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframeposition)
+- [SetCameraFramePosition()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframeposition)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -107,7 +107,7 @@ The 3D rotation for the camera frame's camera. The default rotation for a new ca
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetCameraFrameRotation()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframerotation)
+- [SetCameraFrameRotation()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframerotation)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -133,7 +133,7 @@ The discard depth status for the camera frame, where `true` discards depth and `
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetCameraFrameSize()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframesize)
+- [SetCameraFrameSize()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframesize)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -159,7 +159,7 @@ The culling mask for the camera frame. Odd values will remove the terrain, even 
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetCameraFrameCullingMask()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframecullingmask)
+- [SetCameraFrameCullingMask()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframecullingmask)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -183,7 +183,7 @@ The background color for the camera frame. This background color will only color
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetUiCameraBackgroundColor()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#setuicamerabackgroundcolor)
+- [SetUiCameraBackgroundColor()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#setuicamerabackgroundcolor)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -210,7 +210,7 @@ Example Usage:
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetCameraFrameSize()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframesize)
+- [SetCameraFrameSize()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#setcameraframesize)
 [](extra-section-end)
 
 [](manual-wiki-end)

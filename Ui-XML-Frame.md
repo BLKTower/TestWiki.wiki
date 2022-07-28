@@ -6,11 +6,11 @@
 
 ***
 
-# [Ui XML Reference](https://github.com/funovus/editor-wiki/wiki/Ui-XML)\\Frame
+# [Ui XML Reference](Ui-XML)\\Frame
 
 [](overview-start)
 
-An basic empty frame. Properties can be found in [CommonAttributes](https://github.com/funovus/editor-wiki/wiki/Ui-XML-CommonAttributes).
+An basic empty frame. Properties can be found in [CommonAttributes](Ui-XML-CommonAttributes).
 
 #### Example Usage
 [](example-usage-start)
@@ -24,7 +24,7 @@ This XML produces the following UI:
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [NewFrame()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newframe)
+- [NewFrame()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newframe)
 [](extra-section-end)
 
 [](overview-end)

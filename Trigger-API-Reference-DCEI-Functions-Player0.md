@@ -1,5 +1,6 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
 - [Trigger API Reference\DCEI Functions\Player](#trigger-api-referencedcei-functionsplayer)
   * [int GetPlayerCount()](#int-getplayercount)
@@ -11,17 +12,19 @@
   * [int GetGold(int playerId)](#int-getgoldint-playerid)
   * [int GetUnitPlayerId(unit unit)](#int-getunitplayeridunit-unit)
   * [int GetUnitTeamId(unit unit)](#int-getunitteamidunit-unit)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [Trigger API Reference](https://github.com/BLKTower/TestWiki/wiki/Trigger-API-Reference)\\DCEI Functions\Player
+# [Trigger API Reference](Trigger-API-Reference)\\DCEI Functions\Player {Trigger-API-ReferenceDCEI-FunctionsPlayer}
 
 [](overview-start)
 
 [](overview-end)
 
-## int GetPlayerCount()
+## int GetPlayerCount() {int-GetPlayerCount}
 ```cs
 int GetPlayerCount()
 ```
@@ -41,7 +44,7 @@ local player_count = DCEI.GetPlayerCount()
 
 [](extra-section-end)
 
-## int GetCurrentPlayerId()
+## int GetCurrentPlayerId() {int-GetCurrentPlayerId}
 ```cs
 int GetCurrentPlayerId()
 ```
@@ -59,7 +62,7 @@ Get the current player's id. Only useful in multiplayer.
 
 [](extra-section-end)
 
-## void SetPlayerTeamId(int playerId, int teamId)
+## void SetPlayerTeamId(int playerId, int teamId) {void-SetPlayerTeamIdint-playerId-int-teamId}
 ```cs
 void SetPlayerTeamId(int playerId, int teamId)
 ```
@@ -88,7 +91,7 @@ end
 
 [](extra-section-end)
 
-## int GetPlayerTeamId(int playerId)
+## int GetPlayerTeamId(int playerId) {int-GetPlayerTeamIdint-playerId}
 ```cs
 int GetPlayerTeamId(int playerId)
 ```
@@ -113,7 +116,7 @@ local player_team_id = DCEI.GetPlayerTeamId(1)
 
 [](extra-section-end)
 
-## void AddGold(int playerId, int amount)
+## void AddGold(int playerId, int amount) {void-AddGoldint-playerId-int-amount}
 ```cs
 void AddGold(int playerId, int amount)
 ```
@@ -141,10 +144,10 @@ DCEI.TriggerAddUnitEnterRegionEvent(DCEI.UnitAny, DCEI.RegionAny, OnRegionEnter)
 
 [](extra-section-start)
 #### Related
-- [TriggerAddOnGoldChangeEvent()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Events-Player0#triggeraddongoldchangeevent)
+- [TriggerAddOnGoldChangeEvent()](Trigger-API-Reference-DCEI-Events-Player0#triggeraddongoldchangeevent)
 [](extra-section-end)
 
-## void SetGold(int playerId, int amount)
+## void SetGold(int playerId, int amount) {void-SetGoldint-playerId-int-amount}
 ```cs
 void SetGold(int playerId, int amount)
 ```
@@ -172,10 +175,10 @@ DCEI.TriggerAddUnitEnterRegionEvent(DCEI.UnitAny, DCEI.RegionAny, OnRegionEnter)
 
 [](extra-section-start)
 #### Related
-- [TriggerAddOnGoldChangeEvent()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Events-Player0#triggeraddongoldchangeevent)
+- [TriggerAddOnGoldChangeEvent()](Trigger-API-Reference-DCEI-Events-Player0#triggeraddongoldchangeevent)
 [](extra-section-end)
 
-## int GetGold(int playerId)
+## int GetGold(int playerId) {int-GetGoldint-playerId}
 ```cs
 int GetGold(int playerId)
 ```
@@ -207,10 +210,10 @@ DCEI.TriggerAddUnitEnterRegionEvent(DCEI.UnitAny, DCEI.RegionAny, OnRegionEnter)
 
 [](extra-section-start)
 #### Related
-- [TriggerAddOnGoldChangeEvent()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Events-Player0#triggeraddongoldchangeevent)
+- [TriggerAddOnGoldChangeEvent()](Trigger-API-Reference-DCEI-Events-Player0#triggeraddongoldchangeevent)
 [](extra-section-end)
 
-## int GetUnitPlayerId(unit unit)
+## int GetUnitPlayerId(unit unit) {int-GetUnitPlayerIdunit-unit}
 ```cs
 int GetUnitPlayerId(unit unit)
 ```
@@ -242,7 +245,7 @@ DCEI.LogMessage("Unit's Player ID: " .. DCEI.GetUnitPlayerId(unit))
 
 [](extra-section-end)
 
-## int GetUnitTeamId(unit unit)
+## int GetUnitTeamId(unit unit) {int-GetUnitTeamIdunit-unit}
 ```cs
 int GetUnitTeamId(unit unit)
 ```

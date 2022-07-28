@@ -1,13 +1,24 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
-- [Trigger API Reference\DCEI Functions\Custom UI (6/7)](#trigger-api-referencedcei-functionscustom-ui-67)
+- [Trigger API Reference\DCEI Functions\Custom UI (6/8)](#trigger-api-referencedcei-functionscustom-ui-68)
+  * [void SetFrameImageFillAmountExpression(Transform ui, string expression, bool inverse)](#void-setframeimagefillamountexpressiontransform-ui-string-expression-bool-inverse)
+  * [void SetFrameWidthExpression(Transform ui, string expression)](#void-setframewidthexpressiontransform-ui-string-expression)
+  * [void SetFrameHeightExpression(Transform ui, string expression)](#void-setframeheightexpressiontransform-ui-string-expression)
+  * [void SetFrameImageColor(Transform ui, ColorRGBA color)](#void-setframeimagecolortransform-ui-colorrgba-color)
+  * [void SetFrameImageColorRGBA(Transform ui, ColorRGBA color)](#void-setframeimagecolorrgbatransform-ui-colorrgba-color)
+  * [void SetFrameImageColorExpression(Transform ui, string r, string g, string b, string a)](#void-setframeimagecolorexpressiontransform-ui-string-r-string-g-string-b-string-a)
+  * [void SetFrameImageGrayScale(Transform ui, bool isGrayScale)](#void-setframeimagegrayscaletransform-ui-bool-isgrayscale)
+  * [void SetFrameTooltipText(Transform ui, string text)](#void-setframetooltiptexttransform-ui-string-text)
+  * [void SetFrameTooltipOffset(int offset)](#void-setframetooltipoffsetint-offset)
   * [void SetFrameTooltipStyle(int style)](#void-setframetooltipstyleint-style)
   * [void SetFrameTooltipPosition(int position)](#void-setframetooltippositionint-position)
   * [void SetFrameTooltipImage(string name)](#void-setframetooltipimagestring-name)
   * [void SetFrameTooltipFontSize(int size)](#void-setframetooltipfontsizeint-size)
   * [void SetFrameTooltipPadding(int left, int right, int top, int bottom)](#void-setframetooltippaddingint-left-int-right-int-top-int-bottom)
   * [void SetFrameTooltipMaxWidth(int width)](#void-setframetooltipmaxwidthint-width)
+  * [void SetFrameTooltipTextColor(ColorRGB color)](#void-setframetooltiptextcolorcolorrgb-color)
   * [void SetFrameTooltipTextColorRGB(ColorRGB color)](#void-setframetooltiptextcolorrgbcolorrgb-color)
   * [void SetButtonFrameClickSound(Transform ui, string path)](#void-setbuttonframeclicksoundtransform-ui-string-path)
   * [void SetButtonFrameEnable(Transform ui, bool enable)](#void-setbuttonframeenabletransform-ui-bool-enable)
@@ -22,27 +33,357 @@
   * [void AttachFrameToUnit(Transform ui, unit unit, UnitLabelOptions options, bool useCurrentUiRoot)](#void-attachframetounittransform-ui-unit-unit-unitlabeloptions-options-bool-usecurrentuiroot)
   * [void SetMouseCursorFrame(Transform ui)](#void-setmousecursorframetransform-ui)
   * [void SetMouseCursorFrameForPlayer(int player, Transform ui)](#void-setmousecursorframeforplayerint-player-transform-ui)
-  * [void AttachOffscreenUnitIndicatorFrame(Transform ui, unit unit, Transform rotatingPointerChildFrame)](#void-attachoffscreenunitindicatorframetransform-ui-unit-unit-transform-rotatingpointerchildframe)
-  * [void MoveFrameToTop(Transform ui)](#void-moveframetotoptransform-ui)
-  * [void MoveFrameToBottom(Transform ui)](#void-moveframetobottomtransform-ui)
-  * [void SetPauseButtonFrame(Transform ui)](#void-setpausebuttonframetransform-ui)
-  * [void SetPauseMenuFrame(Transform ui)](#void-setpausemenuframetransform-ui)
-  * [void ShowPauseMenuFrame()](#void-showpausemenuframe)
-  * [void HidePauseMenuFrame()](#void-hidepausemenuframe)
-  * [void SetPauseMenuFrameMusicButton(Transform ui)](#void-setpausemenuframemusicbuttontransform-ui)
-  * [void SetPauseMenuFrameSoundButton(Transform ui)](#void-setpausemenuframesoundbuttontransform-ui)
-  * [void SetPauseMenuFrameResumeButton(Transform ui)](#void-setpausemenuframeresumebuttontransform-ui)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [Trigger API Reference](https://github.com/BLKTower/TestWiki/wiki/Trigger-API-Reference)\\DCEI Functions\Custom UI (6/7)
+# [Trigger API Reference](Trigger-API-Reference)\\DCEI Functions\Custom UI (6/8) {Trigger-API-ReferenceDCEI-FunctionsCustom-UI-68}
 
 [](overview-start)
 
 [](overview-end)
 
-## void SetFrameTooltipStyle(int style)
+## void SetFrameImageFillAmountExpression(Transform ui, string expression, bool inverse) {void-SetFrameImageFillAmountExpressionTransform-ui-string-expression-bool-inverse}
+```cs
+void SetFrameImageFillAmountExpression(Transform ui, string expression, bool inverse)
+```
+#### Description
+[](description-start)
+Sets the fill amount for the background image. Expressions use data bound by [DCEI.BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) or [BindUnit()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit).
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+- *Transform* `ui` the frame to set the background image fill amount for.
+- *string* `expression` an expression for the fill amount (between 0 and 1).
+- *bool* `inverse` if true, inverts the fill amount (does 1-expression).
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+```lua
+local vstack = DCEI.NewVStack(DCEI.GetUiRoot())
+
+local data = {fill = 0.7}
+DCEI.BindData("data", data)
+
+local data_frame = DCEI.NewFrame(vstack)
+DCEI.SetSize(data_frame, 100, 100)
+DCEI.SetBackgroundImage(data_frame, "airship_onMap")
+DCEI.SetBackgroundImageFillAmountExpression(data_frame, "data.fill", false)
+
+local unit_frame = DCEI.NewFrame(vstack)
+DCEI.SetBackgroundImage(unit_frame, "quest_page_progression_fill")
+DCEI.SetSize(unit_frame, 100, 10)
+
+local unit = DCEI.CreateUnit(1, 1, "Standard MeleeUnit", 16, 16, 0, -1)
+DCEI.BindUnit("selected", unit)
+DCEI.SetBackgroundImageFillAmountExpression(unit_frame, "selected.Health.Fraction", false)
+```
+[](example-usage-end)
+
+[](extra-section-start)
+#### Related
+- [BindUnit()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit)
+- [BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata)
+- [SetBackgroundImageFillAmount()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillamount)
+- [GetBackgroundImageFillAmount()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#getbackgroundimagefillamount)
+- [SetBackgroundImageFillHorizontal()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillhorizontal)
+- [SetBackgroundImageFillVertical()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillvertical)
+- [SetBackgroundImageFillRadial()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillradial)
+- [SetBackgroundImageFillOrigin()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillorigin)
+- [AnimateBackgroundImageFillAmount()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#animatebackgroundimagefillamount)
+[](extra-section-end)
+
+## void SetFrameWidthExpression(Transform ui, string expression) {void-SetFrameWidthExpressionTransform-ui-string-expression}
+```cs
+void SetFrameWidthExpression(Transform ui, string expression)
+```
+#### Description
+[](description-start)
+Sets the width of a UI frame. Expressions use data bound by [DCEI.BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) or [BindUnit()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit).
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+- *Transform* `ui` the frame to set the width for.
+- *string* `expression` an expression for the width.
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+```lua
+local vstack = DCEI.NewVStack(DCEI.GetUiRoot())
+
+local data_frame = DCEI.NewFrame(vstack)
+DCEI.SetBackgroundImageColor(data_frame, 0.5, 0, 1, 1)
+
+local data = {width = 100, height = 100}
+DCEI.BindData("data", data)
+DCEI.SetWidthExpression(data_frame, "data.width")
+DCEI.SetHeightExpression(data_frame, "data.height")
+
+local unit_frame = DCEI.NewFrame(vstack)
+DCEI.SetBackgroundImageColor(unit_frame, 0, 1, 0.5, 1)
+
+local unit = DCEI.CreateUnit(1, 1, "Standard MeleeUnit", 16, 16, 0, -1)
+DCEI.BindUnit("selected", unit)
+DCEI.SetWidthExpression(unit_frame, "selected.Health.Max")
+DCEI.SetHeightExpression(unit_frame, "selected.Health.Current")
+```
+[](example-usage-end)
+
+[](extra-section-start)
+#### Related
+- [BindUnit()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit)
+- [BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata)
+[](extra-section-end)
+
+## void SetFrameHeightExpression(Transform ui, string expression) {void-SetFrameHeightExpressionTransform-ui-string-expression}
+```cs
+void SetFrameHeightExpression(Transform ui, string expression)
+```
+#### Description
+[](description-start)
+Sets the height of a UI frame. Expressions use data bound by [DCEI.BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) or [BindUnit()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit).
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+- *Transform* `ui` the frame to set the height for.
+- *string* `expression` an expression for the height.
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+```lua
+local vstack = DCEI.NewVStack(DCEI.GetUiRoot())
+
+local data_frame = DCEI.NewFrame(vstack)
+DCEI.SetBackgroundImageColor(data_frame, 0.5, 0, 1, 1)
+
+local data = {width = 100, height = 100}
+DCEI.BindData("data", data)
+DCEI.SetWidthExpression(data_frame, "data.width")
+DCEI.SetHeightExpression(data_frame, "data.height")
+
+local unit_frame = DCEI.NewFrame(vstack)
+DCEI.SetBackgroundImageColor(unit_frame, 0, 1, 0.5, 1)
+
+local unit = DCEI.CreateUnit(1, 1, "Standard MeleeUnit", 16, 16, 0, -1)
+DCEI.BindUnit("selected", unit)
+DCEI.SetWidthExpression(unit_frame, "selected.Health.Max")
+DCEI.SetHeightExpression(unit_frame, "selected.Health.Current")
+```
+[](example-usage-end)
+
+[](extra-section-start)
+#### Related
+- [BindUnit()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit)
+- [BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata)
+[](extra-section-end)
+
+## void SetFrameImageColor(Transform ui, ColorRGBA color) {void-SetFrameImageColorTransform-ui-ColorRGBA-color}
+```cs
+void SetFrameImageColor(Transform ui, ColorRGBA color)
+```
+#### Description
+[](description-start)
+
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void SetFrameImageColorRGBA(Transform ui, ColorRGBA color) {void-SetFrameImageColorRGBATransform-ui-ColorRGBA-color}
+```cs
+void SetFrameImageColorRGBA(Transform ui, ColorRGBA color)
+```
+**:warning:Warning:warning::** This api was deprecated at 7/18/2022, and will be removed after 90 days.
+
+#### Description
+[](description-start)
+
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void SetFrameImageColorExpression(Transform ui, string r, string g, string b, string a) {void-SetFrameImageColorExpressionTransform-ui-string-r-string-g-string-b-string-a}
+```cs
+void SetFrameImageColorExpression(Transform ui, string r, string g, string b, string a)
+```
+#### Description
+[](description-start)
+Applies a tint color to the frame using RGBA values (valid values are between 0 and 1). Note that frames without background images can be tinted a solid color. Alpha 1 is completely opaque, alpha 0 is completely transparent. Expressions use data bound by [DCEI.BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) or [BindUnit()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit).
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+- <i>Transform</i> `ui` the frame to tint.
+- <i>float</i> `r` an expression for the red value of the tint color (between 0 and 1).
+- <i>float</i> `g` an expression for the green value of the tint color (between 0 and 1).
+- <i>float</i> `b` an expression for the blue value of the tint color (between 0 and 1).
+- <i>float</i> `a` an expression for the alpha value of the tint color (between 0 and 1).
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+```lua
+local vstack = DCEI.NewVStack(DCEI.GetUiRoot())
+
+local data = {bg_color = {r = 0.5, g = 0, b = 1, a = 1}}
+DCEI.BindData("data", data)
+
+local data_frame = DCEI.NewFrame(vstack)
+DCEI.SetSize(data_frame, 200, 100)
+DCEI.SetBackgroundImageColorExpression(data_frame, "data.bg_color.r", "data.bg_color.g", "data.bg_color.b", "data.bg_color.a")
+
+local unit_frame = DCEI.NewFrame(vstack)
+DCEI.SetSize(unit_frame, 200, 100)
+
+local unit = DCEI.CreateUnit(1, 1, "Standard MeleeUnit", 16, 16, 0, -1)
+DCEI.BindUnit("selected", unit)
+
+local rgbval = "selected.Health.Fraction"
+DCEI.SetBackgroundImageColorExpression(unit_frame, rgbval, rgbval, rgbval, rgbval)
+```
+[](example-usage-end)
+
+[](extra-section-start)
+#### Related
+- [BindUnit()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit)
+- [BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata)
+[](extra-section-end)
+
+## void SetFrameImageGrayScale(Transform ui, bool isGrayScale) {void-SetFrameImageGrayScaleTransform-ui-bool-isGrayScale}
+```cs
+void SetFrameImageGrayScale(Transform ui, bool isGrayScale)
+```
+#### Description
+[](description-start)
+Sets if the background image is rendered in gray scale for a UI frame.
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+- *Transform* `ui` the frame to set the background image gray scale for.
+- *bool* `isGrayScale` if true, renders the background image in gray scale. The default value is false for newly created frames.
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+```lua
+local frame = DCEI.NewFrame(DCEI.GetUiRoot())
+DCEI.SetSize(frame, 100, 100)
+DCEI.SetBackgroundImage(frame, "airship_onMap")
+DCEI.SetBackgroundImageGrayScale(frame, true)
+```
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void SetFrameTooltipText(Transform ui, string text) {void-SetFrameTooltipTextTransform-ui-string-text}
+```cs
+void SetFrameTooltipText(Transform ui, string text)
+```
+#### Description
+[](description-start)
+Sets the tooltip text for a UI frame. Child frame tooltips will display over parent frame tooltips.
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+- *Transform* `ui` the frame to set the tooltip text for.
+- *string* `text` the text of the tooltip.
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+```lua
+local frame = DCEI.NewFrame(DCEI.GetUiRoot())
+DCEI.SetSize(frame, 100, 100)
+DCEI.SetBackgroundImage(frame, "airship_onMap")
+DCEI.SetTooltipText(frame, "Frame 1")
+```
+[](example-usage-end)
+
+[](extra-section-start)
+#### Related
+- [SetTooltipOffset()](#settooltipoffset)
+- [SetTooltipStyle()](#settooltipstyle)
+- [SetTooltipPosition()](#settooltipposition)
+- [SetTooltipBackgroundImage()](#settooltipbackgroundimage)
+- [SetTooltipFontSize()](#settooltipfontsize)
+- [SetTooltipPadding()](#settooltippadding)
+- [SetTooltipMaxWidth()](#settooltipmaxwidth)
+- [SetTooltipTextColor()](#settooltiptextcolor)
+[](extra-section-end)
+
+## void SetFrameTooltipOffset(int offset) {void-SetFrameTooltipOffsetint-offset}
+```cs
+void SetFrameTooltipOffset(int offset)
+```
+#### Description
+[](description-start)
+Sets the tooltip offset from the cursor. This will affect all tooltips.
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+- *int* `offset` the offset from the cursor. Negative numbers will cause the tooltip to flicker.
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+```lua
+local frame = DCEI.NewFrame(DCEI.GetUiRoot())
+DCEI.SetSize(frame, 100, 100)
+DCEI.SetBackgroundImage(frame, "airship_onMap")
+DCEI.SetTooltipText(frame, "Frame 1")
+DCEI.SetTooltipOffset(100)
+```
+[](example-usage-end)
+
+[](extra-section-start)
+#### Related
+- [SetTooltipText()](#settooltiptext)
+- [SetTooltipStyle()](#settooltipstyle)
+- [SetTooltipPosition()](#settooltipposition)
+- [SetTooltipBackgroundImage()](#settooltipbackgroundimage)
+- [SetTooltipFontSize()](#settooltipfontsize)
+- [SetTooltipPadding()](#settooltippadding)
+- [SetTooltipMaxWidth()](#settooltipmaxwidth)
+- [SetTooltipTextColor()](#settooltiptextcolor)
+[](extra-section-end)
+
+## void SetFrameTooltipStyle(int style) {void-SetFrameTooltipStyleint-style}
 ```cs
 void SetFrameTooltipStyle(int style)
 ```
@@ -79,7 +420,7 @@ DCEI.SetTooltipStyle(1)
 - [SetTooltipTextColor()](#settooltiptextcolor)
 [](extra-section-end)
 
-## void SetFrameTooltipPosition(int position)
+## void SetFrameTooltipPosition(int position) {void-SetFrameTooltipPositionint-position}
 ```cs
 void SetFrameTooltipPosition(int position)
 ```
@@ -116,7 +457,7 @@ DCEI.SetTooltipPosition(1)
 - [SetTooltipTextColor()](#settooltiptextcolor)
 [](extra-section-end)
 
-## void SetFrameTooltipImage(string name)
+## void SetFrameTooltipImage(string name) {void-SetFrameTooltipImagestring-name}
 ```cs
 void SetFrameTooltipImage(string name)
 ```
@@ -153,7 +494,7 @@ DCEI.SetTooltipBackgroundImage("airship_onMap")
 - [SetTooltipTextColor()](#settooltiptextcolor)
 [](extra-section-end)
 
-## void SetFrameTooltipFontSize(int size)
+## void SetFrameTooltipFontSize(int size) {void-SetFrameTooltipFontSizeint-size}
 ```cs
 void SetFrameTooltipFontSize(int size)
 ```
@@ -190,7 +531,7 @@ DCEI.SetTooltipFontSize(50)
 - [SetTooltipTextColor()](#settooltiptextcolor)
 [](extra-section-end)
 
-## void SetFrameTooltipPadding(int left, int right, int top, int bottom)
+## void SetFrameTooltipPadding(int left, int right, int top, int bottom) {void-SetFrameTooltipPaddingint-left-int-right-int-top-int-bottom}
 ```cs
 void SetFrameTooltipPadding(int left, int right, int top, int bottom)
 ```
@@ -230,7 +571,7 @@ DCEI.SetTooltipPadding(30, 30, 30, 30)
 - [SetTooltipTextColor()](#settooltiptextcolor)
 [](extra-section-end)
 
-## void SetFrameTooltipMaxWidth(int width)
+## void SetFrameTooltipMaxWidth(int width) {void-SetFrameTooltipMaxWidthint-width}
 ```cs
 void SetFrameTooltipMaxWidth(int width)
 ```
@@ -268,9 +609,9 @@ DCEI.SetTooltipMaxWidth(100)
 - [SetTooltipTextColor()](#settooltiptextcolor)
 [](extra-section-end)
 
-## void SetFrameTooltipTextColorRGB(ColorRGB color)
+## void SetFrameTooltipTextColor(ColorRGB color) {void-SetFrameTooltipTextColorColorRGB-color}
 ```cs
-void SetFrameTooltipTextColorRGB(ColorRGB color)
+void SetFrameTooltipTextColor(ColorRGB color)
 ```
 #### Description
 [](description-start)
@@ -291,7 +632,32 @@ void SetFrameTooltipTextColorRGB(ColorRGB color)
 
 [](extra-section-end)
 
-## void SetButtonFrameClickSound(Transform ui, string path)
+## void SetFrameTooltipTextColorRGB(ColorRGB color) {void-SetFrameTooltipTextColorRGBColorRGB-color}
+```cs
+void SetFrameTooltipTextColorRGB(ColorRGB color)
+```
+**:warning:Warning:warning::** This api was deprecated at 7/18/2022, and will be removed after 90 days.
+
+#### Description
+[](description-start)
+
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void SetButtonFrameClickSound(Transform ui, string path) {void-SetButtonFrameClickSoundTransform-ui-string-path}
 ```cs
 void SetButtonFrameClickSound(Transform ui, string path)
 ```
@@ -317,16 +683,16 @@ DCEI.SetButtonClickSound(button, "ancienttree_ability_01")
 
 [](extra-section-start)
 #### Related
-- [NewButton()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newbutton)
+- [NewButton()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newbutton)
 [](extra-section-end)
 
-## void SetButtonFrameEnable(Transform ui, bool enable)
+## void SetButtonFrameEnable(Transform ui, bool enable) {void-SetButtonFrameEnableTransform-ui-bool-enable}
 ```cs
 void SetButtonFrameEnable(Transform ui, bool enable)
 ```
 #### Description
 [](description-start)
-Enables or disables a button. Disabled buttons don't accept mouse input and have their background image tinted darker unless given a [disabled button background image](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#setdisabledbuttonbackgroundimage).
+Enables or disables a button. Disabled buttons don't accept mouse input and have their background image tinted darker unless given a [disabled button background image](Trigger-API-Reference-DCEI-Functions-Custom-UI3#setdisabledbuttonbackgroundimage).
 [](description-end)
 
 #### Parameters
@@ -346,10 +712,10 @@ DCEI.EnableButton(button, false)
 
 [](extra-section-start)
 #### Related
-- [NewButton()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newbutton)
+- [NewButton()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newbutton)
 [](extra-section-end)
 
-## void SetButtonFrameDisabledImage(Transform ui, string name)
+## void SetButtonFrameDisabledImage(Transform ui, string name) {void-SetButtonFrameDisabledImageTransform-ui-string-name}
 ```cs
 void SetButtonFrameDisabledImage(Transform ui, string name)
 ```
@@ -378,7 +744,7 @@ DCEI.SetDisabledButtonBackgroundImage(button, "airship_onMap")
 
 [](extra-section-end)
 
-## void SetFrameRotation(Transform ui, float degrees)
+## void SetFrameRotation(Transform ui, float degrees) {void-SetFrameRotationTransform-ui-float-degrees}
 ```cs
 void SetFrameRotation(Transform ui, float degrees)
 ```
@@ -407,7 +773,7 @@ DCEI.SetRotation(frame, 45)
 
 [](extra-section-end)
 
-## void SetFrameRotation3D(Transform ui, float x, float y, float z)
+## void SetFrameRotation3D(Transform ui, float x, float y, float z) {void-SetFrameRotation3DTransform-ui-float-x-float-y-float-z}
 ```cs
 void SetFrameRotation3D(Transform ui, float x, float y, float z)
 ```
@@ -438,7 +804,7 @@ DCEI.SetRotation3D(big_hand, 0, 180, 0)
 
 [](extra-section-end)
 
-## void BindUnitData(string name, unit unit)
+## void BindUnitData(string name, unit unit) {void-BindUnitDatastring-name-unit-unit}
 ```cs
 void BindUnitData(string name, unit unit)
 ```
@@ -503,17 +869,17 @@ DCEI.TriggerAddTimerEventPeriodicIndefinite(
 
 [](extra-section-start)
 #### Related
-- [SetTextExpression()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextexpression)
-- [SetBackgroundImageExpression()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimageexpression)
-- [SetBackgroundImageGrayScaleExpression()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagegrayscaleexpression)
-- [SetEnableButtonExpression()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setenablebuttonexpression)
-- [SetBackgroundImageFillAmountExpression()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillamountexpression)
-- [SetWidthExpression()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setwidthexpression)
-- [SetHeightExpression()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setheightexpression)
-- [SetBackgroundImageColorExpression()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagecolorexpression)
+- [SetTextExpression()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextexpression)
+- [SetBackgroundImageExpression()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimageexpression)
+- [SetBackgroundImageGrayScaleExpression()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagegrayscaleexpression)
+- [SetEnableButtonExpression()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setenablebuttonexpression)
+- [SetBackgroundImageFillAmountExpression()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillamountexpression)
+- [SetWidthExpression()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setwidthexpression)
+- [SetHeightExpression()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setheightexpression)
+- [SetBackgroundImageColorExpression()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagecolorexpression)
 [](extra-section-end)
 
-## void BindLuaTable(string name, object value)
+## void BindLuaTable(string name, object value) {void-BindLuaTablestring-name-object-value}
 ```cs
 void BindLuaTable(string name, object value)
 ```
@@ -553,17 +919,17 @@ DCEI.TriggerAddTimerEventPeriodicIndefinite(
 
 [](extra-section-start)
 #### Related
-- [SetTextExpression()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextexpression)
-- [SetBackgroundImageExpression()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimageexpression)
-- [SetBackgroundImageGrayScaleExpression()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagegrayscaleexpression)
-- [SetEnableButtonExpression()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setenablebuttonexpression)
-- [SetBackgroundImageFillAmountExpression()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillamountexpression)
-- [SetWidthExpression()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setwidthexpression)
-- [SetHeightExpression()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setheightexpression)
-- [SetBackgroundImageColorExpression()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagecolorexpression)
+- [SetTextExpression()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextexpression)
+- [SetBackgroundImageExpression()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimageexpression)
+- [SetBackgroundImageGrayScaleExpression()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagegrayscaleexpression)
+- [SetEnableButtonExpression()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setenablebuttonexpression)
+- [SetBackgroundImageFillAmountExpression()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillamountexpression)
+- [SetWidthExpression()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setwidthexpression)
+- [SetHeightExpression()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setheightexpression)
+- [SetBackgroundImageColorExpression()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagecolorexpression)
 [](extra-section-end)
 
-## bool IsFrameActive(Transform ui)
+## bool IsFrameActive(Transform ui) {bool-IsFrameActiveTransform-ui}
 ```cs
 bool IsFrameActive(Transform ui)
 ```
@@ -591,10 +957,10 @@ DCEI.LogMessage(tostring(is_active))
 
 [](extra-section-start)
 #### Related
-- [SetActive()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#setactive)
+- [SetActive()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#setactive)
 [](extra-section-end)
 
-## void SetFrameActive(Transform ui, bool value)
+## void SetFrameActive(Transform ui, bool value) {void-SetFrameActiveTransform-ui-bool-value}
 ```cs
 void SetFrameActive(Transform ui, bool value)
 ```
@@ -602,7 +968,7 @@ void SetFrameActive(Transform ui, bool value)
 [](description-start)
 Sets whether the given UI frame and its children are active. Inactive frames are not displayed.
 
-Creating new UI frames under inactive parent frames can cause issues and should be avoided. You can use [DCEI.UpdateUi()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#updateui) to safely create new frames under inactive parents.
+Creating new UI frames under inactive parent frames can cause issues and should be avoided. You can use [DCEI.UpdateUi()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#updateui) to safely create new frames under inactive parents.
 [](description-end)
 
 #### Parameters
@@ -626,13 +992,13 @@ DCEI.SetActive(frame, false)
 
 [](extra-section-end)
 
-## void SetFrameBlockInput(Transform ui, bool value)
+## void SetFrameBlockInput(Transform ui, bool value) {void-SetFrameBlockInputTransform-ui-bool-value}
 ```cs
 void SetFrameBlockInput(Transform ui, bool value)
 ```
 #### Description
 [](description-start)
-Makes a UI frame block all input. Requires a [background image](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimage) to be set (but it can be made [invisible](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagecolor)).
+Makes a UI frame block all input. Requires a [background image](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimage) to be set (but it can be made [invisible](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagecolor)).
 [](description-end)
 
 #### Parameters
@@ -656,7 +1022,7 @@ DCEI.SetBlockInput(fullscreen_mask, true)
 
 [](extra-section-end)
 
-## void AttachFrameToUnit(Transform ui, unit unit, UnitLabelOptions options, bool useCurrentUiRoot)
+## void AttachFrameToUnit(Transform ui, unit unit, UnitLabelOptions options, bool useCurrentUiRoot) {void-AttachFrameToUnitTransform-ui-unit-unit-UnitLabelOptions-options-bool-useCurrentUiRoot}
 ```cs
 void AttachFrameToUnit(Transform ui, unit unit, UnitLabelOptions options, bool useCurrentUiRoot)
 ```
@@ -696,7 +1062,7 @@ DCEI.AttachToUnit(frame, unit, options)
 
 [](extra-section-end)
 
-## void SetMouseCursorFrame(Transform ui)
+## void SetMouseCursorFrame(Transform ui) {void-SetMouseCursorFrameTransform-ui}
 ```cs
 void SetMouseCursorFrame(Transform ui)
 ```
@@ -724,7 +1090,7 @@ DCEI.SetMouseCursorFrame(frame)
 
 [](extra-section-end)
 
-## void SetMouseCursorFrameForPlayer(int player, Transform ui)
+## void SetMouseCursorFrameForPlayer(int player, Transform ui) {void-SetMouseCursorFrameForPlayerint-player-Transform-ui}
 ```cs
 void SetMouseCursorFrameForPlayer(int player, Transform ui)
 ```
@@ -751,327 +1117,5 @@ DCEI.SetMouseCursorFrame(1, frame)
 
 [](extra-section-start)
 
-[](extra-section-end)
-
-## void AttachOffscreenUnitIndicatorFrame(Transform ui, unit unit, Transform rotatingPointerChildFrame)
-```cs
-void AttachOffscreenUnitIndicatorFrame(Transform ui, unit unit, Transform rotatingPointerChildFrame)
-```
-#### Description
-[](description-start)
-Attaches a UI frame as an offscreen indicator to a unit. This frame will only be visible if the related unit is off screen for the viewing player.
-[](description-end)
-
-#### Parameters
-[](parameters-start)
-- *Transform* `ui` the UI frame to use as an offscreen indicator.
-- *unit* `unit` the unit to attach the indicator to.
-- *Transform* `rotatingPointerChildFrame` (optional) if set, this frame will rotate towards the direction of the offscreen unit.
-[](parameters-end)
-
-#### Example Usage
-[](example-usage-start)
-```lua
-local unit = DCEI.CreateUnit(1, 1, "Standard MeleeUnit", 30, 30, 0, -1)
-DCEI.Move(unit, 30, 0)
-
-local frame = DCEI.NewFrame(DCEI.GetUiRoot())
-DCEI.SetBackgroundImageColor(frame, 1, 1, 1, 0.5)
-DCEI.SetSize(frame, 100, 100)
-
-local frame2 = DCEI.NewFrame(frame)
-DCEI.SetBackgroundImage(frame2, "airship_onMap")
-DCEI.SetSize(frame2, 100, 100)
-
-DCEI.AttachOffscreenUnitIndicator(frame, unit, frame2)
-```
-[](example-usage-end)
-
-[](extra-section-start)
-
-[](extra-section-end)
-
-## void MoveFrameToTop(Transform ui)
-```cs
-void MoveFrameToTop(Transform ui)
-```
-#### Description
-[](description-start)
-Moves a UI frame (and all of its parents) above all sibling UI frames.
-[](description-end)
-
-#### Parameters
-[](parameters-start)
-- *Transform* `ui` the UI frame to move to the top.
-[](parameters-end)
-
-#### Example Usage
-[](example-usage-start)
-```lua
-local frame1 = DCEI.NewFrame(DCEI.GetUiRoot())
-DCEI.SetSize(frame1, 200, 200)
-DCEI.SetHorizontalOffsetInParent(frame1, -50)
-DCEI.SetBackgroundImageColor(frame1, 1, 0, 0, 1)
-    
-local frame2 = DCEI.NewFrame(DCEI.GetUiRoot())
-DCEI.SetSize(frame2, 200, 200)
-DCEI.SetHorizontalOffsetInParent(frame2, 50)
-DCEI.SetBackgroundImageColor(frame2, 0, 0, 1, 1)
-
-DCEI.TriggerAddTimerEventElapsed(
-    function()
-        -- frame1 is moved above frame2, by default frame2 will overlap frame1
-        DCEI.MoveToTop(frame1)
-    end,
-    1,
-    true
-)
-```
-[](example-usage-end)
-
-[](extra-section-start)
-
-[](extra-section-end)
-
-## void MoveFrameToBottom(Transform ui)
-```cs
-void MoveFrameToBottom(Transform ui)
-```
-#### Description
-[](description-start)
-Moves a UI frame (and all of its parents) below all sibling UI frames.
-[](description-end)
-
-#### Parameters
-[](parameters-start)
-- *Transform* `ui` the UI frame to move to the bottom.
-[](parameters-end)
-
-#### Example Usage
-[](example-usage-start)
-```lua
-local frame1 = DCEI.NewFrame(DCEI.GetUiRoot())
-DCEI.SetSize(frame1, 200, 200)
-DCEI.SetHorizontalOffsetInParent(frame1, -50)
-DCEI.SetBackgroundImageColor(frame1, 1, 0, 0, 1)
-    
-local frame2 = DCEI.NewFrame(DCEI.GetUiRoot())
-DCEI.SetSize(frame2, 200, 200)
-DCEI.SetHorizontalOffsetInParent(frame2, 50)
-DCEI.SetBackgroundImageColor(frame2, 0, 0, 1, 1)
-
-DCEI.TriggerAddTimerEventElapsed(
-  function()
-        -- frame2 is moved below frame1, by default frame2 will overlap frame1
-        DCEI.MoveToBottom(frame2)
-    end,
-    1,
-    true
-)
-```
-[](example-usage-end)
-
-[](extra-section-start)
-
-[](extra-section-end)
-
-## void SetPauseButtonFrame(Transform ui)
-```cs
-void SetPauseButtonFrame(Transform ui)
-```
-#### Description
-[](description-start)
-Sets a button to be used as the game's pause button. Setting this will replace the default pause button in the top right corner (hiding the default UI).
-[](description-end)
-
-#### Parameters
-[](parameters-start)
-- *Transform* `ui` the button frame to set as the pause button.
-[](parameters-end)
-
-#### Example Usage
-[](example-usage-start)
-```lua
-local button = DCEI.NewButton(DCEI.GetUiRoot())
-DCEI.SetSize(button, 100, 100)
-DCEI.SetPauseButton(button)
-```
-[](example-usage-end)
-
-[](extra-section-start)
-#### Related
-- [NewButton()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newbutton)
-- [SetPauseMenu()](#setpausemenu)
-[](extra-section-end)
-
-## void SetPauseMenuFrame(Transform ui)
-```cs
-void SetPauseMenuFrame(Transform ui)
-```
-#### Description
-[](description-start)
-Sets a UI frame to be the pause menu, replacing the default pause menu UI and functionality.
-[](description-end)
-
-#### Parameters
-[](parameters-start)
-- *Transform* `ui` the UI frame to set as the pause menu.
-[](parameters-end)
-
-#### Example Usage
-[](example-usage-start)
-```lua
-local menu = DCEI.NewFrame(DCEI.GetUiRoot())
-DCEI.SetSize(menu, 400, 600)
-DCEI.SetBackgroundImage(menu, "frame01_purple")
-DCEI.SetPauseMenu(menu)
-
--- the pause menu is inactive by default but we can update it safely with UpdateUi
-DCEI.UpdateUi(
-    menu,
-    function()
-        local resume_button = DCEI.NewButton(menu)
-        DCEI.SetSize(resume_button, 200, 100)
-        DCEI.SetPauseMenuResumeButton(resume_button)
-    end
-)
-```
-[](example-usage-end)
-
-[](extra-section-start)
-#### Related
-- [SetPauseButton()](#setpausebutton)
-- [ShowPauseMenu()](#showpausemenu)
-- [HidePauseMenu()](#hidepausemenu)
-- [SetPauseMenuCallback()](#setpausemenucallback)
-- [SetPauseMenuResumeButton()](#setpausemenuresumebutton)
-- [SetPauseMenuQuitButton()](#setpausemenuquitbutton)
-- [SetPauseMenuRestartButton()](#setpausemenurestartbutton)
-- [SetPauseMenuPlayLevelButton()](#setpausemenuplaylevelbutton)
-- [SetPauseMenuSettingsButton()](#setpausemenusettingsbutton)
-- [SuppressPauseMenuOnApplicationPause()](#suppresspausemenuonapplicationpause)
-[](extra-section-end)
-
-## void ShowPauseMenuFrame()
-```cs
-void ShowPauseMenuFrame()
-```
-#### Description
-[](description-start)
-Show current pause menu
-[](description-end)
-
-#### Example Usage
-[](example-usage-start)
-
-[](example-usage-end)
-
-[](extra-section-start)
-
-[](extra-section-end)
-
-## void HidePauseMenuFrame()
-```cs
-void HidePauseMenuFrame()
-```
-#### Description
-[](description-start)
-
-[](description-end)
-
-#### Example Usage
-[](example-usage-start)
-
-[](example-usage-end)
-
-[](extra-section-start)
-
-[](extra-section-end)
-
-## void SetPauseMenuFrameMusicButton(Transform ui)
-```cs
-void SetPauseMenuFrameMusicButton(Transform ui)
-```
-#### Description
-[](description-start)
-
-[](description-end)
-
-#### Parameters
-[](parameters-start)
-
-[](parameters-end)
-
-#### Example Usage
-[](example-usage-start)
-
-[](example-usage-end)
-
-[](extra-section-start)
-
-[](extra-section-end)
-
-## void SetPauseMenuFrameSoundButton(Transform ui)
-```cs
-void SetPauseMenuFrameSoundButton(Transform ui)
-```
-#### Description
-[](description-start)
-
-[](description-end)
-
-#### Parameters
-[](parameters-start)
-
-[](parameters-end)
-
-#### Example Usage
-[](example-usage-start)
-
-[](example-usage-end)
-
-[](extra-section-start)
-
-[](extra-section-end)
-
-## void SetPauseMenuFrameResumeButton(Transform ui)
-```cs
-void SetPauseMenuFrameResumeButton(Transform ui)
-```
-#### Description
-[](description-start)
-Sets the pause menu resume button. This button will exit the pause menu.
-[](description-end)
-
-#### Parameters
-[](parameters-start)
-- *Transform* `ui` the button to set as the resume button.
-[](parameters-end)
-
-#### Example Usage
-[](example-usage-start)
-```lua
-local button = DCEI.NewButton(DCEI.GetUiRoot())
-DCEI.SetSize(button, 100, 100)
-DCEI.SetPauseButton(button)
-
-local menu = DCEI.NewVStack(DCEI.GetUiRoot())
-DCEI.SetSize(menu, 400, 600)
-DCEI.SetBackgroundImage(menu, "frame01_purple")
-
-local resume = DCEI.NewButton(menu)
-DCEI.SetSize(resume, 400, 200)
-DCEI.SetPauseMenuResumeButton(resume)
-
-local resume_text = DCEI.NewText(resume)
-DCEI.SetText(resume_text, "Resume")
-
-DCEI.SetPauseMenu(menu)
-```
-[](example-usage-end)
-
-[](extra-section-start)
-#### Related
-- [NewButton()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newbutton)
 [](extra-section-end)
 

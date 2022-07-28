@@ -1,5 +1,6 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
 - [Trigger API Reference\DCEI Functions\Camera (1/2)](#trigger-api-referencedcei-functionscamera-12)
   * [void SetEnabledCameraClamp(bool set)](#void-setenabledcameraclampbool-set)
@@ -8,41 +9,43 @@
   * [void ClearCameraFocusUnit()](#void-clearcamerafocusunit)
   * [void SetCameraFocusUnitForPlayer(int player, unit unit, float delay, float offsetX, float offsetY)](#void-setcamerafocusunitforplayerint-player-unit-unit-float-delay-float-offsetx-float-offsety)
   * [void ClearCameraFocusUnitForPlayer(int player)](#void-clearcamerafocusunitforplayerint-player)
+  * [void SetCameraFocus(float x, float y, float duration, bool useRealTime)](#void-setcamerafocusfloat-x-float-y-float-duration-bool-userealtime)
   * [void SetCameraFocusWithGameTime(float x, float y, float duration, bool useRealTime)](#void-setcamerafocuswithgametimefloat-x-float-y-float-duration-bool-userealtime)
+  * [void SetCameraFocusSmoothOvertimeForPlayer(int player, float x, float y, float duration, bool useRealTime)](#void-setcamerafocussmoothovertimeforplayerint-player-float-x-float-y-float-duration-bool-userealtime)
   * [void SetCameraFocusSmoothOvertimeForPlayerWithGameTime(int player, float x, float y, float duration, bool useRealTime)](#void-setcamerafocussmoothovertimeforplayerwithgametimeint-player-float-x-float-y-float-duration-bool-userealtime)
+  * [void SetCameraDistance(float targetDistance, float duration, bool useRealTime)](#void-setcameradistancefloat-targetdistance-float-duration-bool-userealtime)
   * [void SetCameraDistanceWithGameTime(float targetDistance, float duration, bool useRealTime)](#void-setcameradistancewithgametimefloat-targetdistance-float-duration-bool-userealtime)
+  * [void SetCameraOrthographicSize(float targetSize, float duration, bool useRealTime)](#void-setcameraorthographicsizefloat-targetsize-float-duration-bool-userealtime)
   * [void SetCameraOrthographicSizeWithGameTime(float targetSize, float duration, bool useRealTime)](#void-setcameraorthographicsizewithgametimefloat-targetsize-float-duration-bool-userealtime)
   * [void SetCameraMaxOrthographicSize(float targetSize)](#void-setcameramaxorthographicsizefloat-targetsize)
   * [float GetCameraOrthographicSize()](#float-getcameraorthographicsize)
+  * [void SetCameraDistanceSmoothOvertimeForPlayer(int player, float targetDistance, float duration, bool useRealTime)](#void-setcameradistancesmoothovertimeforplayerint-player-float-targetdistance-float-duration-bool-userealtime)
   * [void SetCameraDistanceSmoothOvertimeForPlayerWithGameTime(int player, float targetDistance, float duration, bool useRealTime)](#void-setcameradistancesmoothovertimeforplayerwithgametimeint-player-float-targetdistance-float-duration-bool-userealtime)
+  * [void SetCameraPitchSmoothOvertime(float targetPitchDeg, float duration, bool useRealTime)](#void-setcamerapitchsmoothovertimefloat-targetpitchdeg-float-duration-bool-userealtime)
   * [void SetCameraPitchSmoothOvertimeWithGameTime(float targetPitchDeg, float duration, bool useRealTime)](#void-setcamerapitchsmoothovertimewithgametimefloat-targetpitchdeg-float-duration-bool-userealtime)
+  * [void SetCameraPitchSmoothOvertimeForPlayer(int player, float targetPitchDeg, float duration, bool useRealTime)](#void-setcamerapitchsmoothovertimeforplayerint-player-float-targetpitchdeg-float-duration-bool-userealtime)
   * [void SetCameraPitchSmoothOvertimeForPlayerWithGameTime(int player, float targetPitchDeg, float duration, bool useRealTime)](#void-setcamerapitchsmoothovertimeforplayerwithgametimeint-player-float-targetpitchdeg-float-duration-bool-userealtime)
+  * [void SetCameraYawSmoothOvertime(float targetYawDeg, float duration, bool useRealTime)](#void-setcamerayawsmoothovertimefloat-targetyawdeg-float-duration-bool-userealtime)
   * [void SetCameraYawSmoothOvertimeWithGameTime(float targetYawDeg, float duration, bool useRealTime)](#void-setcamerayawsmoothovertimewithgametimefloat-targetyawdeg-float-duration-bool-userealtime)
+  * [void SetCameraYawSmoothOvertimeForPlayer(int player, float targetYawDeg, float duration, bool useRealTime)](#void-setcamerayawsmoothovertimeforplayerint-player-float-targetyawdeg-float-duration-bool-userealtime)
   * [void SetCameraYawSmoothOvertimeForPlayerWithGameTime(int player, float targetYawDeg, float duration, bool useRealTime)](#void-setcamerayawsmoothovertimeforplayerwithgametimeint-player-float-targetyawdeg-float-duration-bool-userealtime)
   * [float GetCameraPitch()](#float-getcamerapitch)
   * [float GetCameraYaw()](#float-getcamerayaw)
   * [float GetCameraMaxDistance()](#float-getcameramaxdistance)
   * [float GetCameraMinDistance()](#float-getcameramindistance)
-  * [Float2 GetCameraCurrentFocalPoint()](#float2-getcameracurrentfocalpoint)
-  * [Float2 GetCameraBoundsCenterPoint()](#float2-getcameraboundscenterpoint)
-  * [float GetCameraBoundsHeight()](#float-getcameraboundsheight)
-  * [float GetCameraBoundsWidth()](#float-getcameraboundswidth)
-  * [float GetCameraTargetPointMaxDistance(float x, float y)](#float-getcameratargetpointmaxdistancefloat-x-float-y)
-  * [void BlockCameraInput(bool set)](#void-blockcamerainputbool-set)
-  * [void BlockCameraInputForPlayer(int player, bool set)](#void-blockcamerainputforplayerint-player-bool-set)
-  * [void SetCameraVisibleAreaCenter(float x, float y)](#void-setcameravisibleareacenterfloat-x-float-y)
-  * [void SetCameraVisibleAreaWidth(float width)](#void-setcameravisibleareawidthfloat-width)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [Trigger API Reference](https://github.com/BLKTower/TestWiki/wiki/Trigger-API-Reference)\\DCEI Functions\Camera (1/2)
+# [Trigger API Reference](Trigger-API-Reference)\\DCEI Functions\Camera (1/2) {Trigger-API-ReferenceDCEI-FunctionsCamera-12}
 
 [](overview-start)
 
 [](overview-end)
 
-## void SetEnabledCameraClamp(bool set)
+## void SetEnabledCameraClamp(bool set) {void-SetEnabledCameraClampbool-set}
 ```cs
 void SetEnabledCameraClamp(bool set)
 ```
@@ -67,7 +70,7 @@ DCEI.SetEnabledCameraClamp(true)
 
 [](extra-section-end)
 
-## void SetEnabledCameraClampForPlayer(int player, bool set)
+## void SetEnabledCameraClampForPlayer(int player, bool set) {void-SetEnabledCameraClampForPlayerint-player-bool-set}
 ```cs
 void SetEnabledCameraClampForPlayer(int player, bool set)
 ```
@@ -93,13 +96,13 @@ DCEI.SetEnabledCameraClampForPlayer(1, true)
 
 [](extra-section-end)
 
-## void SetCameraFocusUnit(unit unit, float delay, float offsetX, float offsetY)
+## void SetCameraFocusUnit(unit unit, float delay, float offsetX, float offsetY) {void-SetCameraFocusUnitunit-unit-float-delay-float-offsetX-float-offsetY}
 ```cs
 void SetCameraFocusUnit(unit unit, float delay, float offsetX, float offsetY)
 ```
 #### Description
 [](description-start)
-Sets a persistent camera focus on the given unit. Does not override previous focus, use [ClearCameraFocusUnit()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Camera0#clearcamerafocusunit) to clear previous focus before setting a new focus.
+Sets a persistent camera focus on the given unit. Does not override previous focus, use [ClearCameraFocusUnit()](Trigger-API-Reference-DCEI-Functions-Camera0#clearcamerafocusunit) to clear previous focus before setting a new focus.
 [](description-end)
 
 #### Parameters
@@ -125,10 +128,10 @@ DCEI.SetCameraFocusUnit(unit, 3, 5, 5)
 
 [](extra-section-start)
 #### Related
-- [ClearCameraFocusUnit()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Camera0#clearcamerafocusunit)
+- [ClearCameraFocusUnit()](Trigger-API-Reference-DCEI-Functions-Camera0#clearcamerafocusunit)
 [](extra-section-end)
 
-## void ClearCameraFocusUnit()
+## void ClearCameraFocusUnit() {void-ClearCameraFocusUnit}
 ```cs
 void ClearCameraFocusUnit()
 ```
@@ -146,16 +149,16 @@ DCEI.ClearCameraFocusUnit()
 
 [](extra-section-start)
 #### Related
-- [SetCameraFocusUnit()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Camera0#setcamerafocusunit)
+- [SetCameraFocusUnit()](Trigger-API-Reference-DCEI-Functions-Camera0#setcamerafocusunit)
 [](extra-section-end)
 
-## void SetCameraFocusUnitForPlayer(int player, unit unit, float delay, float offsetX, float offsetY)
+## void SetCameraFocusUnitForPlayer(int player, unit unit, float delay, float offsetX, float offsetY) {void-SetCameraFocusUnitForPlayerint-player-unit-unit-float-delay-float-offsetX-float-offsetY}
 ```cs
 void SetCameraFocusUnitForPlayer(int player, unit unit, float delay, float offsetX, float offsetY)
 ```
 #### Description
 [](description-start)
-Sets a persistent camera focus on the given unit for the given player. Does not override previous focus, use [ClearCameraFocusUnitForPlayer()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Camera0#clearcamerafocusunitforplayer) to clear previous focus before setting a new focus.
+Sets a persistent camera focus on the given unit for the given player. Does not override previous focus, use [ClearCameraFocusUnitForPlayer()](Trigger-API-Reference-DCEI-Functions-Camera0#clearcamerafocusunitforplayer) to clear previous focus before setting a new focus.
 [](description-end)
 
 #### Parameters
@@ -182,10 +185,10 @@ DCEI.SetCameraFocusUnitForPlayer(1, unit, 3, 5, 5)
 
 [](extra-section-start)
 #### Related
-- [ClearCameraFocusUnitForPlayer()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Camera0#clearcamerafocusunitforplayer)
+- [ClearCameraFocusUnitForPlayer()](Trigger-API-Reference-DCEI-Functions-Camera0#clearcamerafocusunitforplayer)
 [](extra-section-end)
 
-## void ClearCameraFocusUnitForPlayer(int player)
+## void ClearCameraFocusUnitForPlayer(int player) {void-ClearCameraFocusUnitForPlayerint-player}
 ```cs
 void ClearCameraFocusUnitForPlayer(int player)
 ```
@@ -208,13 +211,38 @@ DCEI.ClearCameraFocusUnitForPlayer(1)
 
 [](extra-section-start)
 #### Related
-- [SetCameraFocusUnitForPlayer()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Camera0#setcamerafocusunitforplayer)
+- [SetCameraFocusUnitForPlayer()](Trigger-API-Reference-DCEI-Functions-Camera0#setcamerafocusunitforplayer)
 [](extra-section-end)
 
-## void SetCameraFocusWithGameTime(float x, float y, float duration, bool useRealTime)
+## void SetCameraFocus(float x, float y, float duration, bool useRealTime) {void-SetCameraFocusfloat-x-float-y-float-duration-bool-useRealTime}
+```cs
+void SetCameraFocus(float x, float y, float duration, bool useRealTime)
+```
+#### Description
+[](description-start)
+
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void SetCameraFocusWithGameTime(float x, float y, float duration, bool useRealTime) {void-SetCameraFocusWithGameTimefloat-x-float-y-float-duration-bool-useRealTime}
 ```cs
 void SetCameraFocusWithGameTime(float x, float y, float duration, bool useRealTime)
 ```
+**:warning:Warning:warning::** This api was deprecated at 7/19/2022, and will be removed after 90 days.
+
 #### Description
 [](description-start)
 Moves camera focus to the given coordinates.Use Game Time by default
@@ -239,10 +267,35 @@ DCEI.SetCameraFocusWithGameTime(0, 16, 3, false)
 
 [](extra-section-end)
 
-## void SetCameraFocusSmoothOvertimeForPlayerWithGameTime(int player, float x, float y, float duration, bool useRealTime)
+## void SetCameraFocusSmoothOvertimeForPlayer(int player, float x, float y, float duration, bool useRealTime) {void-SetCameraFocusSmoothOvertimeForPlayerint-player-float-x-float-y-float-duration-bool-useRealTime}
+```cs
+void SetCameraFocusSmoothOvertimeForPlayer(int player, float x, float y, float duration, bool useRealTime)
+```
+#### Description
+[](description-start)
+
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void SetCameraFocusSmoothOvertimeForPlayerWithGameTime(int player, float x, float y, float duration, bool useRealTime) {void-SetCameraFocusSmoothOvertimeForPlayerWithGameTimeint-player-float-x-float-y-float-duration-bool-useRealTime}
 ```cs
 void SetCameraFocusSmoothOvertimeForPlayerWithGameTime(int player, float x, float y, float duration, bool useRealTime)
 ```
+**:warning:Warning:warning::** This api was deprecated at 7/19/2022, and will be removed after 90 days.
+
 #### Description
 [](description-start)
 Moves camera focus to the given coordinates for the given player with game time. Only use in multiplayer
@@ -266,32 +319,61 @@ Moves camera focus to the given coordinates for the given player with game time.
 
 [](extra-section-end)
 
-## void SetCameraDistanceWithGameTime(float targetDistance, float duration, bool useRealTime)
+## void SetCameraDistance(float targetDistance, float duration, bool useRealTime) {void-SetCameraDistancefloat-targetDistance-float-duration-bool-useRealTime}
+```cs
+void SetCameraDistance(float targetDistance, float duration, bool useRealTime)
+```
+#### Description
+[](description-start)
+
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void SetCameraDistanceWithGameTime(float targetDistance, float duration, bool useRealTime) {void-SetCameraDistanceWithGameTimefloat-targetDistance-float-duration-bool-useRealTime}
 ```cs
 void SetCameraDistanceWithGameTime(float targetDistance, float duration, bool useRealTime)
 ```
+**:warning:Warning:warning::** This api was deprecated at 7/19/2022, and will be removed after 90 days.
+
 #### Description
 [](description-start)
-
+Sets the camera zoom distance with smooth transition under certain duration of time. 
 [](description-end)
 
 #### Parameters
 [](parameters-start)
-
+- *float* `targetDistance` the amount of time the timer runs for.
+- *float* `duration` the amount of time the timer runs for.
+- *bool* `useRealTime` if true, uses real time instead of game time.
 [](parameters-end)
 
 #### Example Usage
 [](example-usage-start)
-
+```lua
+DCEI.SetCameraDistanceWithGameTime(15, 2, false)
+```
 [](example-usage-end)
 
 [](extra-section-start)
 
 [](extra-section-end)
 
-## void SetCameraOrthographicSizeWithGameTime(float targetSize, float duration, bool useRealTime)
+## void SetCameraOrthographicSize(float targetSize, float duration, bool useRealTime) {void-SetCameraOrthographicSizefloat-targetSize-float-duration-bool-useRealTime}
 ```cs
-void SetCameraOrthographicSizeWithGameTime(float targetSize, float duration, bool useRealTime)
+void SetCameraOrthographicSize(float targetSize, float duration, bool useRealTime)
 ```
 #### Description
 [](description-start)
@@ -312,7 +394,36 @@ void SetCameraOrthographicSizeWithGameTime(float targetSize, float duration, boo
 
 [](extra-section-end)
 
-## void SetCameraMaxOrthographicSize(float targetSize)
+## void SetCameraOrthographicSizeWithGameTime(float targetSize, float duration, bool useRealTime) {void-SetCameraOrthographicSizeWithGameTimefloat-targetSize-float-duration-bool-useRealTime}
+```cs
+void SetCameraOrthographicSizeWithGameTime(float targetSize, float duration, bool useRealTime)
+```
+**:warning:Warning:warning::** This api was deprecated at 7/19/2022, and will be removed after 90 days.
+
+#### Description
+[](description-start)
+Sets the camera's orthographic size. Note that this only works if the camera is set to orthographic mode in map settings.
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+- *float* `targetSize` the size of the orthographic camera.
+- *float* `duration` the duration of the camera transition.
+- *bool* `useRealTime` if true, the duration is tracked via real time.
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+```lua
+DCEI.SetCameraOrthographicSizeWithGameTime(5, 2, true)
+```
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void SetCameraMaxOrthographicSize(float targetSize) {void-SetCameraMaxOrthographicSizefloat-targetSize}
 ```cs
 void SetCameraMaxOrthographicSize(float targetSize)
 ```
@@ -337,7 +448,7 @@ DCEI.SetCameraMaxOrthographicSize(10)
 
 [](extra-section-end)
 
-## float GetCameraOrthographicSize()
+## float GetCameraOrthographicSize() {float-GetCameraOrthographicSize}
 ```cs
 float GetCameraOrthographicSize()
 ```
@@ -357,10 +468,63 @@ DCEI.LogMessage(DCEI.GetCameraOrthographicSize())
 
 [](extra-section-end)
 
-## void SetCameraDistanceSmoothOvertimeForPlayerWithGameTime(int player, float targetDistance, float duration, bool useRealTime)
+## void SetCameraDistanceSmoothOvertimeForPlayer(int player, float targetDistance, float duration, bool useRealTime) {void-SetCameraDistanceSmoothOvertimeForPlayerint-player-float-targetDistance-float-duration-bool-useRealTime}
+```cs
+void SetCameraDistanceSmoothOvertimeForPlayer(int player, float targetDistance, float duration, bool useRealTime)
+```
+#### Description
+[](description-start)
+
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void SetCameraDistanceSmoothOvertimeForPlayerWithGameTime(int player, float targetDistance, float duration, bool useRealTime) {void-SetCameraDistanceSmoothOvertimeForPlayerWithGameTimeint-player-float-targetDistance-float-duration-bool-useRealTime}
 ```cs
 void SetCameraDistanceSmoothOvertimeForPlayerWithGameTime(int player, float targetDistance, float duration, bool useRealTime)
 ```
+**:warning:Warning:warning::** This api was deprecated at 7/19/2022, and will be removed after 90 days.
+
+#### Description
+[](description-start)
+Sets the camera zoom distance for the given player.
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+- *int* `player` the player to set the camera for.
+- *float* `targetDistance` the distance for the camera.
+- *float* `duration` the duration of the camera transition. A duration of 0 will cause the camera to instantly snap to the new distance.
+- *bool* `useRealTime` if true, the duration is tracked via real time.
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+```lua
+DCEI.SetCameraDistanceSmoothOvertimeForPlayerWithGameTime(1, 15, 2, false)
+```
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void SetCameraPitchSmoothOvertime(float targetPitchDeg, float duration, bool useRealTime) {void-SetCameraPitchSmoothOvertimefloat-targetPitchDeg-float-duration-bool-useRealTime}
+```cs
+void SetCameraPitchSmoothOvertime(float targetPitchDeg, float duration, bool useRealTime)
+```
 #### Description
 [](description-start)
 
@@ -380,10 +544,39 @@ void SetCameraDistanceSmoothOvertimeForPlayerWithGameTime(int player, float targ
 
 [](extra-section-end)
 
-## void SetCameraPitchSmoothOvertimeWithGameTime(float targetPitchDeg, float duration, bool useRealTime)
+## void SetCameraPitchSmoothOvertimeWithGameTime(float targetPitchDeg, float duration, bool useRealTime) {void-SetCameraPitchSmoothOvertimeWithGameTimefloat-targetPitchDeg-float-duration-bool-useRealTime}
 ```cs
 void SetCameraPitchSmoothOvertimeWithGameTime(float targetPitchDeg, float duration, bool useRealTime)
 ```
+**:warning:Warning:warning::** This api was deprecated at 7/19/2022, and will be removed after 90 days.
+
+#### Description
+[](description-start)
+Sets the camera pitch.
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+- *float* `targetPitchDeg` the pitch of the camera. Acceptable values range from 11-90. Values over or under will be clamped.
+- *float* `duration` the duration of the camera transition. A duration of 0 will cause the camera to instantly snap to the new pitch.
+- *bool* `useRealTime` if true, the duration is tracked via real time.
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+```lua
+DCEI.SetCameraPitchSmoothOvertimeWithGameTime(35, 2, false)
+```
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void SetCameraPitchSmoothOvertimeForPlayer(int player, float targetPitchDeg, float duration, bool useRealTime) {void-SetCameraPitchSmoothOvertimeForPlayerint-player-float-targetPitchDeg-float-duration-bool-useRealTime}
+```cs
+void SetCameraPitchSmoothOvertimeForPlayer(int player, float targetPitchDeg, float duration, bool useRealTime)
+```
 #### Description
 [](description-start)
 
@@ -403,10 +596,40 @@ void SetCameraPitchSmoothOvertimeWithGameTime(float targetPitchDeg, float durati
 
 [](extra-section-end)
 
-## void SetCameraPitchSmoothOvertimeForPlayerWithGameTime(int player, float targetPitchDeg, float duration, bool useRealTime)
+## void SetCameraPitchSmoothOvertimeForPlayerWithGameTime(int player, float targetPitchDeg, float duration, bool useRealTime) {void-SetCameraPitchSmoothOvertimeForPlayerWithGameTimeint-player-float-targetPitchDeg-float-duration-bool-useRealTime}
 ```cs
 void SetCameraPitchSmoothOvertimeForPlayerWithGameTime(int player, float targetPitchDeg, float duration, bool useRealTime)
 ```
+**:warning:Warning:warning::** This api was deprecated at 7/19/2022, and will be removed after 90 days.
+
+#### Description
+[](description-start)
+Sets the camera pitch for the given player.
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+- *int* `player` the player to set the camera for.
+- *float* `targetPitchDeg` the pitch of the camera. Acceptable values range from 11-90. Values over or under will be clamped.
+- *float* `duration` the duration of the camera transition. A duration of 0 will cause the camera to instantly snap to the new pitch.
+- *bool* `useRealTime` if true, the duration is tracked via real time.
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+```lua
+DCEI.SetCameraPitchSmoothOvertimeForPlayerWithGameTime(1, 35, 2, false)
+```
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void SetCameraYawSmoothOvertime(float targetYawDeg, float duration, bool useRealTime) {void-SetCameraYawSmoothOvertimefloat-targetYawDeg-float-duration-bool-useRealTime}
+```cs
+void SetCameraYawSmoothOvertime(float targetYawDeg, float duration, bool useRealTime)
+```
 #### Description
 [](description-start)
 
@@ -426,32 +649,38 @@ void SetCameraPitchSmoothOvertimeForPlayerWithGameTime(int player, float targetP
 
 [](extra-section-end)
 
-## void SetCameraYawSmoothOvertimeWithGameTime(float targetYawDeg, float duration, bool useRealTime)
+## void SetCameraYawSmoothOvertimeWithGameTime(float targetYawDeg, float duration, bool useRealTime) {void-SetCameraYawSmoothOvertimeWithGameTimefloat-targetYawDeg-float-duration-bool-useRealTime}
 ```cs
 void SetCameraYawSmoothOvertimeWithGameTime(float targetYawDeg, float duration, bool useRealTime)
 ```
+**:warning:Warning:warning::** This api was deprecated at 7/19/2022, and will be removed after 90 days.
+
 #### Description
 [](description-start)
-
+Sets the camera yaw to the given angle.
 [](description-end)
 
 #### Parameters
 [](parameters-start)
-
+- *float* `targetPitchDeg` the yaw of the camera in degrees. A positive value produces a clockwise spin, while a negative value produces a counterclockwise spin. This value is not capped. Excessively high values with short durations may be inadvisable.
+- *float* `duration` the duration of the camera transition. A duration of 0 will cause the camera to instantly snap to the new yaw.
+- *bool* `useRealTime` if true, the duration is tracked via real time.
 [](parameters-end)
 
 #### Example Usage
 [](example-usage-start)
-
+```lua
+DCEI.SetCameraYawSmoothOvertime(360, 4, false)
+```
 [](example-usage-end)
 
 [](extra-section-start)
 
 [](extra-section-end)
 
-## void SetCameraYawSmoothOvertimeForPlayerWithGameTime(int player, float targetYawDeg, float duration, bool useRealTime)
+## void SetCameraYawSmoothOvertimeForPlayer(int player, float targetYawDeg, float duration, bool useRealTime) {void-SetCameraYawSmoothOvertimeForPlayerint-player-float-targetYawDeg-float-duration-bool-useRealTime}
 ```cs
-void SetCameraYawSmoothOvertimeForPlayerWithGameTime(int player, float targetYawDeg, float duration, bool useRealTime)
+void SetCameraYawSmoothOvertimeForPlayer(int player, float targetYawDeg, float duration, bool useRealTime)
 ```
 #### Description
 [](description-start)
@@ -472,7 +701,32 @@ void SetCameraYawSmoothOvertimeForPlayerWithGameTime(int player, float targetYaw
 
 [](extra-section-end)
 
-## float GetCameraPitch()
+## void SetCameraYawSmoothOvertimeForPlayerWithGameTime(int player, float targetYawDeg, float duration, bool useRealTime) {void-SetCameraYawSmoothOvertimeForPlayerWithGameTimeint-player-float-targetYawDeg-float-duration-bool-useRealTime}
+```cs
+void SetCameraYawSmoothOvertimeForPlayerWithGameTime(int player, float targetYawDeg, float duration, bool useRealTime)
+```
+**:warning:Warning:warning::** This api was deprecated at 7/19/2022, and will be removed after 90 days.
+
+#### Description
+[](description-start)
+
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## float GetCameraPitch() {float-GetCameraPitch}
 ```cs
 float GetCameraPitch()
 ```
@@ -492,7 +746,7 @@ DCEI.LogMessage(DCEI.GetCameraPitch())
 
 [](extra-section-end)
 
-## float GetCameraYaw()
+## float GetCameraYaw() {float-GetCameraYaw}
 ```cs
 float GetCameraYaw()
 ```
@@ -512,7 +766,7 @@ DCEI.LogMessage(DCEI.GetCameraYaw())
 
 [](extra-section-end)
 
-## float GetCameraMaxDistance()
+## float GetCameraMaxDistance() {float-GetCameraMaxDistance}
 ```cs
 float GetCameraMaxDistance()
 ```
@@ -532,7 +786,7 @@ DCEI.LogMessage(DCEI.GetCameraMaxDistance())
 
 [](extra-section-end)
 
-## float GetCameraMinDistance()
+## float GetCameraMinDistance() {float-GetCameraMinDistance}
 ```cs
 float GetCameraMinDistance()
 ```
@@ -545,217 +799,6 @@ Returns the camera's minimum zoom distance.
 [](example-usage-start)
 ```lua
 DCEI.LogMessage(DCEI.GetCameraMinDistance())
-```
-[](example-usage-end)
-
-[](extra-section-start)
-
-[](extra-section-end)
-
-## Float2 GetCameraCurrentFocalPoint()
-```cs
-Float2 GetCameraCurrentFocalPoint()
-```
-#### Description
-[](description-start)
-Returns the coordinates of the camera's focal point.
-[](description-end)
-
-#### Example Usage
-[](example-usage-start)
-```lua
-local camera_center = DCEI.GetCameraCurrentFocalPoint()
-DCEI.LogMessage("x: " .. camera_center.x .. " y: " .. camera_center.y)
-```
-[](example-usage-end)
-
-[](extra-section-start)
-
-[](extra-section-end)
-
-## Float2 GetCameraBoundsCenterPoint()
-```cs
-Float2 GetCameraBoundsCenterPoint()
-```
-#### Description
-[](description-start)
-Returns the coordinates of the camera bounds' center point.
-[](description-end)
-
-#### Example Usage
-[](example-usage-start)
-```lua
-local camera_bounds_center = DCEI.GetCameraBoundsCenterPoint()
-DCEI.LogMessage("x: " .. camera_bounds_center.x .. " y: " .. camera_bounds_center.y)
-```
-[](example-usage-end)
-
-[](extra-section-start)
-
-[](extra-section-end)
-
-## float GetCameraBoundsHeight()
-```cs
-float GetCameraBoundsHeight()
-```
-#### Description
-[](description-start)
-Return the camera bounds height.
-[](description-end)
-
-#### Example Usage
-[](example-usage-start)
-```lua
-DCEI.LogMessage(DCEI.GetCameraBoundsHeight())
-```
-[](example-usage-end)
-
-[](extra-section-start)
-
-[](extra-section-end)
-
-## float GetCameraBoundsWidth()
-```cs
-float GetCameraBoundsWidth()
-```
-#### Description
-[](description-start)
-Returns the camera bounds width.
-[](description-end)
-
-#### Example Usage
-[](example-usage-start)
-```lua
-DCEI.LogMessage(DCEI.GetCameraBoundsWidth())
-```
-[](example-usage-end)
-
-[](extra-section-start)
-
-[](extra-section-end)
-
-## float GetCameraTargetPointMaxDistance(float x, float y)
-```cs
-float GetCameraTargetPointMaxDistance(float x, float y)
-```
-#### Description
-[](description-start)
-Returns the maximum distance the camera can be from the given coordinates.
-[](description-end)
-
-#### Parameters
-[](parameters-start)
-- *float* `x` the X-axis coordinate.
-- *float* `y` the Z-axis coordinate.
-[](parameters-end)
-
-#### Example Usage
-[](example-usage-start)
-```lua
-DCEI.LogMessage(DCEI.GetCameraTargetPointMaxDistance(16, 0))
-DCEI.LogMessage(DCEI.GetCameraTargetPointMaxDistance(16, 16))
-```
-[](example-usage-end)
-
-[](extra-section-start)
-
-[](extra-section-end)
-
-## void BlockCameraInput(bool set)
-```cs
-void BlockCameraInput(bool set)
-```
-#### Description
-[](description-start)
-Toggles camera manipulation from player input.
-[](description-end)
-
-#### Parameters
-[](parameters-start)
-- *bool* `set` if true, disables camera manipulation.
-[](parameters-end)
-
-#### Example Usage
-[](example-usage-start)
-```lua
-DCEI.BlockCameraInput(true)
-```
-[](example-usage-end)
-
-[](extra-section-start)
-
-[](extra-section-end)
-
-## void BlockCameraInputForPlayer(int player, bool set)
-```cs
-void BlockCameraInputForPlayer(int player, bool set)
-```
-#### Description
-[](description-start)
-Toggles camera manipulation from player input for the given player.
-[](description-end)
-
-#### Parameters
-[](parameters-start)
-- *int* `player` the player to toggle camera manipulation for.
-- *bool* `set` if true, disables camera manipulation.
-[](parameters-end)
-
-#### Example Usage
-[](example-usage-start)
-```lua
-DCEI.BlockCameraInputForPlayer(1, true)
-```
-[](example-usage-end)
-
-[](extra-section-start)
-
-[](extra-section-end)
-
-## void SetCameraVisibleAreaCenter(float x, float y)
-```cs
-void SetCameraVisibleAreaCenter(float x, float y)
-```
-#### Description
-[](description-start)
-Moves the center of the camera visible area. This will move the players' camera(s) accordingly. This does not change the size of the camera's visible area. This can also 'overwrite' the effects of [SetEnabledCameraClamp()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Camera0#setenabledcameraclamp) if the new visible area covers previously blocked by camera clamping.
-[](description-end)
-
-#### Parameters
-[](parameters-start)
-- *float* `x` the X-axis coordinate.
-- *float* `y` the Z-axis coordinate.
-[](parameters-end)
-
-#### Example Usage
-[](example-usage-start)
-```lua
-DCEI.SetCameraVisibleAreaCenter(1, 1)
-```
-[](example-usage-end)
-
-[](extra-section-start)
-
-[](extra-section-end)
-
-## void SetCameraVisibleAreaWidth(float width)
-```cs
-void SetCameraVisibleAreaWidth(float width)
-```
-#### Description
-[](description-start)
-Sets the camera visible area's width. Functions as if `bool updateMaxDistance` is set to true in the next function. Should be accompanied by [SetCameraVisibleAreaLength()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Camera0#setcameravisiblearealength).
-[](description-end)
-
-#### Parameters
-[](parameters-start)
-- *float* `width` the new width for the camera visible area.
-[](parameters-end)
-
-#### Example Usage
-[](example-usage-start)
-```lua
-DCEI.SetCameraVisibleAreaWidth(15)
 ```
 [](example-usage-end)
 

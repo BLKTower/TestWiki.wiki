@@ -1,19 +1,22 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
 - [Trigger API Reference\DCEI Functions\Upgrade](#trigger-api-referencedcei-functionsupgrade)
   * [void SetUpgradeLevelAsync(string name, int level)](#void-setupgradelevelasyncstring-name-int-level)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [Trigger API Reference](https://github.com/BLKTower/TestWiki/wiki/Trigger-API-Reference)\\DCEI Functions\Upgrade
+# [Trigger API Reference](Trigger-API-Reference)\\DCEI Functions\Upgrade {Trigger-API-ReferenceDCEI-FunctionsUpgrade}
 
 [](overview-start)
 
 [](overview-end)
 
-## void SetUpgradeLevelAsync(string name, int level)
+## void SetUpgradeLevelAsync(string name, int level) {void-SetUpgradeLevelAsyncstring-name-int-level}
 ```cs
 void SetUpgradeLevelAsync(string name, int level)
 ```

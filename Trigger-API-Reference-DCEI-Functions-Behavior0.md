@@ -1,5 +1,6 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
 - [Trigger API Reference\DCEI Functions\Behavior](#trigger-api-referencedcei-functionsbehavior)
   * [int GetUnitBehaviorStackCount(unit unit, string behaviorName)](#int-getunitbehaviorstackcountunit-unit-string-behaviorname)
@@ -7,17 +8,19 @@
   * [void ApplyBehaviorToUnit(unit caster, unit source, unit target, string behaviorName, int count)](#void-applybehaviortounitunit-caster-unit-source-unit-target-string-behaviorname-int-count)
   * [void RemoveBehavior(unit unit, string behaviorName, int count)](#void-removebehaviorunit-unit-string-behaviorname-int-count)
   * [void SetBehaviorDuration(unit unit, string behaviorName, float duration, bool extendDuration)](#void-setbehaviordurationunit-unit-string-behaviorname-float-duration-bool-extendduration)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [Trigger API Reference](https://github.com/BLKTower/TestWiki/wiki/Trigger-API-Reference)\\DCEI Functions\Behavior
+# [Trigger API Reference](Trigger-API-Reference)\\DCEI Functions\Behavior {Trigger-API-ReferenceDCEI-FunctionsBehavior}
 
 [](overview-start)
 
 [](overview-end)
 
-## int GetUnitBehaviorStackCount(unit unit, string behaviorName)
+## int GetUnitBehaviorStackCount(unit unit, string behaviorName) {int-GetUnitBehaviorStackCountunit-unit-string-behaviorName}
 ```cs
 int GetUnitBehaviorStackCount(unit unit, string behaviorName)
 ```
@@ -53,7 +56,7 @@ DCEI.LogMessage(unit_type .. " has " .. stacks .. " stacks of Damage Taken Half"
 
 [](extra-section-end)
 
-## void ApplyBehaviorToSelf(unit unit, string behaviorName, int count)
+## void ApplyBehaviorToSelf(unit unit, string behaviorName, int count) {void-ApplyBehaviorToSelfunit-unit-string-behaviorName-int-count}
 ```cs
 void ApplyBehaviorToSelf(unit unit, string behaviorName, int count)
 ```
@@ -90,7 +93,7 @@ DCEI.LogMessage(unit_type .. " has " .. stacks .. " stacks of Damage Taken Half"
 
 [](extra-section-end)
 
-## void ApplyBehaviorToUnit(unit caster, unit source, unit target, string behaviorName, int count)
+## void ApplyBehaviorToUnit(unit caster, unit source, unit target, string behaviorName, int count) {void-ApplyBehaviorToUnitunit-caster-unit-source-unit-target-string-behaviorName-int-count}
 ```cs
 void ApplyBehaviorToUnit(unit caster, unit source, unit target, string behaviorName, int count)
 ```
@@ -132,7 +135,7 @@ DCEI.LogMessage(unit_type .. " has " .. stacks .. " stacks of Damage Taken Doubl
 
 [](extra-section-end)
 
-## void RemoveBehavior(unit unit, string behaviorName, int count)
+## void RemoveBehavior(unit unit, string behaviorName, int count) {void-RemoveBehaviorunit-unit-string-behaviorName-int-count}
 ```cs
 void RemoveBehavior(unit unit, string behaviorName, int count)
 ```
@@ -174,7 +177,7 @@ DCEI.LogMessage(unit_type .. " has " .. stacks .. " stacks of Damage Taken Half"
 
 [](extra-section-end)
 
-## void SetBehaviorDuration(unit unit, string behaviorName, float duration, bool extendDuration)
+## void SetBehaviorDuration(unit unit, string behaviorName, float duration, bool extendDuration) {void-SetBehaviorDurationunit-unit-string-behaviorName-float-duration-bool-extendDuration}
 ```cs
 void SetBehaviorDuration(unit unit, string behaviorName, float duration, bool extendDuration)
 ```

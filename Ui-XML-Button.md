@@ -8,11 +8,11 @@
 
 ***
 
-# [Ui XML Reference](https://github.com/funovus/editor-wiki/wiki/Ui-XML)\\Button
+# [Ui XML Reference](Ui-XML)\\Button
 
 [](overview-start)
 
-A button which can can be hooked up to run a lua function or change a XML state on click. By default, new buttons use a [padding](https://github.com/funovus/editor-wiki/wiki/Ui-XML-CommonAttributes#padding) of 12 and `btn_green` as their [background image](https://github.com/funovus/editor-wiki/wiki/Ui-XML-CommonAttributes#backgroundimage). This frame type has a default size of 0 and expands to fit any children. Commonly supports a child text frame as button text.
+A button which can can be hooked up to run a lua function or change a XML state on click. By default, new buttons use a [padding](Ui-XML-CommonAttributes#padding) of 12 and `btn_green` as their [background image](Ui-XML-CommonAttributes#backgroundimage). This frame type has a default size of 0 and expands to fit any children. Commonly supports a child text frame as button text.
 
 #### Example Usage
 [](example-usage-start)
@@ -28,7 +28,7 @@ This XML produces the following UI (shown in the UI previewer):
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [NewButton()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newbutton)
+- [NewButton()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newbutton)
 [](extra-section-end)
 
 [](overview-end)
@@ -58,7 +58,7 @@ The enabled status for the button frame, where `true` is enabled and `false` is 
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [EnableButton()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#enablebutton)
+- [EnableButton()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#enablebutton)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -90,11 +90,11 @@ The bound onClick function for the button.
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetOnClickCallback()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setonclickcallback)
+- [SetOnClickCallback()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setonclickcallback)
 
 #### Related UI XML Properties:
-- [xmlns:bind](https://github.com/funovus/editor-wiki/wiki/Ui-XML-CommonAttributes#xmlnsbind)
-- [Ui XML State](https://github.com/funovus/editor-wiki/wiki/Ui-XML-State)
+- [xmlns:bind](Ui-XML-CommonAttributes#xmlnsbind)
+- [Ui XML State](Ui-XML-State)
 [](extra-section-end)
 
 [](manual-wiki-end)

@@ -1,5 +1,6 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
 - [Data\Effect\Persistent](#dataeffectpersistent)
   * [Periodic Count](#periodic-count)
@@ -20,39 +21,41 @@
   * [Periodic Validators](#periodic-validators)
   * [Terminate On Periodic Effect Success](#terminate-on-periodic-effect-success)
   * [Terminate On Periodic Effect Failure](#terminate-on-periodic-effect-failure)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [](dcei.engine.proto.Effect.persistent)**[Data](https://github.com/funovus/editor-wiki/wiki/Data)\\[Effect](https://github.com/funovus/editor-wiki/wiki/Data-Effect)\Persistent**
+# [](dcei.engine.proto.Effect.persistent)**[Data](Data)\\[Effect](Data-Effect)\Persistent** {DataDataEffectData-EffectPersistent}
 Creates and sequences additional effects.
 
 [](manual-wiki-start)
 Can be used to create multiple effects over time and/or with offsets.
 [](manual-wiki-end)
 
-## [](dcei.engine.proto.EffectPersistent.periodic_count)**Periodic Count**
+## [](dcei.engine.proto.EffectPersistent.periodic_count)**Periodic Count**  {Periodic-Count}
 The number of periodic effects to create.
 
 [](manual-wiki-start)
 
 [](manual-wiki-end)
 
-## [](dcei.engine.proto.EffectPersistent.start_effect)**Start Effect**
+## [](dcei.engine.proto.EffectPersistent.start_effect)**Start Effect**  {Start-Effect}
 The effect created when the persistent is created, before the periodic effects.
 
 [](manual-wiki-start)
 
 [](manual-wiki-end)
 
-## [](dcei.engine.proto.EffectPersistent.final_effect)**Final Effect**
+## [](dcei.engine.proto.EffectPersistent.final_effect)**Final Effect**  {Final-Effect}
 The effect created when the persistent ends, after the periodic effects.
 
 [](manual-wiki-start)
 
 [](manual-wiki-end)
 
-## [](dcei.engine.proto.EffectPersistent.location)**Location**
+## [](dcei.engine.proto.EffectPersistent.location)**Location**  {Location}
 Determines where the persistent effect is created. - If unit, the persistent effect will move along with the unit and effects created by the persistent will use the unit as the source. If the associated unit is removed, the persistent effect will stay at its last position. - If location, the persistent effect will be created at that location and effects created will use the location as their source. - If unit or location, unit will be selected first if available and if not location will be used.
 
 
@@ -61,7 +64,7 @@ If unit but the unit doesn't exist (ex: use TargetUnit but the effect's target i
 If location but the the target is actually a unit (ex: use TargetLocation but the effect's target is a unit), the unit's position will be used.
 [](manual-wiki-end)
 
-## [](dcei.engine.proto.EffectPersistent.offset_start)**Offset Start**
+## [](dcei.engine.proto.EffectPersistent.offset_start)**Offset Start**  {Offset-Start}
 Used in combination with Offset End to determine the facing of this effect. If start & end is at the same point, facing of the source unit is used as a fallback and if source is not an unit, facing of the caster unit is used.
 
 
@@ -69,15 +72,15 @@ Used in combination with Offset End to determine the facing of this effect. If s
 
 [](manual-wiki-end)
 
-## [](dcei.engine.proto.EffectPersistent.offset_end)**Offset End**
+## [](dcei.engine.proto.EffectPersistent.offset_end)**Offset End**  {Offset-End}
 Used in combination with Offset Start to determine the facing of this effect. If start & end is at the same point, facing of the source unit is used as a fallback and if source is not an unit, facing of the caster unit is used.
 
 [](manual-wiki-start)
 
 [](manual-wiki-end)
 
-## [](dcei.engine.proto.EffectPersistent.start_effect_offset)**Start Effect Offset**
-[](dcei.engine.proto.EffectOffset)**MessageType: [EffectOffset](https://github.com/funovus/editor-wiki/wiki/GenericMessage#effectoffset)**
+## [](dcei.engine.proto.EffectPersistent.start_effect_offset)**Start Effect Offset**  {Start-Effect-Offset}
+[](dcei.engine.proto.EffectOffset)**MessageType: [EffectOffset](GenericMessage#effectoffset)**
 
 Offset coordinates for the start effect. Offsets are relative to the effect's facing.
 
@@ -85,8 +88,8 @@ Offset coordinates for the start effect. Offsets are relative to the effect's fa
 
 [](manual-wiki-end)
 
-## [](dcei.engine.proto.EffectPersistent.final_effect_offset)**Final Effect Offset**
-[](dcei.engine.proto.EffectOffset)**MessageType: [EffectOffset](https://github.com/funovus/editor-wiki/wiki/GenericMessage#effectoffset)**
+## [](dcei.engine.proto.EffectPersistent.final_effect_offset)**Final Effect Offset**  {Final-Effect-Offset}
+[](dcei.engine.proto.EffectOffset)**MessageType: [EffectOffset](GenericMessage#effectoffset)**
 
 Offset coordinates for the final effect. Offsets are relative to the effect's facing.
 
@@ -94,15 +97,15 @@ Offset coordinates for the final effect. Offsets are relative to the effect's fa
 
 [](manual-wiki-end)
 
-## [](dcei.engine.proto.EffectPersistent.world_facing)**World Facing**
+## [](dcei.engine.proto.EffectPersistent.world_facing)**World Facing**  {World-Facing}
 When checked, the persistent will ignore Offset Start/End and instead use world grid facing. This is useful for certain game types such as an arcade shooter where projectiles always travel up.
 
 [](manual-wiki-start)
 
 [](manual-wiki-end)
 
-## [](dcei.engine.proto.EffectPersistent.periodic_duration_select_mode)**Periodic Duration Select Mode**
-[](dcei.engine.proto.EffectPersistent.SelectMode)**EnumType: [EffectPersistent.SelectMode](https://github.com/funovus/editor-wiki/wiki/GenericEnum#effectpersistentselectmode)**
+## [](dcei.engine.proto.EffectPersistent.periodic_duration_select_mode)**Periodic Duration Select Mode**  {Periodic-Duration-Select-Mode}
+[](dcei.engine.proto.EffectPersistent.SelectMode)**EnumType: [EffectPersistent.SelectMode](GenericEnum#effectpersistentselectmode)**
 
 Determines how the periodic duration, effect, or offset is selected.
 
@@ -110,15 +113,15 @@ Determines how the periodic duration, effect, or offset is selected.
 
 [](manual-wiki-end)
 
-## [](dcei.engine.proto.EffectPersistent.periodic_durations)**Periodic Durations**
+## [](dcei.engine.proto.EffectPersistent.periodic_durations)**Periodic Durations**  {Periodic-Durations}
 The duration of each period.
 
 [](manual-wiki-start)
 
 [](manual-wiki-end)
 
-## [](dcei.engine.proto.EffectPersistent.periodic_effect_select_mode)**Periodic Effect Select Mode**
-[](dcei.engine.proto.EffectPersistent.SelectMode)**EnumType: [EffectPersistent.SelectMode](https://github.com/funovus/editor-wiki/wiki/GenericEnum#effectpersistentselectmode)**
+## [](dcei.engine.proto.EffectPersistent.periodic_effect_select_mode)**Periodic Effect Select Mode**  {Periodic-Effect-Select-Mode}
+[](dcei.engine.proto.EffectPersistent.SelectMode)**EnumType: [EffectPersistent.SelectMode](GenericEnum#effectpersistentselectmode)**
 
 Determines how the periodic duration, effect, or offset is selected.
 
@@ -126,15 +129,15 @@ Determines how the periodic duration, effect, or offset is selected.
 
 [](manual-wiki-end)
 
-## [](dcei.engine.proto.EffectPersistent.periodic_effects)**Periodic Effects**
+## [](dcei.engine.proto.EffectPersistent.periodic_effects)**Periodic Effects**  {Periodic-Effects}
 The effects to run at the end of each period.
 
 [](manual-wiki-start)
 
 [](manual-wiki-end)
 
-## [](dcei.engine.proto.EffectPersistent.periodic_offset_select_mode)**Periodic Offset Select Mode**
-[](dcei.engine.proto.EffectPersistent.SelectMode)**EnumType: [EffectPersistent.SelectMode](https://github.com/funovus/editor-wiki/wiki/GenericEnum#effectpersistentselectmode)**
+## [](dcei.engine.proto.EffectPersistent.periodic_offset_select_mode)**Periodic Offset Select Mode**  {Periodic-Offset-Select-Mode}
+[](dcei.engine.proto.EffectPersistent.SelectMode)**EnumType: [EffectPersistent.SelectMode](GenericEnum#effectpersistentselectmode)**
 
 Determines how the periodic duration, effect, or offset is selected.
 
@@ -142,8 +145,8 @@ Determines how the periodic duration, effect, or offset is selected.
 
 [](manual-wiki-end)
 
-## [](dcei.engine.proto.EffectPersistent.periodic_effect_offsets)**Periodic Effect Offsets**
-[](dcei.engine.proto.EffectOffset)**MessageType: [EffectOffset](https://github.com/funovus/editor-wiki/wiki/GenericMessage#effectoffset)**
+## [](dcei.engine.proto.EffectPersistent.periodic_effect_offsets)**Periodic Effect Offsets**  {Periodic-Effect-Offsets}
+[](dcei.engine.proto.EffectOffset)**MessageType: [EffectOffset](GenericMessage#effectoffset)**
 
 The offset used to create the periodic effects. Uses the effect's facing to determine offset facing.
 
@@ -151,21 +154,21 @@ The offset used to create the periodic effects. Uses the effect's facing to dete
 
 [](manual-wiki-end)
 
-## [](dcei.engine.proto.EffectPersistent.periodic_validators)**Periodic Validators**
+## [](dcei.engine.proto.EffectPersistent.periodic_validators)**Periodic Validators**  {Periodic-Validators}
 All validators listed are checked each period and the periodic effect is only executed if all validators succeed.
 
 [](manual-wiki-start)
-See: [Data/Validator](https://github.com/crunchystudio/editor-wiki/wiki/Data-Validator).
+See: [Data/Validator](Data-Validator).
 [](manual-wiki-end)
 
-## [](dcei.engine.proto.EffectPersistent.terminate_on_periodic_effect_success)**Terminate On Periodic Effect Success**
+## [](dcei.engine.proto.EffectPersistent.terminate_on_periodic_effect_success)**Terminate On Periodic Effect Success**  {Terminate-On-Periodic-Effect-Success}
 If checked, the persistent effect will be destroyed the first time the periodic validators succeed. The final effect will be executed when the persistent is terminated.
 
 [](manual-wiki-start)
 
 [](manual-wiki-end)
 
-## [](dcei.engine.proto.EffectPersistent.terminate_on_periodic_effect_failure)**Terminate On Periodic Effect Failure**
+## [](dcei.engine.proto.EffectPersistent.terminate_on_periodic_effect_failure)**Terminate On Periodic Effect Failure**  {Terminate-On-Periodic-Effect-Failure}
 If checked, the persistent effect will be destroyed the first time the periodic validators fail. The final effect will be executed when the persistent is terminated.
 
 [](manual-wiki-start)

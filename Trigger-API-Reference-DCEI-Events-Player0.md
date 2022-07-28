@@ -1,19 +1,22 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
 - [Trigger API Reference\DCEI Events\Player](#trigger-api-referencedcei-eventsplayer)
-  * [void TriggerAddOnGoldChangeEvent(TypedCallback<int, int> trigger)](#void-triggeraddongoldchangeeventtypedcallback<int-int>-trigger)
+  * [void TriggerAddOnGoldChangeEvent(TypedCallback\<int, int> trigger)](#void-triggeraddongoldchangeeventtypedcallbackint-int-trigger)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [Trigger API Reference](https://github.com/BLKTower/TestWiki/wiki/Trigger-API-Reference)\\DCEI Events\Player
+# [Trigger API Reference](Trigger-API-Reference)\\DCEI Events\Player {Trigger-API-ReferenceDCEI-EventsPlayer}
 
 [](overview-start)
 
 [](overview-end)
 
-## void TriggerAddOnGoldChangeEvent(TypedCallback<int, int> trigger)
+## void TriggerAddOnGoldChangeEvent(TypedCallback\<int, int> trigger) {void-TriggerAddOnGoldChangeEventTypedCallbackint-int-trigger}
 ```cs
 void TriggerAddOnGoldChangeEvent(TypedCallback<int, int> trigger)
 ```
@@ -24,7 +27,7 @@ This event triggers when the player's gold changes. This function can also pass 
 
 #### Parameters
 [](parameters-start)
-- *object* `trigger` the callback function that is run when the event is triggered. [DCEI.TriggeringPlayerId](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Variables#triggeringplayerid) will not get the triggering player ID.
+- *object* `trigger` the callback function that is run when the event is triggered. [DCEI.TriggeringPlayerId](Trigger-API-Reference-DCEI-Variables#triggeringplayerid) will not get the triggering player ID.
 [](parameters-end)
 
 #### Callback Parameters
@@ -49,8 +52,8 @@ DCEI.TriggerAddOnGoldChangeEvent(OnGoldChange)
 
 [](extra-section-start)
 #### Related
-- [AddGold()](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Functions-Player0#addgold)
-- [SetGold()](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Functions-Player0#setgold)
-- [GetGold()](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Functions-Player0#getgold)
+- [AddGold()](Trigger-API-Reference-DCEI-Functions-Player0#addgold)
+- [SetGold()](Trigger-API-Reference-DCEI-Functions-Player0#setgold)
+- [GetGold()](Trigger-API-Reference-DCEI-Functions-Player0#getgold)
 [](extra-section-end)
 

@@ -1,8 +1,8 @@
-This page will cover the basics of creating custom UI. This page assumes a basic understanding of lua and contemporary UI frameworks. This tutorial focuses on the basics of UI and creating UI frames using script. For information on how to create custom UI with XML, refer to this [guide](https://github.com/crunchystudio/editor-wiki/wiki/Using-XML-For-UI).
+This page will cover the basics of creating custom UI. This page assumes a basic understanding of lua and contemporary UI frameworks. This tutorial focuses on the basics of UI and creating UI frames using script. For information on how to create custom UI with XML, refer to this [guide](Using-XML-For-UI).
 
 ### References
 * Download the example map [here](https://github.com/crunchystudio/editor-wiki/files/6601706/Example_CustomUI.zip).
-* [Custom UI Trigger APIs](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference#custom-ui).
+* [Custom UI Trigger APIs](Trigger-API-Reference#custom-ui).
 
 ## Basics
 You can create new UI elements with the `NewFrame()` function. If you look at the API, you'll see that all new frames require a parent frame (the new frame is created inside the parent frame). On a blank map, the only existing frame is the UI Root, which can be referenced with `GetUiRoot()`. The following script is how to create a basic frame:

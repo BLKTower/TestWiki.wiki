@@ -16,7 +16,7 @@ export const triggerAPIs: IEntries = {
 	Actor: {
 		signatures: [
 			{
-				description: "",
+				description: "Register a used actor.\n\n- *string* `actor` the actor name to register.",
 				signature: "(string actor) : string"
 			},
 		]
@@ -24,7 +24,7 @@ export const triggerAPIs: IEntries = {
 	Unit: {
 		signatures: [
 			{
-				description: "",
+				description: "Register a used unit.\n\n- *string* `unit` the unit name to register.",
 				signature: "(string unit) : string"
 			},
 		]
@@ -32,7 +32,7 @@ export const triggerAPIs: IEntries = {
 	Effect: {
 		signatures: [
 			{
-				description: "",
+				description: "Register a used effect.\n\n- *string* `effect` the effect name to register.",
 				signature: "(string effect) : string"
 			},
 		]
@@ -40,7 +40,7 @@ export const triggerAPIs: IEntries = {
 	Behavior: {
 		signatures: [
 			{
-				description: "",
+				description: "Register a used behavior.\n\n- *string* `behavior` the actor name to register.",
 				signature: "(string behavior) : string"
 			},
 		]
@@ -48,7 +48,7 @@ export const triggerAPIs: IEntries = {
 	Sound: {
 		signatures: [
 			{
-				description: "",
+				description: "Register a used sound.\n\n- *string* `sound` the sound name to register.",
 				signature: "(string sound) : string"
 			},
 		]
@@ -56,7 +56,7 @@ export const triggerAPIs: IEntries = {
 	Tag: {
 		signatures: [
 			{
-				description: "",
+				description: "Register a used tag.\n\n- *string* `tag` the tag name to register.",
 				signature: "(string tag) : string"
 			},
 		]
@@ -64,7 +64,7 @@ export const triggerAPIs: IEntries = {
 	Upgrade: {
 		signatures: [
 			{
-				description: "",
+				description: "Register a used upgrade. This is mostly just used in Wild Sky.\n\n- *string* `upgrade` the upgrade name to register.",
 				signature: "(string upgrade) : string"
 			},
 		]
@@ -72,7 +72,7 @@ export const triggerAPIs: IEntries = {
 	Font: {
 		signatures: [
 			{
-				description: "",
+				description: "Register a used font.\n\n- *string* `font` the font name to register.",
 				signature: "(string font) : string"
 			},
 		]
@@ -80,7 +80,7 @@ export const triggerAPIs: IEntries = {
 	Ability: {
 		signatures: [
 			{
-				description: "",
+				description: "Register a used ability.\n\n- *string* `ability` the ability name to register.",
 				signature: "(string ability) : string"
 			},
 		]
@@ -88,7 +88,7 @@ export const triggerAPIs: IEntries = {
 	LogMessage: {
 		signatures: [
 			{
-				description: "Prints the given message to the [Play Settings Log](https://github.com/crunchystudio/editor-wiki/wiki/Data-Play-Settings). Useful for debugging.\n\n- <string> `message` The string to output.",
+				description: "Prints the given message to the [Play Settings Log](Data-Play-Settings). Useful for debugging.\n\n- <string> `message` The string to output.",
 				signature: "(string message) : void"
 			},
 		]
@@ -96,7 +96,7 @@ export const triggerAPIs: IEntries = {
 	LogWarning: {
 		signatures: [
 			{
-				description: "Similar to [LogMessage()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Log0#logmessage), but the output text color is orange.\n\n- <string> `message` The string to output.",
+				description: "Similar to [LogMessage()](Trigger-API-Reference-DCEI-Functions-Log0#logmessage), but the output text color is orange.\n\n- <string> `message` The string to output.",
 				signature: "(string message) : void"
 			},
 		]
@@ -104,7 +104,7 @@ export const triggerAPIs: IEntries = {
 	LogError: {
 		signatures: [
 			{
-				description: "Similar to [LogMessage()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Log0#logmessage), but the output text color is red.\n\n- <string> `message` The string to output.",
+				description: "Similar to [LogMessage()](Trigger-API-Reference-DCEI-Functions-Log0#logmessage), but the output text color is red.\n\n- <string> `message` The string to output.",
 				signature: "(string message) : void"
 			},
 		]
@@ -176,7 +176,7 @@ export const triggerAPIs: IEntries = {
 	TriggerAddSimulationCommandEvent: {
 		signatures: [
 			{
-				description: "",
+				description: "Call in logic script. Can get command from presentation script.\n\n- *int* `player` player id of the triggering player\n- *object* `callback` the callback function that is run when the event is triggered. the string parameter is the command sent from presentation scrip, usually json encoded for more info. ",
 				signature: "(int player, TypedCallback<string> callback) : void"
 			},
 		]
@@ -184,7 +184,7 @@ export const triggerAPIs: IEntries = {
 	SendSimulationCommand: {
 		signatures: [
 			{
-				description: "",
+				description: "Call in presentation script. Send command from presentation script to logic script.\n\n- *string* `command` the command sent to logic script, usually json encoded to contain more information",
 				signature: "(string command) : void"
 			},
 		]
@@ -192,7 +192,7 @@ export const triggerAPIs: IEntries = {
 	TriggerAddPresentationCommandEvent: {
 		signatures: [
 			{
-				description: "",
+				description: "Call in presentation script. Can get command from logic script.\n\n- *object* `callback` the callback function that is run when the event is triggered. the string parameter is the command sent to presentation scrip, usually json encoded for more info. ",
 				signature: "(TypedCallback<string> callback) : void"
 			},
 		]
@@ -200,7 +200,7 @@ export const triggerAPIs: IEntries = {
 	SendPresentationCommand: {
 		signatures: [
 			{
-				description: "",
+				description: "Call in logic script. Send command from logic script to presentation script.\n\n- *int* `player` player id of the triggering player\n- *string* `command` the command sent to logic script, usually json encoded to contain more information",
 				signature: "(int player, string command) : void"
 			},
 		]
@@ -208,7 +208,7 @@ export const triggerAPIs: IEntries = {
 	TriggerAddUpdateEvent: {
 		signatures: [
 			{
-				description: "",
+				description: "Run the callback function every presentation frame, which is way higher than logic frame (16 fps fixed for now). This can be used to create smooth UI animations.\n\n- *object* `callback` the callback function that is run every presentation frame.",
 				signature: "(TypedCallback<float> callback) : void"
 			},
 		]
@@ -269,10 +269,10 @@ export const triggerAPIs: IEntries = {
 			},
 		]
 	},
-	RemoveUnitSync: {
+	RemoveUnit: {
 		signatures: [
 			{
-				description: "Removes a unit.\n\n- *unit* `unit` the unit to remove.",
+				description: "",
 				signature: "(unit unit) : void"
 			},
 		]
@@ -328,7 +328,7 @@ export const triggerAPIs: IEntries = {
 	GetUnitDisplayName: {
 		signatures: [
 			{
-				description: "Returns the [Display Name](https://github.com/crunchystudio/editor-wiki/wiki/Data-Unit#display-name) of a unit as a string.\n\n- *unit* `unit` the unit whose display name to get.",
+				description: "Returns the [Display Name](Data-Unit#display-name) of a unit as a string.\n\n- *unit* `unit` the unit whose display name to get.",
 				signature: "(unit unit) : string"
 			},
 		]
@@ -352,15 +352,15 @@ export const triggerAPIs: IEntries = {
 	CreateEffect: {
 		signatures: [
 			{
-				description: "",
+				description: "Creates an effect targeting a unit. There is no source or caster unit.\n\n- *string* `effectName` the name of the effect to create.\n- *unit* `target` the unit to target with the effect.",
 				signature: "(string effectName, unit target) : void"
 			},
 			{
-				description: "",
+				description: "Create an effect targeting a unit via a source unit as if cast by another unit.\n\n- *string* `effectName` the name of the effect to create.\n- *unit* `caster` the unit that is considered to be the caster of the effect.\n- *unit* `source` the unit to treat as the effect source.\n- *unit* `target` the unit to target with the effect.",
 				signature: "(string effectName, unit caster, unit source, unit target) : void"
 			},
 			{
-				description: "",
+				description: "Creates an effect from a unit targeting a point.\n\n- *string* `effectName` the name of the effect to create.\n- *unit* `caster` the unit that is considered to be the caster of the effect.\n- *float* `x` the x-axis coordinate to cast the ability at.\n- *float* `z` the z-axis coordinate to cast the ability at.",
 				signature: "(string effectName, unit caster, float x, float z) : void"
 			},
 		]
@@ -580,7 +580,7 @@ export const triggerAPIs: IEntries = {
 	GetUnitBounty: {
 		signatures: [
 			{
-				description: "Returns the [bounty](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Unit#setgoldbounty) of a unit.\n\n- *unit* `unit` the unit to get the bounty of.",
+				description: "Returns the [bounty](Trigger-API-Reference-DCEI-Functions-Unit#setgoldbounty) of a unit.\n\n- *unit* `unit` the unit to get the bounty of.",
 				signature: "(unit unit) : float"
 			},
 		]
@@ -700,7 +700,7 @@ export const triggerAPIs: IEntries = {
 	GetUnitPosition2D: {
 		signatures: [
 			{
-				description: "Returns the [position](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float2) of a unit.\n\n- *unit* `unit` the unit to get the position of.",
+				description: "Returns the [position](Trigger-API-Reference-DCEI-Types#float2) of a unit.\n\n- *unit* `unit` the unit to get the position of.",
 				signature: "(unit unit) : Float2"
 			},
 		]
@@ -708,7 +708,7 @@ export const triggerAPIs: IEntries = {
 	GetUnitPosition3D: {
 		signatures: [
 			{
-				description: "Returns the [3D position](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3) of a unit.\n\n- *unit* `unit` the unit to get the position of.",
+				description: "Returns the [3D position](Trigger-API-Reference-DCEI-Types#float3) of a unit.\n\n- *unit* `unit` the unit to get the position of.",
 				signature: "(unit unit) : Float3"
 			},
 		]
@@ -716,7 +716,7 @@ export const triggerAPIs: IEntries = {
 	SetUnitPosition2D: {
 		signatures: [
 			{
-				description: "Sets the [position](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float2) of a unit.\n\n- *unit* `unit` the unit to set the position of.\n- *float* `x` the x-axis coordinate of the new position.\n- *float* `z` the z-axis coordinate of the new position.",
+				description: "Sets the [position](Trigger-API-Reference-DCEI-Types#float2) of a unit.\n\n- *unit* `unit` the unit to set the position of.\n- *float* `x` the x-axis coordinate of the new position.\n- *float* `z` the z-axis coordinate of the new position.",
 				signature: "(unit unit, float x, float z) : void"
 			},
 		]
@@ -724,7 +724,7 @@ export const triggerAPIs: IEntries = {
 	SetUnitPosition3D: {
 		signatures: [
 			{
-				description: "Sets the [3D position](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3) of a unit.\n\n- *unit* `unit` the unit to set the position of.\n- *float* `x` the x-axis coordinate of the new position.\n- *float* `y` the y-axis coordinate of the new position.\n- *float* `z` the z-axis coordinate of the new position.",
+				description: "Sets the [3D position](Trigger-API-Reference-DCEI-Types#float3) of a unit.\n\n- *unit* `unit` the unit to set the position of.\n- *float* `x` the x-axis coordinate of the new position.\n- *float* `y` the y-axis coordinate of the new position.\n- *float* `z` the z-axis coordinate of the new position.",
 				signature: "(unit unit, float x, float y, float z) : void"
 			},
 		]
@@ -732,7 +732,7 @@ export const triggerAPIs: IEntries = {
 	SetUnitPosition2DWithInterpolation: {
 		signatures: [
 			{
-				description: "Sets the [position](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float2) of a unit while causing it to seemingly leap to that position.\n\n- *unit* `unit` the unit to set the position of.\n- *float* `x` the x-axis coordinate of the new position.\n- *float* `z` the z-axis coordinate of the new position.",
+				description: "Sets the [position](Trigger-API-Reference-DCEI-Types#float2) of a unit while causing it to seemingly leap to that position.\n\n- *unit* `unit` the unit to set the position of.\n- *float* `x` the x-axis coordinate of the new position.\n- *float* `z` the z-axis coordinate of the new position.",
 				signature: "(unit unit, float x, float z) : void"
 			},
 		]
@@ -740,7 +740,7 @@ export const triggerAPIs: IEntries = {
 	SetUnitPosition3DWithInterpolation: {
 		signatures: [
 			{
-				description: "Sets the [3D position](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3) of a unit while causing it to seemingly leap to that position.\n\n- *unit* `unit` the unit to set the position of.\n- *float* `x` the x-axis coordinate of the new position.\n- *float* `y` the y-axis coordinate of the new position.\n- *float* `z` the z-axis coordinate of the new position.",
+				description: "Sets the [3D position](Trigger-API-Reference-DCEI-Types#float3) of a unit while causing it to seemingly leap to that position.\n\n- *unit* `unit` the unit to set the position of.\n- *float* `x` the x-axis coordinate of the new position.\n- *float* `y` the y-axis coordinate of the new position.\n- *float* `z` the z-axis coordinate of the new position.",
 				signature: "(unit unit, float x, float y, float z) : void"
 			},
 		]
@@ -748,7 +748,7 @@ export const triggerAPIs: IEntries = {
 	GetUnitRotationEuler: {
 		signatures: [
 			{
-				description: "Returns the [3d facing](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3) of a unit as a set of [Euler Angles](https://en.wikipedia.org/wiki/Euler_angles).\n\n- *unit* `unit` the unit to get the facing of.",
+				description: "Returns the [3d facing](Trigger-API-Reference-DCEI-Types#float3) of a unit as a set of [Euler Angles](https://en.wikipedia.org/wiki/Euler_angles).\n\n- *unit* `unit` the unit to get the facing of.",
 				signature: "(unit unit) : Float3"
 			},
 		]
@@ -801,18 +801,18 @@ export const triggerAPIs: IEntries = {
 			},
 		]
 	},
-	EnableUnitSelectionSync: {
+	EnableUnitSelection: {
 		signatures: [
 			{
-				description: "Enables selection for a unit.\n\n- *unit* `target` the unit to enable selection on.",
+				description: "",
 				signature: "(unit target) : void"
 			},
 		]
 	},
-	DisableUnitSelectionSync: {
+	DisableUnitSelection: {
 		signatures: [
 			{
-				description: "Disables selection for a unit.\n\n- *unit* `target` the unit to disable selection on.",
+				description: "",
 				signature: "(unit target) : void"
 			},
 		]
@@ -849,10 +849,10 @@ export const triggerAPIs: IEntries = {
 			},
 		]
 	},
-	RemoveRegionSync: {
+	RemoveRegion: {
 		signatures: [
 			{
-				description: "Removes a region.\n\n- *Region* `region` region to remove",
+				description: "",
 				signature: "(Region region) : void"
 			},
 		]
@@ -956,7 +956,7 @@ export const triggerAPIs: IEntries = {
 	TriggerAddUnitSelectedEvent: {
 		signatures: [
 			{
-				description: "This event is triggered when a unit is selected.\n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.\n- *object* `trigger` the callback function that is run when the event is triggered.",
+				description: "This event is triggered when a unit is selected.\n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.\n- *object* `trigger` the callback function that is run when the event is triggered.",
 				signature: "(unit unit, TypedCallback trigger) : void"
 			},
 		]
@@ -964,7 +964,7 @@ export const triggerAPIs: IEntries = {
 	TriggerAddUnitDeselectedEvent: {
 		signatures: [
 			{
-				description: "This event is triggered when a unit is deselected.\n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.\n- *object* `trigger` the callback function that is run when the event is triggered.",
+				description: "This event is triggered when a unit is deselected.\n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.\n- *object* `trigger` the callback function that is run when the event is triggered.",
 				signature: "(unit unit, TypedCallback trigger) : void"
 			},
 		]
@@ -972,7 +972,7 @@ export const triggerAPIs: IEntries = {
 	TriggerAddUnitDamageEvent: {
 		signatures: [
 			{
-				description: "",
+				description: "This event is triggered when a unit is damaged. Inputs the damage done to the unit into the trigger as the first parameter, and passes the target unit to the second parameter.\n\n**Note:** DCEI.Wait is explicitly disabled in callbacks for TriggerAddUnitDamageEvent, TriggerAddUnitCriticalDamageEvent, TriggerAddUnitHealEvent as these triggers may each fire multiple times per second and DCEI.Wait is relatively costly. To circumvent this, you should wrap trigger into a DCEI.TriggerAddTimerEventElapsed (or core.GameTimer).\n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.\n- *object* `trigger` the callback function that is run when the event is triggered.\n- *CriticalFilter* `filter` whether this event is triggered on all damage event, or just critical ones, or just non-critical ones.",
 				signature: "(unit unit, TypedCallback<float, unit> trigger, CriticalFilter filter) : void"
 			},
 		]
@@ -980,7 +980,7 @@ export const triggerAPIs: IEntries = {
 	TriggerAddUnitCriticalDamageEvent: {
 		signatures: [
 			{
-				description: "This event is triggered when a unit is damaged by a critical hit from a weapon. Inputs the damage done to the unit into the trigger as the first parameter, and passes the target unit to the second parameter.\n\n**Note:** DCEI.Wait is explicitly disabled in callbacks for TriggerAddUnitDamageEvent, TriggerAddUnitCriticalDamageEvent, TriggerAddUnitHealEvent as these triggers may each fire multiple times per second and DCEI.Wait is relatively costly. To circumvent this, you should wrap trigger into a DCEI.TriggerAddTimerEventElapsed (or core.GameTimer).\n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.\n- *object* `trigger` the callback function that is run when the event is triggered.",
+				description: "This event is triggered when a unit is damaged by a critical hit from a weapon. Inputs the damage done to the unit into the trigger as the first parameter, and passes the target unit to the second parameter.\n\n**Note:** DCEI.Wait is explicitly disabled in callbacks for TriggerAddUnitDamageEvent, TriggerAddUnitCriticalDamageEvent, TriggerAddUnitHealEvent as these triggers may each fire multiple times per second and DCEI.Wait is relatively costly. To circumvent this, you should wrap trigger into a DCEI.TriggerAddTimerEventElapsed (or core.GameTimer).\n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.\n- *object* `trigger` the callback function that is run when the event is triggered.",
 				signature: "(unit unit, TypedCallback<float, unit> trigger) : void"
 			},
 		]
@@ -988,7 +988,7 @@ export const triggerAPIs: IEntries = {
 	TriggerAddUnitHealEvent: {
 		signatures: [
 			{
-				description: "This event is triggered when a unit is healed. Inputs the amount healed by the unit into the trigger as the first parameter, and passes the target unit to the second parameter.\n\n**Note:** DCEI.Wait is explicitly disabled in callbacks for TriggerAddUnitDamageEvent, TriggerAddUnitCriticalDamageEvent, TriggerAddUnitHealEvent as these triggers may each fire multiple times per second and DCEI.Wait is relatively costly. To circumvent this, you should wrap trigger into a DCEI.TriggerAddTimerEventElapsed (or core.GameTimer).\n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.\n- *object* `trigger` the callback function that is run when the event is triggered.",
+				description: "This event is triggered when a unit is healed. Inputs the amount healed by the unit into the trigger as the first parameter, and passes the target unit to the second parameter.\n\n**Note:** DCEI.Wait is explicitly disabled in callbacks for TriggerAddUnitDamageEvent, TriggerAddUnitCriticalDamageEvent, TriggerAddUnitHealEvent as these triggers may each fire multiple times per second and DCEI.Wait is relatively costly. To circumvent this, you should wrap trigger into a DCEI.TriggerAddTimerEventElapsed (or core.GameTimer).\n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.\n- *object* `trigger` the callback function that is run when the event is triggered.",
 				signature: "(unit unit, TypedCallback<float, unit> trigger) : void"
 			},
 		]
@@ -996,7 +996,7 @@ export const triggerAPIs: IEntries = {
 	TriggerAddUnitSpawnEvent: {
 		signatures: [
 			{
-				description: "This event is triggered when a unit is spawned.\n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.\n- *object* `trigger` the callback function that is run when the event is triggered.\n- *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not utilize DCEI.Wait() at all. ",
+				description: "This event is triggered when a unit is spawned.\n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.\n- *object* `trigger` the callback function that is run when the event is triggered.\n- *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not utilize DCEI.Wait() at all. ",
 				signature: "(unit unit, TypedCallback trigger, bool simple) : void"
 			},
 		]
@@ -1036,7 +1036,7 @@ export const triggerAPIs: IEntries = {
 	TriggerAddUnitDiedEvent: {
 		signatures: [
 			{
-				description: "This event is triggered when a unit dies.\n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.\n- *object* `trigger` the callback function that is run when the event is triggered. This function can also pass the killing unit as a parameter to the callback function.",
+				description: "This event is triggered when a unit dies.\n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.\n- *object* `trigger` the callback function that is run when the event is triggered. This function can also pass the killing unit as a parameter to the callback function.",
 				signature: "(unit unit, TypedCallback<unit> trigger, bool simple) : void"
 			},
 		]
@@ -1044,7 +1044,7 @@ export const triggerAPIs: IEntries = {
 	TriggerAddUnitMoveCommandEvent: {
 		signatures: [
 			{
-				description: "This event is triggered when a unit **starts** moving. Inputs the destination into the first parameter of the trigger as a float2 value.\n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.\n- *object* `trigger` the callback function that is run when the event is triggered.",
+				description: "This event is triggered when a unit **starts** moving. Inputs the destination into the first parameter of the trigger as a float2 value.\n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.\n- *object* `trigger` the callback function that is run when the event is triggered.",
 				signature: "(unit unit, TypedCallback<Float2> trigger) : void"
 			},
 		]
@@ -1052,7 +1052,7 @@ export const triggerAPIs: IEntries = {
 	TriggerAddOnUnitIdleEvent: {
 		signatures: [
 			{
-				description: "This event is triggered when a unit goes into the idle state (no commands queued). \n\n**Note:** The unit must be set, [DCEI.UnitAny](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Variables#unitany) does not work for this event.\n\n- *unit* `unit` the unit that triggers this event.\n- *object* `trigger` the callback function that is run when the event is triggered.",
+				description: "This event is triggered when a unit goes into the idle state (no commands queued). \n\n**Note:** The unit must be set, [DCEI.UnitAny](Trigger-API-Reference-DCEI-Variables#unitany) does not work for this event.\n\n- *unit* `unit` the unit that triggers this event.\n- *object* `trigger` the callback function that is run when the event is triggered.",
 				signature: "(unit unit, TypedCallback trigger) : void"
 			},
 		]
@@ -1060,7 +1060,7 @@ export const triggerAPIs: IEntries = {
 	TriggerAddUnitRemovedEvent: {
 		signatures: [
 			{
-				description: "This event is triggered when a unit is removed.\n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.\n- *object* `trigger` the callback function that is run when the event is triggered.\n- *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not utilize DCEI.Wait() at all. ",
+				description: "This event is triggered when a unit is removed.\n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.\n- *object* `trigger` the callback function that is run when the event is triggered.\n- *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not utilize DCEI.Wait() at all. ",
 				signature: "(unit unit, TypedCallback trigger, bool simple) : void"
 			},
 		]
@@ -1068,7 +1068,7 @@ export const triggerAPIs: IEntries = {
 	TriggerAddCastAbilityEvent: {
 		signatures: [
 			{
-				description: "This event triggers when an ability has completed its cast. This function can also pass the target unit and target location as parameters to the callback function (if target is only a location, target unit will return nil). You can also set up an [Ability Filter](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#abilityfilter) to make this only trigger for certain ability.\n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event when any unit uses an ability.\n- *object* `trigger` the callback function that is run when the event is triggered.\n- *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait(). \n- *AbilityFilter* `filter` this filter allows you to only trigger this event on certain abilities",
+				description: "This event triggers when an ability has completed its cast. This function can also pass the target unit and target location as parameters to the callback function (if target is only a location, target unit will return nil). You can also set up an [Ability Filter](Trigger-API-Reference-DCEI-Types#abilityfilter) to make this only trigger for certain ability.\n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event when any unit uses an ability.\n- *object* `trigger` the callback function that is run when the event is triggered.\n- *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait(). \n- *AbilityFilter* `filter` this filter allows you to only trigger this event on certain abilities",
 				signature: "(unit unit, TypedCallback<unit, Float2> trigger, bool simple, AbilityFilter filter) : void"
 			},
 		]
@@ -1076,7 +1076,7 @@ export const triggerAPIs: IEntries = {
 	TriggerAddMouseDownEvent: {
 		signatures: [
 			{
-				description: "This event triggers when the specified mouse button down occurs. Using this event will disable unit selection as well as all other built-in mouse functions tied to the given mouse button id including any [TriggerAddMouseUpEvent()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Events-Input0#triggeraddmouseupevent). This function can also pass the mouse cursor position as a parameter to the callback function.\n\n- *int* `mouseButtonId` the mouse button; mouseButtonId 0: left mouse, mouseButtonId 1: right mouse.\n- *object* `trigger` the callback function that is run when the event is triggered.",
+				description: "This event triggers when the specified mouse button down occurs. Using this event will disable unit selection as well as all other built-in mouse functions tied to the given mouse button id including any [TriggerAddMouseUpEvent()](Trigger-API-Reference-DCEI-Events-Input0#triggeraddmouseupevent). This function can also pass the mouse cursor position as a parameter to the callback function.\n\n- *int* `mouseButtonId` the mouse button; mouseButtonId 0: left mouse, mouseButtonId 1: right mouse.\n- *object* `trigger` the callback function that is run when the event is triggered.",
 				signature: "(int mouseButtonId, TypedCallback<Float2, unit> trigger) : void"
 			},
 		]
@@ -1084,7 +1084,7 @@ export const triggerAPIs: IEntries = {
 	TriggerAddMouseUpEvent: {
 		signatures: [
 			{
-				description: "This event triggers when the specified mouse button up occurs. Using this event will disable unit commands as well as all other built-in mouse functions tied to the given mouse button id including any [TriggerAddMouseDownEvent()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Events-Input0#triggeraddmousedownevent).\n\n- *int* `mouseButtonId` the mouse button; mouseButtonId 0: left mouse, mouseButtonId 1: right mouse.\n- *object* `trigger` the callback function that is run when the event is triggered.",
+				description: "This event triggers when the specified mouse button up occurs. Using this event will disable unit commands as well as all other built-in mouse functions tied to the given mouse button id including any [TriggerAddMouseDownEvent()](Trigger-API-Reference-DCEI-Events-Input0#triggeraddmousedownevent).\n\n- *int* `mouseButtonId` the mouse button; mouseButtonId 0: left mouse, mouseButtonId 1: right mouse.\n- *object* `trigger` the callback function that is run when the event is triggered.",
 				signature: "(int mouseButtonId, TypedCallback<Float2, unit> trigger) : void"
 			},
 		]
@@ -1132,7 +1132,7 @@ export const triggerAPIs: IEntries = {
 	TriggerAddJoystickEventWithJoystickOptions: {
 		signatures: [
 			{
-				description: "Creates an on-screen joystick and that triggers this event when moved. Uses default [JoystickOptions](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#joystickoptions).\n\nBy default, the joystick can be used with WASD, arrow keys, or by click-dragging the joystick button.\n\n- *object* `trigger` the trigger to run when this event occurs.",
+				description: "Creates an on-screen joystick and that triggers this event when moved. Uses default [JoystickOptions](Trigger-API-Reference-DCEI-Types#joystickoptions).\n\nBy default, the joystick can be used with WASD, arrow keys, or by click-dragging the joystick button.\n\n- *object* `trigger` the trigger to run when this event occurs.",
 				signature: "(TypedCallback trigger, JoystickOptions options) : void"
 			},
 		]
@@ -1148,7 +1148,7 @@ export const triggerAPIs: IEntries = {
 	TriggerAddJoystickSwipeEvent: {
 		signatures: [
 			{
-				description: "This event triggers when a joystick is swiped.\n\n- *object* `trigger` the trigger to run when this event occurs.\n- *int* `joystickId` the ID of the joystick to register the event for.\n- *float* `validDuration` the time window where interacting with the joystick will register as a swipe. This time window starts counting when the joystick is interacted with, even if it is within the deadzone of a [TriggerAddJoystickTapEvent()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Events-Input0#triggeraddjoysticktapevent).",
+				description: "This event triggers when a joystick is swiped.\n\n- *object* `trigger` the trigger to run when this event occurs.\n- *int* `joystickId` the ID of the joystick to register the event for.\n- *float* `validDuration` the time window where interacting with the joystick will register as a swipe. This time window starts counting when the joystick is interacted with, even if it is within the deadzone of a [TriggerAddJoystickTapEvent()](Trigger-API-Reference-DCEI-Events-Input0#triggeraddjoysticktapevent).",
 				signature: "(TypedCallback trigger, int joystickId, float validDuration) : void"
 			},
 		]
@@ -1172,7 +1172,7 @@ export const triggerAPIs: IEntries = {
 	TriggerAddUseWeaponEvent: {
 		signatures: [
 			{
-				description: "This event is triggered whenever a weapon is used. This function can also pass the the target unit and target location as parameters to the callback function.\n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.\n- *object* `trigger` the callback function that is run when the event is triggered.\n- *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait(). \n- *WeaponFilter* `filter` could make this event only trigger on certain weapons",
+				description: "This event is triggered whenever a weapon is used. This function can also pass the the target unit and target location as parameters to the callback function.\n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.\n- *object* `trigger` the callback function that is run when the event is triggered.\n- *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait(). \n- *WeaponFilter* `filter` could make this event only trigger on certain weapons",
 				signature: "(unit unit, TypedCallback<unit, Float2> trigger, bool simple, WeaponFilter filter) : void"
 			},
 		]
@@ -1196,7 +1196,7 @@ export const triggerAPIs: IEntries = {
 	TriggerAddUnitAbilityOnOffEvent: {
 		signatures: [
 			{
-				description: "This event triggers when an ability goes on or off cooldown. For abilities with charges, the event will only trigger when the charge count decreases to 0 or increases to at least 1.\n\nThe first parameter of the callback function is a boolean that indicates whether the ability has become available (true) or unavailable (false).\n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event when any unit uses an ability.\n- *object* `trigger` the callback function that is run when the event is triggered. This first parameter of this function will return `true` when the ability goes off cooldown and `false` when the ability enters cooldown.\n- *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait(). \n- *AbilityFilter* `filter` this filter allows you to only trigger this event on certain abilities",
+				description: "This event triggers when an ability goes on or off cooldown. For abilities with charges, the event will only trigger when the charge count decreases to 0 or increases to at least 1.\n\nThe first parameter of the callback function is a boolean that indicates whether the ability has become available (true) or unavailable (false).\n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event when any unit uses an ability.\n- *object* `trigger` the callback function that is run when the event is triggered. This first parameter of this function will return `true` when the ability goes off cooldown and `false` when the ability enters cooldown.\n- *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait(). \n- *AbilityFilter* `filter` this filter allows you to only trigger this event on certain abilities",
 				signature: "(unit unit, TypedCallback<bool> trigger, bool simple, AbilityFilter filter) : void"
 			},
 		]
@@ -1204,7 +1204,7 @@ export const triggerAPIs: IEntries = {
 	TriggerAddUnitAbilityOnEvent: {
 		signatures: [
 			{
-				description: "This event triggers when an ability goes on cooldown. \n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event when any unit uses an ability.\n- *object* `trigger` the callback function that is run when the event is triggered. This first parameter of this function will return `true` when the ability goes off cooldown and `false` when the ability enters cooldown.\n- *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait(). \n- *AbilityFilter* `filter` this filter allows you to only trigger this event on certain abilities",
+				description: "This event triggers when an ability goes on cooldown. \n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event when any unit uses an ability.\n- *object* `trigger` the callback function that is run when the event is triggered. This first parameter of this function will return `true` when the ability goes off cooldown and `false` when the ability enters cooldown.\n- *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait(). \n- *AbilityFilter* `filter` this filter allows you to only trigger this event on certain abilities",
 				signature: "(unit unit, TypedCallback<bool> trigger, bool simple, AbilityFilter filter) : void"
 			},
 		]
@@ -1212,7 +1212,7 @@ export const triggerAPIs: IEntries = {
 	TriggerAddUnitAbilityOffEvent: {
 		signatures: [
 			{
-				description: "This event triggers when an ability goes off cooldown. \n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event when any unit uses an ability.\n- *object* `trigger` the callback function that is run when the event is triggered. This first parameter of this function will return `true` when the ability goes off cooldown and `false` when the ability enters cooldown.\n- *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait(). \n- *AbilityFilter* `filter` this filter allows you to only trigger this event on certain abilities",
+				description: "This event triggers when an ability goes off cooldown. \n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event when any unit uses an ability.\n- *object* `trigger` the callback function that is run when the event is triggered. This first parameter of this function will return `true` when the ability goes off cooldown and `false` when the ability enters cooldown.\n- *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait(). \n- *AbilityFilter* `filter` this filter allows you to only trigger this event on certain abilities",
 				signature: "(unit unit, TypedCallback<bool> trigger, bool simple, AbilityFilter filter) : void"
 			},
 		]
@@ -1220,7 +1220,7 @@ export const triggerAPIs: IEntries = {
 	TriggerAddDeactivateAbilityEvent: {
 		signatures: [
 			{
-				description: "This event triggers when an ability exits targeting mode for the unit. \n\n**Note:** This is event is triggered regardless of method by which the targeting mode was exited, whether it was canceled or a target was set.\n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event when any unit uses an ability.\n- *object* `trigger` the callback function that is run when the event is triggered.\n- *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait(). \n- *AbilityFilter* `filter` this filter allows you to only trigger this event on certain abilities",
+				description: "This event triggers when an ability exits targeting mode for the unit. \n\n**Note:** This is event is triggered regardless of method by which the targeting mode was exited, whether it was canceled or a target was set.\n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event when any unit uses an ability.\n- *object* `trigger` the callback function that is run when the event is triggered.\n- *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait(). \n- *AbilityFilter* `filter` this filter allows you to only trigger this event on certain abilities",
 				signature: "(unit unit, TypedCallback trigger, bool simple, AbilityFilter filter) : void"
 			},
 		]
@@ -1228,7 +1228,7 @@ export const triggerAPIs: IEntries = {
 	TriggerAddBehaviorAddEvent: {
 		signatures: [
 			{
-				description: "This event triggers when a behavior is added to a unit. This function can also pass the effect context as a parameter to the callback function.\n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.\n- *object* `trigger` the callback function that is run when the event is triggered.\n- *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait(). \n- *BehaviorFilter* `filter` could make this event only trigger on certain behaviors",
+				description: "This event triggers when a behavior is added to a unit. This function can also pass the effect context as a parameter to the callback function.\n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.\n- *object* `trigger` the callback function that is run when the event is triggered.\n- *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait(). \n- *BehaviorFilter* `filter` could make this event only trigger on certain behaviors",
 				signature: "(unit unit, TypedCallback<EffectContext> trigger, bool simple, BehaviorFilter filter) : void"
 			},
 		]
@@ -1236,7 +1236,7 @@ export const triggerAPIs: IEntries = {
 	TriggerAddBehaviorExpireEvent: {
 		signatures: [
 			{
-				description: "This event triggers when a behavior expires on a unit. \n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.\n- *object* `trigger` the callback function that is run when the event is triggered.\n- *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait(). \n- *BehaviorFilter* `filter` could make this event only trigger on certain behaviors",
+				description: "This event triggers when a behavior expires on a unit. \n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.\n- *object* `trigger` the callback function that is run when the event is triggered.\n- *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait(). \n- *BehaviorFilter* `filter` could make this event only trigger on certain behaviors",
 				signature: "(unit unit, TypedCallback trigger, bool simple, BehaviorFilter filter) : void"
 			},
 		]
@@ -1244,7 +1244,7 @@ export const triggerAPIs: IEntries = {
 	TriggerAddBehaviorDisabledEvent: {
 		signatures: [
 			{
-				description: "This event triggers when a unit has a behavior on it is disabled. Use [TriggeringBehaviorName](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#triggeringbehaviorname) to get the behavior that triggered the event.\n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.\n- *object* `trigger` the callback function that is run when the event is triggered.\n- *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait(). \n- *BehaviorFilter* `filter` could make this event only trigger on certain behaviors",
+				description: "This event triggers when a unit has a behavior on it is disabled. Use [TriggeringBehaviorName](Trigger-API-Reference-DCEI-Variables#triggeringbehaviorname) to get the behavior that triggered the event.\n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.\n- *object* `trigger` the callback function that is run when the event is triggered.\n- *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait(). \n- *BehaviorFilter* `filter` could make this event only trigger on certain behaviors",
 				signature: "(unit unit, TypedCallback trigger, bool simple, BehaviorFilter filter) : void"
 			},
 		]
@@ -1252,7 +1252,7 @@ export const triggerAPIs: IEntries = {
 	TriggerAddBehaviorEnabledEvent: {
 		signatures: [
 			{
-				description: "This event is triggered when a unit has a behavior on it enabled. Use [TriggeringBehaviorName](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#triggeringbehaviorname) to figure out which behavior triggered the event.\n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.\n- *object* `trigger` the callback function that is run when the event is triggered.\n- *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait(). \n- *BehaviorFilter* `filter` could make this event only trigger on certain behaviors",
+				description: "This event is triggered when a unit has a behavior on it enabled. Use [TriggeringBehaviorName](Trigger-API-Reference-DCEI-Variables#triggeringbehaviorname) to figure out which behavior triggered the event.\n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.\n- *object* `trigger` the callback function that is run when the event is triggered.\n- *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait(). \n- *BehaviorFilter* `filter` could make this event only trigger on certain behaviors",
 				signature: "(unit unit, TypedCallback trigger, bool simple, BehaviorFilter filter) : void"
 			},
 		]
@@ -1260,7 +1260,7 @@ export const triggerAPIs: IEntries = {
 	TriggerAddBehaviorRemoveEvent: {
 		signatures: [
 			{
-				description: "This event is triggered when a unit has a behavior on it removed.\n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.\n- *object* `trigger` the callback function that is run when the event is triggered.\n- *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait(). \n- *BehaviorFilter* `filter` could make this event only trigger on certain behaviors",
+				description: "This event is triggered when a unit has a behavior on it removed.\n\n- *unit* `unit` the unit that triggers this event. Use [DCEI.UnitAny](Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.\n- *object* `trigger` the callback function that is run when the event is triggered.\n- *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait(). \n- *BehaviorFilter* `filter` could make this event only trigger on certain behaviors",
 				signature: "(unit unit, TypedCallback trigger, bool simple, BehaviorFilter filter) : void"
 			},
 		]
@@ -1268,7 +1268,7 @@ export const triggerAPIs: IEntries = {
 	TriggerAddEffectEvent: {
 		signatures: [
 			{
-				description: "This event is triggered when an effect occurs. Use [TriggeringEffectName](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Variables#triggeringeffectname) and [TriggeringEffectContext](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Variables#triggeringeffectcontext) to get the name and context of the effect. This function can also pass the effect context as a parameter to the callback function.\n\n- *string* `effectName` the name of the effect which triggers the event.\n- *object* `trigger` the callback function that is run when the event is triggered.\n- *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait().",
+				description: "This event is triggered when an effect occurs. Use [TriggeringEffectName](Trigger-API-Reference-DCEI-Variables#triggeringeffectname) and [TriggeringEffectContext](Trigger-API-Reference-DCEI-Variables#triggeringeffectcontext) to get the name and context of the effect. This function can also pass the effect context as a parameter to the callback function.\n\n- *string* `effectName` the name of the effect which triggers the event.\n- *object* `trigger` the callback function that is run when the event is triggered.\n- *bool* `simple` this flag reduces overhead by preventing the usage of DCEI.Wait() within the trigger. You should only set this to true if the trigger does not use DCEI.Wait().",
 				signature: "(string effectName, TypedCallback<EffectContext> trigger, bool simple) : void"
 			},
 		]
@@ -1292,7 +1292,7 @@ export const triggerAPIs: IEntries = {
 	TriggerAddMappedKeyDownEvent: {
 		signatures: [
 			{
-				description: "This event triggers when the corresponding key is pressed. Key mappings are defined in [input settings](https://github.com/crunchystudio/editor-wiki/wiki/Data-Setting#key-mappings). \n\n  - <i>string</i> `keyEventName` the mapped key event that will trigger this event.\n  - <i>function</i> `trigger` the trigger to run when this event occurs.",
+				description: "This event triggers when the corresponding key is pressed. Key mappings are defined in [input settings](Data-Setting#key-mappings). \n\n  - <i>string</i> `keyEventName` the mapped key event that will trigger this event.\n  - <i>function</i> `trigger` the trigger to run when this event occurs.",
 				signature: "(string keyEventName, TypedCallback<string> trigger) : void"
 			},
 		]
@@ -1300,7 +1300,7 @@ export const triggerAPIs: IEntries = {
 	TriggerAddMappedKeyUpEvent: {
 		signatures: [
 			{
-				description: "This event triggers when the corresponding key is released. Key mappings are defined in [input settings](https://github.com/crunchystudio/editor-wiki/wiki/Data-Setting#key-mappings). \n\n  - <i>string</i> `keyEventName` the mapped key event that will trigger this event.\n  - <i>function</i> `trigger` the trigger to run when this event occurs.",
+				description: "This event triggers when the corresponding key is released. Key mappings are defined in [input settings](Data-Setting#key-mappings). \n\n  - <i>string</i> `keyEventName` the mapped key event that will trigger this event.\n  - <i>function</i> `trigger` the trigger to run when this event occurs.",
 				signature: "(string keyEventName, TypedCallback<string> trigger) : void"
 			},
 		]
@@ -1316,7 +1316,7 @@ export const triggerAPIs: IEntries = {
 	TriggerAddOnGoldChangeEvent: {
 		signatures: [
 			{
-				description: "This event triggers when the player's gold changes. This function can also pass the player gaining gold and the net change in gold as parameters to the callback function.\n\n- *object* `trigger` the callback function that is run when the event is triggered. [DCEI.TriggeringPlayerId](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Variables#triggeringplayerid) will not get the triggering player ID.",
+				description: "This event triggers when the player's gold changes. This function can also pass the player gaining gold and the net change in gold as parameters to the callback function.\n\n- *object* `trigger` the callback function that is run when the event is triggered. [DCEI.TriggeringPlayerId](Trigger-API-Reference-DCEI-Variables#triggeringplayerid) will not get the triggering player ID.",
 				signature: "(TypedCallback<int, int> trigger) : void"
 			},
 		]
@@ -1324,7 +1324,7 @@ export const triggerAPIs: IEntries = {
 	TriggerAddUnitEnterRegionEvent: {
 		signatures: [
 			{
-				description: "This event is triggered when the specified unit enters the specified region. You can use [DCEI.TriggeringUnit](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Variables#triggeringunit)/[DCEI.TriggeringRegion](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Variables#triggeringregion) to get the event unit/region in the trigger callback.\n\n- *unit* `unit` the unit to trigger the event. Use [DCEI.UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.\n- *Region* `region` the region for the unit to enter. Use [DCEI.RegionAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#regionany) to trigger this event for any region.\n- *object* `trigger` the callback function that is called when the event is triggered.",
+				description: "This event is triggered when the specified unit enters the specified region. You can use [DCEI.TriggeringUnit](Trigger-API-Reference-DCEI-Variables#triggeringunit)/[DCEI.TriggeringRegion](Trigger-API-Reference-DCEI-Variables#triggeringregion) to get the event unit/region in the trigger callback.\n\n- *unit* `unit` the unit to trigger the event. Use [DCEI.UnitAny](Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.\n- *Region* `region` the region for the unit to enter. Use [DCEI.RegionAny](Trigger-API-Reference-DCEI-Variables#regionany) to trigger this event for any region.\n- *object* `trigger` the callback function that is called when the event is triggered.",
 				signature: "(unit unit, Region region, TypedCallback trigger) : void"
 			},
 		]
@@ -1332,7 +1332,7 @@ export const triggerAPIs: IEntries = {
 	TriggerAddUnitLeaveRegionEvent: {
 		signatures: [
 			{
-				description: "This event is triggered when the specified unit leaves the specified region. You can use [DCEI.TriggeringUnit](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Variables#triggeringunit)/[DCEI.TriggeringRegion](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Variables#triggeringregion) to get the event unit/region in the trigger callback.\n\n- *unit* `unit` the unit to trigger the event. Use [DCEI.UnitAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.\n- *Region* `region` the region for the unit to leave. Use [DCEI.RegionAny](https://github.com/crunchystudio/editor-wiki//wiki/Trigger-API-Reference-DCEI-Variables#regionany) to trigger this event for any region.\n- *object* `trigger` the callback function that is called when the event is triggered.",
+				description: "This event is triggered when the specified unit leaves the specified region. You can use [DCEI.TriggeringUnit](Trigger-API-Reference-DCEI-Variables#triggeringunit)/[DCEI.TriggeringRegion](Trigger-API-Reference-DCEI-Variables#triggeringregion) to get the event unit/region in the trigger callback.\n\n- *unit* `unit` the unit to trigger the event. Use [DCEI.UnitAny](Trigger-API-Reference-DCEI-Variables#unitany) to trigger this event for any unit.\n- *Region* `region` the region for the unit to leave. Use [DCEI.RegionAny](Trigger-API-Reference-DCEI-Variables#regionany) to trigger this event for any region.\n- *object* `trigger` the callback function that is called when the event is triggered.",
 				signature: "(unit unit, Region region, TypedCallback trigger) : void"
 			},
 		]
@@ -1364,7 +1364,7 @@ export const triggerAPIs: IEntries = {
 	AddShield: {
 		signatures: [
 			{
-				description: "",
+				description: "Increases the current shields of a unit by a set amount up to its maximum.\n\n- *unit* `unit` the unit to add shields to.\n- *float* `amount` the amount of shields to add.",
 				signature: "(unit unit, float value) : void"
 			},
 		]
@@ -1420,7 +1420,7 @@ export const triggerAPIs: IEntries = {
 	ApplyModifier: {
 		signatures: [
 			{
-				description: "Applies a behavior modifier to a value, returning the scaled/modified value.\n\n- *[BehaviorModifier](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#behaviormodifier)* `modifier` behavior modifier to apply.\n- *float* `value` base value to scale by the BehaviorModifier.",
+				description: "Applies a behavior modifier to a value, returning the scaled/modified value.\n\n- *[BehaviorModifier](Trigger-API-Reference-DCEI-Types#behaviormodifier)* `modifier` behavior modifier to apply.\n- *float* `value` base value to scale by the BehaviorModifier.",
 				signature: "(BehaviorModifier modifier, float value) : float"
 			},
 		]
@@ -1428,7 +1428,7 @@ export const triggerAPIs: IEntries = {
 	GetUnitWeaponDamageModifier: {
 		signatures: [
 			{
-				description: "Returns a [BehaviorModifier](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#behaviormodifier) for the damage modifiers on the given weapon.\n\n- *unit* `unit` the unit with the weapon.\n- *string* `weaponName` the name of the weapon to check.",
+				description: "Returns a [BehaviorModifier](Trigger-API-Reference-DCEI-Types#behaviormodifier) for the damage modifiers on the given weapon.\n\n- *unit* `unit` the unit with the weapon.\n- *string* `weaponName` the name of the weapon to check.",
 				signature: "(unit unit, string weaponName) : BehaviorModifier"
 			},
 		]
@@ -1436,7 +1436,7 @@ export const triggerAPIs: IEntries = {
 	GetUnitWeaponCriticalChanceModifier: {
 		signatures: [
 			{
-				description: "Returns a [BehaviorModifier](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#behaviormodifier) for the critical chance modifiers on the given weapon.\n\n- *unit* `unit` the unit with the weapon.\n- *string* `weaponName` the name of the weapon to check.",
+				description: "Returns a [BehaviorModifier](Trigger-API-Reference-DCEI-Types#behaviormodifier) for the critical chance modifiers on the given weapon.\n\n- *unit* `unit` the unit with the weapon.\n- *string* `weaponName` the name of the weapon to check.",
 				signature: "(unit unit, string weaponName) : BehaviorModifier"
 			},
 		]
@@ -1444,7 +1444,7 @@ export const triggerAPIs: IEntries = {
 	GetUnitWeaponAttackSpeedModifier: {
 		signatures: [
 			{
-				description: "Returns a [BehaviorModifier](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#behaviormodifier) for the attack speed modifiers on the given weapon.\n\n- *unit* `unit` the unit with the weapon.\n- *string* `weaponName` the name of the weapon to check.",
+				description: "Returns a [BehaviorModifier](Trigger-API-Reference-DCEI-Types#behaviormodifier) for the attack speed modifiers on the given weapon.\n\n- *unit* `unit` the unit with the weapon.\n- *string* `weaponName` the name of the weapon to check.",
 				signature: "(unit unit, string weaponName) : BehaviorModifier"
 			},
 		]
@@ -1465,18 +1465,18 @@ export const triggerAPIs: IEntries = {
 			},
 		]
 	},
-	AddUnitWeaponSync: {
+	AddUnitWeapon: {
 		signatures: [
 			{
-				description: "Adds the given weapon to the unit type.\n\n- *string* `unitTypeName` the name of the unit type.\n- *string* `weaponName` the name of the weapon to add.",
+				description: "",
 				signature: "(string unitType, string weaponName) : void"
 			},
 		]
 	},
-	RemoveUnitWeaponSync: {
+	RemoveUnitWeapon: {
 		signatures: [
 			{
-				description: "Removes the given weapon from the unit type.\n\n- *string* `unitTypeName` the name of the unit type.\n- *string* `weaponName` the name of the weapon to remove.",
+				description: "",
 				signature: "(string unitType, string weaponName) : void"
 			},
 		]
@@ -1572,7 +1572,7 @@ export const triggerAPIs: IEntries = {
 	CastAbilityEffect: {
 		signatures: [
 			{
-				description: "Immediately casts the given ability's linked effect with the context provided. Unlike [CastAbility()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Ability0#castability), the unit does not need to have the ability bound in order for the effect to fire.\n\n- *string* `abilityName` the name of the ability to cast the effect of.\n- *unit* `caster` the unit to cast the ability.\n- *unit* `target` the unit to target with the ability.",
+				description: "Immediately casts the given ability's linked effect with the context provided. Unlike [CastAbility()](Trigger-API-Reference-DCEI-Functions-Ability0#castability), the unit does not need to have the ability bound in order for the effect to fire.\n\n- *string* `abilityName` the name of the ability to cast the effect of.\n- *unit* `caster` the unit to cast the ability.\n- *unit* `target` the unit to target with the ability.",
 				signature: "(string abilityName, unit caster, unit target) : void"
 			},
 		]
@@ -1601,18 +1601,18 @@ export const triggerAPIs: IEntries = {
 			},
 		]
 	},
-	AddUnitAbilitySync: {
+	AddUnitAbility: {
 		signatures: [
 			{
-				description: "Adds an ability to a unit type.\n\n- *string* `unitType` the unit type to add the ability to.\n- *string* `abilityName` the name of the ability to add.",
+				description: "",
 				signature: "(string unitType, string abilityName) : void"
 			},
 		]
 	},
-	RemoveUnitAbilitySync: {
+	RemoveUnitAbility: {
 		signatures: [
 			{
-				description: "Removes an ability from a unit type.\n\n- *string* `unitType` the unit type to remove the ability from.\n- *string* `abilityName` the name of the ability to remove.",
+				description: "",
 				signature: "(string unitType, string abilityName) : void"
 			},
 		]
@@ -1620,7 +1620,7 @@ export const triggerAPIs: IEntries = {
 	SetGoldBounty: {
 		signatures: [
 			{
-				description: "Sets the [bounty](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Unit#setgoldbounty) for a unit.\n\n- *unit* `unit` the unit to set the bounty on.\n- *float* `amount` the amount of gold the unit is worth.",
+				description: "Sets the [bounty](Trigger-API-Reference-DCEI-Functions-Unit#setgoldbounty) for a unit.\n\n- *unit* `unit` the unit to set the bounty on.\n- *float* `amount` the amount of gold the unit is worth.",
 				signature: "(unit unit, float amount) : void"
 			},
 		]
@@ -1664,7 +1664,7 @@ export const triggerAPIs: IEntries = {
 	CastAbilityEffectAtPosition: {
 		signatures: [
 			{
-				description: "Immediately casts the given ability's linked effect at a location with the context provided. Unlike [CastAbilityAtPosition()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Ability0#castabilityatposition), the unit does not need to have the ability bound in order for the effect to fire.\n\n- *string* `abilityName` the name of the ability to cast the effect of.\n- *unit* `caster` the unit to cast the ability.\n- *float* `x` the X coordinate.\n- *float* `z` the Z coordinate.",
+				description: "Immediately casts the given ability's linked effect at a location with the context provided. Unlike [CastAbilityAtPosition()](Trigger-API-Reference-DCEI-Functions-Ability0#castabilityatposition), the unit does not need to have the ability bound in order for the effect to fire.\n\n- *string* `abilityName` the name of the ability to cast the effect of.\n- *unit* `caster` the unit to cast the ability.\n- *float* `x` the X coordinate.\n- *float* `z` the Z coordinate.",
 				signature: "(string abilityName, unit caster, float x, float z) : void"
 			},
 		]
@@ -1680,7 +1680,7 @@ export const triggerAPIs: IEntries = {
 	SetCameraFocusUnit: {
 		signatures: [
 			{
-				description: "Sets a persistent camera focus on the given unit. Does not override previous focus, use [ClearCameraFocusUnit()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Camera0#clearcamerafocusunit) to clear previous focus before setting a new focus.\n\n- *unit* `unit` the unit to focus the camera on.\n- *float* `delay` controls how long the camera takes to recenter on the unit if it is manually moved. A delay of 0 will cause the camera to instantly snap back.\n- *float* `offsetX` the X-axis offset from the unit for the camera focus.\n- *float* `offsetY` the Z-axis offset from the unit for the camera focus.",
+				description: "Sets a persistent camera focus on the given unit. Does not override previous focus, use [ClearCameraFocusUnit()](Trigger-API-Reference-DCEI-Functions-Camera0#clearcamerafocusunit) to clear previous focus before setting a new focus.\n\n- *unit* `unit` the unit to focus the camera on.\n- *float* `delay` controls how long the camera takes to recenter on the unit if it is manually moved. A delay of 0 will cause the camera to instantly snap back.\n- *float* `offsetX` the X-axis offset from the unit for the camera focus.\n- *float* `offsetY` the Z-axis offset from the unit for the camera focus.",
 				signature: "(unit unit, float delay, float offsetX, float offsetY) : void"
 			},
 		]
@@ -1696,7 +1696,7 @@ export const triggerAPIs: IEntries = {
 	SetCameraFocusUnitForPlayer: {
 		signatures: [
 			{
-				description: "Sets a persistent camera focus on the given unit for the given player. Does not override previous focus, use [ClearCameraFocusUnitForPlayer()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Camera0#clearcamerafocusunitforplayer) to clear previous focus before setting a new focus.\n\n- *int* `player` the player to set camera focus for.\n- *unit* `unit` the unit to focus the camera on.\n- *float* `delay` controls how long the camera takes to recenter on the unit if it is manually moved. A delay of 0 will cause the camera to instantly snap back.\n- *float* `offsetX` the X-axis offset from the unit for the camera focus.\n- *float* `offsetY` the Z-axis offset from the unit for the camera focus.",
+				description: "Sets a persistent camera focus on the given unit for the given player. Does not override previous focus, use [ClearCameraFocusUnitForPlayer()](Trigger-API-Reference-DCEI-Functions-Camera0#clearcamerafocusunitforplayer) to clear previous focus before setting a new focus.\n\n- *int* `player` the player to set camera focus for.\n- *unit* `unit` the unit to focus the camera on.\n- *float* `delay` controls how long the camera takes to recenter on the unit if it is manually moved. A delay of 0 will cause the camera to instantly snap back.\n- *float* `offsetX` the X-axis offset from the unit for the camera focus.\n- *float* `offsetY` the Z-axis offset from the unit for the camera focus.",
 				signature: "(int player, unit unit, float delay, float offsetX, float offsetY) : void"
 			},
 		]
@@ -1784,7 +1784,7 @@ export const triggerAPIs: IEntries = {
 	SetUnitHealthBarUiScale: {
 		signatures: [
 			{
-				description: "Sets the scale of the unit health bar UI.\n\n- *float* `scale` the scale of the unit health bar. A value of `0` will hide the health bar, useful when using [ShowUnitStatusUi()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-UI0#showunitstatusui) or custom frames.",
+				description: "Sets the scale of the unit health bar UI.\n\n- *float* `scale` the scale of the unit health bar. A value of `0` will hide the health bar, useful when using [ShowUnitStatusUi()](Trigger-API-Reference-DCEI-Functions-UI0#showunitstatusui) or custom frames.",
 				signature: "(float scale) : void"
 			},
 		]
@@ -1792,7 +1792,7 @@ export const triggerAPIs: IEntries = {
 	SetGoldRewardTextScale: {
 		signatures: [
 			{
-				description: "Sets the scale of the gold reward text, displayed when units with a [bounty](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Unit1#setgoldbounty) are killed.\n\n- *float* `scale` the scale of the gold reward text. A value of `0` will hide the gold reward text.",
+				description: "Sets the scale of the gold reward text, displayed when units with a [bounty](Trigger-API-Reference-DCEI-Functions-Unit1#setgoldbounty) are killed.\n\n- *float* `scale` the scale of the gold reward text. A value of `0` will hide the gold reward text.",
 				signature: "(float scale) : void"
 			},
 		]
@@ -1804,7 +1804,7 @@ export const triggerAPIs: IEntries = {
 				signature: "(unit unit, int width, string content, string title) : void"
 			},
 			{
-				description: "Displays a speech bubble for the given unit. Speech bubble will disappear if the unit dies. Will not overwrite previous speech bubbles attached to the unit.\n\n- *unit* `unit` the unit to attach the speech bubble to.\n- *int* `width` theoretically, the width of the speech bubble. Appears to instead control the offset of the bubble containing the text from the arrow.\n- *string* `content` the content of the speech bubble.\n- *string* `title` the title of the speech bubble. Commonly used to show speaker name.\n- *[TextOptions](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#textoptions)* `options` the text options for the speech bubble. This controls the offset of the entire speech bubble.",
+				description: "Displays a speech bubble for the given unit. Speech bubble will disappear if the unit dies. Will not overwrite previous speech bubbles attached to the unit.\n\n- *unit* `unit` the unit to attach the speech bubble to.\n- *int* `width` theoretically, the width of the speech bubble. Appears to instead control the offset of the bubble containing the text from the arrow.\n- *string* `content` the content of the speech bubble.\n- *string* `title` the title of the speech bubble. Commonly used to show speaker name.\n- *[TextOptions](Trigger-API-Reference-DCEI-Types#textoptions)* `options` the text options for the speech bubble. This controls the offset of the entire speech bubble.",
 				signature: "(unit unit, int width, string content, string title, TextOptions options) : void"
 			},
 		]
@@ -1816,7 +1816,7 @@ export const triggerAPIs: IEntries = {
 				signature: "(unit unit, string content) : void"
 			},
 			{
-				description: "Shows a text tag attached to a unit. Will not overwrite existing labels.\n\n- <i>unit</i> `unit` the unit show to a label for.\n- <i>string</i> `content` the text to display.\n- *[UnitLabelOptions](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#unitlabeloptions)* `options` accepted values:\n  - <i>table</i> `offset` the offset of the label, default is `{up = 0, front = 0, right = 0}`.\n  - <i>boolean</i> `center_at_unit_origin` when true, uses the unit's origin point rather than status bar height for UI attachment. Default is true.\n  - *boolean* `center_at_unit_top` when true, uses the top of the unit rather than the bottom of the unit for UI attachment.",
+				description: "Shows a text tag attached to a unit. Will not overwrite existing labels.\n\n- <i>unit</i> `unit` the unit show to a label for.\n- <i>string</i> `content` the text to display.\n- *[UnitLabelOptions](Trigger-API-Reference-DCEI-Types#unitlabeloptions)* `options` accepted values:\n  - <i>table</i> `offset` the offset of the label, default is `{up = 0, front = 0, right = 0}`.\n  - <i>boolean</i> `center_at_unit_origin` when true, uses the unit's origin point rather than status bar height for UI attachment. Default is true.\n  - *boolean* `center_at_unit_top` when true, uses the top of the unit rather than the bottom of the unit for UI attachment.",
 				signature: "(unit unit, string content, UnitLabelOptions options) : void"
 			},
 		]
@@ -1836,7 +1836,7 @@ export const triggerAPIs: IEntries = {
 				signature: "(float x, float y, float z, string content) : void"
 			},
 			{
-				description: "Displays floating text at the specified location.\n\n- *[Float3](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3)* `pos` the position for the floating text.\n- *string* `content` the content of the floating text.\n- *float* `stayDuration` the duration of the floating text. There is a short, fixed fade in and our duration at the start and end, respectively. If duration this is longer than the `animationDuration`, this duration will be used.\n- *int* `animationType` the animation of the floating text:\n  ```\n  0 - Text pops in\n  1 - text slowly floats upwards\n  ```\n- *float* `animationDuration` The duration of the animation. If this duration is longer than the `stayDuration`, this duration will be used.\n- *[TextOptions](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#textoptions)* `options` the text options for floating text.",
+				description: "Displays floating text at the specified location.\n\n- *[Float3](Trigger-API-Reference-DCEI-Types#float3)* `pos` the position for the floating text.\n- *string* `content` the content of the floating text.\n- *float* `stayDuration` the duration of the floating text. There is a short, fixed fade in and our duration at the start and end, respectively. If duration this is longer than the `animationDuration`, this duration will be used.\n- *int* `animationType` the animation of the floating text:\n  ```\n  0 - Text pops in\n  1 - text slowly floats upwards\n  ```\n- *float* `animationDuration` The duration of the animation. If this duration is longer than the `stayDuration`, this duration will be used.\n- *[TextOptions](Trigger-API-Reference-DCEI-Types#textoptions)* `options` the text options for floating text.",
 				signature: "(Float3 pos, string content, float stayDuration, int animationType, float animationDuration, TextOptions options) : void"
 			},
 		]
@@ -1844,7 +1844,7 @@ export const triggerAPIs: IEntries = {
 	ShowFloatingTextWithOptions: {
 		signatures: [
 			{
-				description: "Displays floating text at the specified location.\n\n- *[Float3](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3)* `pos` the position for the floating text.\n- *string* `content` the content of the floating text.\n- *float* `stayDuration` the duration of the floating text. There is a short, fixed fade in and our duration at the start and end, respectively. If duration this is longer than the `animationDuration`, this duration will be used.\n- *int* `animationType` the animation of the floating text:\n  ```\n  0 - Text pops in\n  1 - text slowly floats upwards\n  ```\n- *float* `animationDuration` The duration of the animation. If this duration is longer than the `stayDuration`, this duration will be used.\n- *[TextOptions](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#textoptions)* `options` the text options for floating text.",
+				description: "Displays floating text at the specified location.\n\n- *[Float3](Trigger-API-Reference-DCEI-Types#float3)* `pos` the position for the floating text.\n- *string* `content` the content of the floating text.\n- *float* `stayDuration` the duration of the floating text. There is a short, fixed fade in and our duration at the start and end, respectively. If duration this is longer than the `animationDuration`, this duration will be used.\n- *int* `animationType` the animation of the floating text:\n  ```\n  0 - Text pops in\n  1 - text slowly floats upwards\n  ```\n- *float* `animationDuration` The duration of the animation. If this duration is longer than the `stayDuration`, this duration will be used.\n- *[TextOptions](Trigger-API-Reference-DCEI-Types#textoptions)* `options` the text options for floating text.",
 				signature: "(Float3 pos, string content, float stayDuration, int animationType, float animationDuration, TextOptions options) : void"
 			},
 		]
@@ -1852,7 +1852,7 @@ export const triggerAPIs: IEntries = {
 	ShowFloatingTextAtUnit: {
 		signatures: [
 			{
-				description: "Displays floating text at the specified unit.\n\n- *unit* `unit` the unit to create the floating text at.\n- *string* `content` the content of the floating text.\n- *float* `stayDuration` the duration of the floating text. There is a short, fixed fade in and our duration at the start and end, respectively. If duration this is longer than the `animationDuration`, this duration will be used.\n- *int* `animationType` the animation of the floating text:\n  ```\n  0 - Text pops in\n  1 - text slowly floats upwards\n  ```\n- *float* `animationDuration` The duration of the animation. If this duration is longer than the `stayDuration`, this duration will be used.\n- *[UnitLabelOptions](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#unitlabeloptions)* `options` accepted values:\n  - <i>table</i> `offset` the offset of the label, default is `{up = 0, front = 0, right = 0}`.\n  - <i>boolean</i> `center_at_unit_origin` when true, uses the unit's origin point rather than status bar height for UI attachment. Default is true.\n  - *boolean* `center_at_unit_top` when true, uses the top of the unit rather than the bottom of the unit for UI attachment.",
+				description: "Displays floating text at the specified unit.\n\n- *unit* `unit` the unit to create the floating text at.\n- *string* `content` the content of the floating text.\n- *float* `stayDuration` the duration of the floating text. There is a short, fixed fade in and our duration at the start and end, respectively. If duration this is longer than the `animationDuration`, this duration will be used.\n- *int* `animationType` the animation of the floating text:\n  ```\n  0 - Text pops in\n  1 - text slowly floats upwards\n  ```\n- *float* `animationDuration` The duration of the animation. If this duration is longer than the `stayDuration`, this duration will be used.\n- *[UnitLabelOptions](Trigger-API-Reference-DCEI-Types#unitlabeloptions)* `options` accepted values:\n  - <i>table</i> `offset` the offset of the label, default is `{up = 0, front = 0, right = 0}`.\n  - <i>boolean</i> `center_at_unit_origin` when true, uses the unit's origin point rather than status bar height for UI attachment. Default is true.\n  - *boolean* `center_at_unit_top` when true, uses the top of the unit rather than the bottom of the unit for UI attachment.",
 				signature: "(unit unit, string content, float stayDuration, int animationType, float animationDuration, UnitLabelOptions options) : void"
 			},
 		]
@@ -1900,7 +1900,7 @@ export const triggerAPIs: IEntries = {
 	SetUpdateFrequency: {
 		signatures: [
 			{
-				description: "Changes how frequently a simulation update is called. The default of 1 means 16 FPS. Regardless what frequency is used, each simulation update will advance game time by 0.0625 unless [SetSpeedFactor()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Game0#setspeedfactor) is also used.\n\n- *float* `value` the frequency with which simulation updates are called. Supported values are [1/4, 1/2, 1, 2].",
+				description: "Changes how frequently a simulation update is called. The default of 1 means 16 FPS. Regardless what frequency is used, each simulation update will advance game time by 0.0625 unless [SetSpeedFactor()](Trigger-API-Reference-DCEI-Functions-Game0#setspeedfactor) is also used.\n\n- *float* `value` the frequency with which simulation updates are called. Supported values are [1/4, 1/2, 1, 2].",
 				signature: "(float value) : void"
 			},
 		]
@@ -1937,23 +1937,23 @@ export const triggerAPIs: IEntries = {
 			},
 		]
 	},
-	SetCameraFocusWithGameTime: {
+	SetCameraFocus: {
 		signatures: [
 			{
-				description: "Moves camera focus to the given coordinates.Use Game Time by default\n\n- *float* `x` the X coordinate for the camera focus point.\n- *float* `y` the Z coordinate for the camera focus point.\n- *float* `duration` the duration of the camera transition to the given point. A duration of 0 will cause the camera to instantly snap to the given point.\n- *bool* `useRealTime` if true, the duration is tracked via real time.",
+				description: "",
 				signature: "(float x, float y, float duration, bool useRealTime) : void"
 			},
 		]
 	},
-	SetCameraFocusSmoothOvertimeForPlayerWithGameTime: {
+	SetCameraFocusSmoothOvertimeForPlayer: {
 		signatures: [
 			{
-				description: "Moves camera focus to the given coordinates for the given player with game time. Only use in multiplayer\n\n- *int* `player` the player to move the camera for.\n- *float* `x` the X coordinate for the camera focus point.\n- *float* `y` the Z coordinate for the camera focus point.\n- *float* `duration` the duration of the camera transition to the given point. A duration of 0 will cause the camera to instantly snap to the given point.\n- *bool* `useRealTime` if true, the duration is tracked via real time.",
+				description: "",
 				signature: "(int player, float x, float y, float duration, bool useRealTime) : void"
 			},
 		]
 	},
-	SetCameraDistanceWithGameTime: {
+	SetCameraDistance: {
 		signatures: [
 			{
 				description: "",
@@ -1961,7 +1961,7 @@ export const triggerAPIs: IEntries = {
 			},
 		]
 	},
-	SetCameraOrthographicSizeWithGameTime: {
+	SetCameraOrthographicSize: {
 		signatures: [
 			{
 				description: "",
@@ -1985,7 +1985,7 @@ export const triggerAPIs: IEntries = {
 			},
 		]
 	},
-	SetCameraDistanceSmoothOvertimeForPlayerWithGameTime: {
+	SetCameraDistanceSmoothOvertimeForPlayer: {
 		signatures: [
 			{
 				description: "",
@@ -1993,7 +1993,7 @@ export const triggerAPIs: IEntries = {
 			},
 		]
 	},
-	SetCameraPitchSmoothOvertimeWithGameTime: {
+	SetCameraPitchSmoothOvertime: {
 		signatures: [
 			{
 				description: "",
@@ -2001,7 +2001,7 @@ export const triggerAPIs: IEntries = {
 			},
 		]
 	},
-	SetCameraPitchSmoothOvertimeForPlayerWithGameTime: {
+	SetCameraPitchSmoothOvertimeForPlayer: {
 		signatures: [
 			{
 				description: "",
@@ -2009,7 +2009,7 @@ export const triggerAPIs: IEntries = {
 			},
 		]
 	},
-	SetCameraYawSmoothOvertimeWithGameTime: {
+	SetCameraYawSmoothOvertime: {
 		signatures: [
 			{
 				description: "",
@@ -2017,7 +2017,7 @@ export const triggerAPIs: IEntries = {
 			},
 		]
 	},
-	SetCameraYawSmoothOvertimeForPlayerWithGameTime: {
+	SetCameraYawSmoothOvertimeForPlayer: {
 		signatures: [
 			{
 				description: "",
@@ -2148,7 +2148,7 @@ export const triggerAPIs: IEntries = {
 	SetCameraVisibleAreaCenter: {
 		signatures: [
 			{
-				description: "Moves the center of the camera visible area. This will move the players' camera(s) accordingly. This does not change the size of the camera's visible area. This can also 'overwrite' the effects of [SetEnabledCameraClamp()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Camera0#setenabledcameraclamp) if the new visible area covers previously blocked by camera clamping.\n\n- *float* `x` the X-axis coordinate.\n- *float* `y` the Z-axis coordinate.",
+				description: "Moves the center of the camera visible area. This will move the players' camera(s) accordingly. This does not change the size of the camera's visible area. This can also 'overwrite' the effects of [SetEnabledCameraClamp()](Trigger-API-Reference-DCEI-Functions-Camera0#setenabledcameraclamp) if the new visible area covers previously blocked by camera clamping.\n\n- *float* `x` the X-axis coordinate.\n- *float* `y` the Z-axis coordinate.",
 				signature: "(float x, float y) : void"
 			},
 		]
@@ -2156,11 +2156,11 @@ export const triggerAPIs: IEntries = {
 	SetCameraVisibleAreaWidth: {
 		signatures: [
 			{
-				description: "Sets the camera visible area's width. Functions as if `bool updateMaxDistance` is set to true in the next function. Should be accompanied by [SetCameraVisibleAreaLength()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Camera0#setcameravisiblearealength).\n\n- *float* `width` the new width for the camera visible area.",
+				description: "Sets the camera visible area's width. Functions as if `bool updateMaxDistance` is set to true in the next function. Should be accompanied by [SetCameraVisibleAreaLength()](Trigger-API-Reference-DCEI-Functions-Camera0#setcameravisiblearealength).\n\n- *float* `width` the new width for the camera visible area.",
 				signature: "(float width) : void"
 			},
 			{
-				description: "Sets the camera visible area's width. Should be accompanied by [SetCameraVisibleAreaLength()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Camera0#setcameravisiblearealength).\n\n- *float* `width` the new width for the camera visible area.\n- *bool* `updateMaxDistance` if true, updates and sets the camera's max distance. Will instantly snap to the new max distance if true, otherwise the camera will attempt to zoom in to the new distance slowly. The most recent update will override any pervious updates.",
+				description: "Sets the camera visible area's width. Should be accompanied by [SetCameraVisibleAreaLength()](Trigger-API-Reference-DCEI-Functions-Camera0#setcameravisiblearealength).\n\n- *float* `width` the new width for the camera visible area.\n- *bool* `updateMaxDistance` if true, updates and sets the camera's max distance. Will instantly snap to the new max distance if true, otherwise the camera will attempt to zoom in to the new distance slowly. The most recent update will override any pervious updates.",
 				signature: "(float width, bool updateMaxDistance) : void"
 			},
 		]
@@ -2168,11 +2168,11 @@ export const triggerAPIs: IEntries = {
 	SetCameraVisibleAreaLength: {
 		signatures: [
 			{
-				description: "Sets the camera visible area's length. Functions as if `bool updateMaxDistance` is set to true in the next function. Should be accompanied by [SetCameraVisibleAreaWidth()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Camera0#setcameravisibleareawidth).\n\n- *float* `length` the new length for the camera visible area.",
+				description: "Sets the camera visible area's length. Functions as if `bool updateMaxDistance` is set to true in the next function. Should be accompanied by [SetCameraVisibleAreaWidth()](Trigger-API-Reference-DCEI-Functions-Camera0#setcameravisibleareawidth).\n\n- *float* `length` the new length for the camera visible area.",
 				signature: "(float length) : void"
 			},
 			{
-				description: "Sets the camera visible area's length. Should be accompanied by [SetCameraVisibleAreaWidth()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Camera0#setcameravisibleareawidth).\n\n- *float* `length` the new length for the camera visible area.\n- *bool* `updateMaxDistance` if true, updates and sets the camera's max distance. Will instantly snap to the new max distance if true, otherwise the camera will attempt to zoom in to the new distance slowly. The most recent update will override any pervious updates.",
+				description: "Sets the camera visible area's length. Should be accompanied by [SetCameraVisibleAreaWidth()](Trigger-API-Reference-DCEI-Functions-Camera0#setcameravisibleareawidth).\n\n- *float* `length` the new length for the camera visible area.\n- *bool* `updateMaxDistance` if true, updates and sets the camera's max distance. Will instantly snap to the new max distance if true, otherwise the camera will attempt to zoom in to the new distance slowly. The most recent update will override any pervious updates.",
 				signature: "(float length, bool updateMaxDistance) : void"
 			},
 		]
@@ -2188,11 +2188,11 @@ export const triggerAPIs: IEntries = {
 	SetCameraVisibleAreaWidthForPlayer: {
 		signatures: [
 			{
-				description: "Sets the camera visible area's width for the given player. Functions as if `bool updateMaxDistance` is set to true in the next function. Should be accompanied by [SetCameraVisibleAreaLengthForPlayer()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Camera0#setcameravisiblearealengthforplayer).\n\n- *int* `player` the player to set the camera for.\n- *float* `width` the new width for the camera visible area.",
+				description: "Sets the camera visible area's width for the given player. Functions as if `bool updateMaxDistance` is set to true in the next function. Should be accompanied by [SetCameraVisibleAreaLengthForPlayer()](Trigger-API-Reference-DCEI-Functions-Camera0#setcameravisiblearealengthforplayer).\n\n- *int* `player` the player to set the camera for.\n- *float* `width` the new width for the camera visible area.",
 				signature: "(int player, float width) : void"
 			},
 			{
-				description: "Sets the camera visible area's width for the given player. Should be accompanied by [SetCameraVisibleAreaLength()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Camera0#setcameravisiblearealength).\n\n- *int* `player` the player to set the camera for.\n- *float* `width` the new width for the camera visible area.\n- *bool* `updateMaxDistance` if true, updates and sets the camera's max distance immediately. Will instantly snap to the new max distance if true, otherwise the camera will attempt to zoom in to the new distance slowly. The most recent update will override any pervious updates.",
+				description: "Sets the camera visible area's width for the given player. Should be accompanied by [SetCameraVisibleAreaLength()](Trigger-API-Reference-DCEI-Functions-Camera0#setcameravisiblearealength).\n\n- *int* `player` the player to set the camera for.\n- *float* `width` the new width for the camera visible area.\n- *bool* `updateMaxDistance` if true, updates and sets the camera's max distance immediately. Will instantly snap to the new max distance if true, otherwise the camera will attempt to zoom in to the new distance slowly. The most recent update will override any pervious updates.",
 				signature: "(int player, float width, bool updateMaxDistance) : void"
 			},
 		]
@@ -2200,11 +2200,11 @@ export const triggerAPIs: IEntries = {
 	SetCameraVisibleAreaLengthForPlayer: {
 		signatures: [
 			{
-				description: "Sets the camera visible area's length for the given player. Functions as if `bool updateMaxDistance` is set to true in the next function. Should be accompanied by [SetCameraVisibleAreaWidthForPlayer()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Camera0#setcameravisibleareawidthforplayer).\n\n- *int* `player` the player to set the camera for.\n- *float* `length` the new length for the camera visible area.",
+				description: "Sets the camera visible area's length for the given player. Functions as if `bool updateMaxDistance` is set to true in the next function. Should be accompanied by [SetCameraVisibleAreaWidthForPlayer()](Trigger-API-Reference-DCEI-Functions-Camera0#setcameravisibleareawidthforplayer).\n\n- *int* `player` the player to set the camera for.\n- *float* `length` the new length for the camera visible area.",
 				signature: "(int player, float length) : void"
 			},
 			{
-				description: "Sets the camera visible area's length for the given player. Should be accompanied by [SetCameraVisibleAreaWidthForPlayer()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Camera0#setcameravisibleareawidthforplayer).\n\n- *int* `player` the player to set the camera for.\n- *float* `length` the new length for the camera visible area.\n- *bool* `updateMaxDistance` if true, updates and sets the camera's max distance. Will instantly snap to the new max distance if true, otherwise the camera will attempt to zoom in to the new distance slowly. The most recent update will override any pervious updates.",
+				description: "Sets the camera visible area's length for the given player. Should be accompanied by [SetCameraVisibleAreaWidthForPlayer()](Trigger-API-Reference-DCEI-Functions-Camera0#setcameravisibleareawidthforplayer).\n\n- *int* `player` the player to set the camera for.\n- *float* `length` the new length for the camera visible area.\n- *bool* `updateMaxDistance` if true, updates and sets the camera's max distance. Will instantly snap to the new max distance if true, otherwise the camera will attempt to zoom in to the new distance slowly. The most recent update will override any pervious updates.",
 				signature: "(int player, float length, bool updateMaxDistance) : void"
 			},
 		]
@@ -2228,7 +2228,7 @@ export const triggerAPIs: IEntries = {
 	ShowJoystick: {
 		signatures: [
 			{
-				description: "Shows the given joystick.\n\n- *int* `joystickId` the ID of the joystick to show. Use [TriggerAddJoystickEvent()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Events-Input0#triggeraddjoystickevent) or [TriggerAddJoystickEventWithJoystickOptions()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Events-Input0#triggeraddjoystickeventwithjoystickoptions) to create a joystick.",
+				description: "Shows the given joystick.\n\n- *int* `joystickId` the ID of the joystick to show. Use [TriggerAddJoystickEvent()](Trigger-API-Reference-DCEI-Events-Input0#triggeraddjoystickevent) or [TriggerAddJoystickEventWithJoystickOptions()](Trigger-API-Reference-DCEI-Events-Input0#triggeraddjoystickeventwithjoystickoptions) to create a joystick.",
 				signature: "(int joystickId) : void"
 			},
 		]
@@ -2244,7 +2244,7 @@ export const triggerAPIs: IEntries = {
 	ShowJoystickButton: {
 		signatures: [
 			{
-				description: "Shows the given joystick button. Use [TriggerAddJoystickButtonEvent()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Events-Input0#triggeraddjoystickbuttonevent) to create the joystick button.\n\n- *int* `joystickButtonId` the ID of the joystick button to show.",
+				description: "Shows the given joystick button. Use [TriggerAddJoystickButtonEvent()](Trigger-API-Reference-DCEI-Events-Input0#triggeraddjoystickbuttonevent) to create the joystick button.\n\n- *int* `joystickButtonId` the ID of the joystick button to show.",
 				signature: "(int joystickButtonId) : void"
 			},
 		]
@@ -2264,7 +2264,7 @@ export const triggerAPIs: IEntries = {
 				signature: "(string title, string message, string image) : void"
 			},
 			{
-				description: "Displays a \"big head\" message with additional options. Will not overwrite an existing big head message. You can view a list of accepted images [here](https://gist.github.com/coffee8479/063ddb5fbd710969f58499aabf295974).\n\n- *string* `title` the title of the big head message.\n- *string* `message` the text of the big head message.\n- *string* `image` the big head image. Note that specific big head images must be used.\n- *[BigHeadMessageOptions](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#bigheadmessageoptions)* `options` the additional options for a big head message.",
+				description: "Displays a \"big head\" message with additional options. Will not overwrite an existing big head message. You can view a list of accepted images [here](https://gist.github.com/coffee8479/063ddb5fbd710969f58499aabf295974).\n\n- *string* `title` the title of the big head message.\n- *string* `message` the text of the big head message.\n- *string* `image` the big head image. Note that specific big head images must be used.\n- *[BigHeadMessageOptions](Trigger-API-Reference-DCEI-Types#bigheadmessageoptions)* `options` the additional options for a big head message.",
 				signature: "(string title, string message, string image, BigHeadMessageOptions options) : void"
 			},
 		]
@@ -2309,18 +2309,18 @@ export const triggerAPIs: IEntries = {
 			},
 		]
 	},
-	SelectUnitSync: {
+	SelectUnit: {
 		signatures: [
 			{
-				description: "Selects a unit for the player.\n\n- *unit* `unit` the unit to select.",
+				description: "",
 				signature: "(unit unit) : void"
 			},
 		]
 	},
-	DeselectUnitSync: {
+	DeselectUnit: {
 		signatures: [
 			{
-				description: "Deselects a unit.\n\n- *unit* `unit` the unit to deselect.",
+				description: "",
 				signature: "(unit unit) : void"
 			},
 		]
@@ -2464,7 +2464,7 @@ export const triggerAPIs: IEntries = {
 	ShowScreenMask: {
 		signatures: [
 			{
-				description: "Shows a screen mask (overlay tint). This will block interaction with everything. This will also overwrite previous screen masks.\n\n- *float* `alpha` the alpha of the screen mask.\n- *[ScreenBackgroundOptions](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#screenbackgroundoptions)* the additional options for the screen mask.",
+				description: "Shows a screen mask (overlay tint). This will block interaction with everything. This will also overwrite previous screen masks.\n\n- *float* `alpha` the alpha of the screen mask.\n- *[ScreenBackgroundOptions](Trigger-API-Reference-DCEI-Types#screenbackgroundoptions)* the additional options for the screen mask.",
 				signature: "(float alpha, ScreenBackgroundOptions options) : void"
 			},
 		]
@@ -2496,7 +2496,7 @@ export const triggerAPIs: IEntries = {
 	PlayMusic: {
 		signatures: [
 			{
-				description: "Plays the specified song on repeat. This will replace the default music played. Music must be declared in [Music Settings](https://github.com/crunchystudio/editor-wiki/wiki/Data-Setting#music-settings).\n\n- <i>string</i> `name` the name of the music asset to play. Accepted music names:\n\n  ```\n  Battle1\n  Battle2\n  Battle3\n  Hometown1\n  Boss1\n  ```\n - <i>bool</i> `smoothTransition` if we want a smooth transition from current music to this one",
+				description: "Plays the specified song on repeat. This will replace the default music played. Music must be declared in [Music Settings](Data-Setting#music-settings).\n\n- <i>string</i> `name` the name of the music asset to play. Accepted music names:\n\n  ```\n  Battle1\n  Battle2\n  Battle3\n  Hometown1\n  Boss1\n  ```\n - <i>bool</i> `smoothTransition` if we want a smooth transition from current music to this one",
 				signature: "(string name, bool smoothTransition) : void"
 			},
 		]
@@ -2544,7 +2544,7 @@ export const triggerAPIs: IEntries = {
 	GetTranslationText: {
 		signatures: [
 			{
-				description: "Returns a localized string from localization data using the specified key. Additional parameters can be used for replacement text.\n\nYou can change what language is used in the editor in [Play Settings](https://github.com/crunchystudio/editor-wiki/wiki/Data-Play-Settings).\n\n  - <i>string</i> `key` the localization key to use.\n  - <i>Dictionary</i> `parameters` (optional) a table of replacement text keys.",
+				description: "Returns a localized string from localization data using the specified key. Additional parameters can be used for replacement text.\n\nYou can change what language is used in the editor in [Play Settings](Data-Play-Settings).\n\n  - <i>string</i> `key` the localization key to use.\n  - <i>Dictionary</i> `parameters` (optional) a table of replacement text keys.",
 				signature: "(string key, Dictionary<string, object> parameters) : string"
 			},
 		]
@@ -2600,7 +2600,7 @@ export const triggerAPIs: IEntries = {
 	NextRandomInteger: {
 		signatures: [
 			{
-				description: "Returns the next random integer between 1 and the given `max` value, given a random generator.\n\n- *object* `generator` a random generator created by [NewRandomGenerator()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Math0#newrandomgenerator).\n- *int* `max` the bounds on the value that can be generated. This number can be negative.",
+				description: "Returns the next random integer between 1 and the given `max` value, given a random generator.\n\n- *object* `generator` a random generator created by [NewRandomGenerator()](Trigger-API-Reference-DCEI-Functions-Math0#newrandomgenerator).\n- *int* `max` the bounds on the value that can be generated. This number can be negative.",
 				signature: "(object generator, int max) : int"
 			},
 		]
@@ -2632,7 +2632,7 @@ export const triggerAPIs: IEntries = {
 	SendActorAction: {
 		signatures: [
 			{
-				description: "Sends the compiled actor action to the given actor on the given unit.\n\n- *unit* `unit` the unit to send the actor action to.\n- *int* `compiledActorActionId` the actor action ID generated by [CompileActorAction()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Actor0#compileactoraction)\n- *string* `targetActorName` (optional) the actor to execute the compiled actor action. Must belong to the unit's actor scope. If no target actor is given, the unit's actor will be used instead.",
+				description: "Sends the compiled actor action to the given actor on the given unit.\n\n- *unit* `unit` the unit to send the actor action to.\n- *int* `compiledActorActionId` the actor action ID generated by [CompileActorAction()](Trigger-API-Reference-DCEI-Functions-Actor0#compileactoraction)\n- *string* `targetActorName` (optional) the actor to execute the compiled actor action. Must belong to the unit's actor scope. If no target actor is given, the unit's actor will be used instead.",
 				signature: "(unit unit, int compiledActorActionId, string targetActorName) : void"
 			},
 		]
@@ -2688,7 +2688,7 @@ export const triggerAPIs: IEntries = {
 	LoadPropLayer: {
 		signatures: [
 			{
-				description: "Loads the prop layer into memory. If prop layer has already been loaded, does nothing. Layers may need to be unloaded via [DCEI.UnloadPropLayer(string layerName)](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Terrain0#unloadproplayer) first.\n\n- *string* `layerName` the name of the layer.\n- *bool* `InitialDisplay` if true, display the prop layer when the game first loads.",
+				description: "Loads the prop layer into memory. If prop layer has already been loaded, does nothing. Layers may need to be unloaded via [DCEI.UnloadPropLayer(string layerName)](Trigger-API-Reference-DCEI-Functions-Terrain0#unloadproplayer) first.\n\n- *string* `layerName` the name of the layer.\n- *bool* `InitialDisplay` if true, display the prop layer when the game first loads.",
 				signature: "(string layerName, bool initialDisplay) : void"
 			},
 		]
@@ -2696,7 +2696,7 @@ export const triggerAPIs: IEntries = {
 	UnloadPropLayer: {
 		signatures: [
 			{
-				description: "Unloads the given prop layer from memory, preventing it from being displayed. Prop layers unloaded can be reloaded via [DCEI.LoadPropLayer(string layerName, bool initialDisplay)](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Terrain0#loadproplayer).\n\n- *string* `layerName` the name of the layer.",
+				description: "Unloads the given prop layer from memory, preventing it from being displayed. Prop layers unloaded can be reloaded via [DCEI.LoadPropLayer(string layerName, bool initialDisplay)](Trigger-API-Reference-DCEI-Functions-Terrain0#loadproplayer).\n\n- *string* `layerName` the name of the layer.",
 				signature: "(string layerName) : void"
 			},
 		]
@@ -2712,7 +2712,7 @@ export const triggerAPIs: IEntries = {
 	GetTerrainChunkPosition: {
 		signatures: [
 			{
-				description: "Returns the [3D position](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3) of a terrain chunk.\n\n- *string* `chunkName` the name of the terrain chunk.",
+				description: "Returns the [3D position](Trigger-API-Reference-DCEI-Types#float3) of a terrain chunk.\n\n- *string* `chunkName` the name of the terrain chunk.",
 				signature: "(string chunkName) : Float3"
 			},
 		]
@@ -2720,7 +2720,7 @@ export const triggerAPIs: IEntries = {
 	SetTerrainChunkPosition: {
 		signatures: [
 			{
-				description: "Sets the [position](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float2) of a terrain chunk. Returns true if the terrain chunk position was set successfully. \n\n- *string* `chunkName` the name of the terrain chunk.\n- *[Float3](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3)* `pos` the new coordinates for the center of the terrain chunk.",
+				description: "Sets the [position](Trigger-API-Reference-DCEI-Types#float2) of a terrain chunk. Returns true if the terrain chunk position was set successfully. \n\n- *string* `chunkName` the name of the terrain chunk.\n- *[Float3](Trigger-API-Reference-DCEI-Types#float3)* `pos` the new coordinates for the center of the terrain chunk.",
 				signature: "(string chunkName, Float3 pos) : bool"
 			},
 		]
@@ -2728,7 +2728,7 @@ export const triggerAPIs: IEntries = {
 	SetTerrainChunkPositionWithInterpolation: {
 		signatures: [
 			{
-				description: "Sets the [3D position](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3) of a terrain chunk while animating it to that position. Returns true if the position was set successfully.\n\n- *string* `chunkName` the name of the terrain chunk.\n- *[Float3](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3)* `pos` the new coordinates for the center of the terrain chunk.\n- *float* `duration` the time taken for the terrain chunk to reach its destination.",
+				description: "Sets the [3D position](Trigger-API-Reference-DCEI-Types#float3) of a terrain chunk while animating it to that position. Returns true if the position was set successfully.\n\n- *string* `chunkName` the name of the terrain chunk.\n- *[Float3](Trigger-API-Reference-DCEI-Types#float3)* `pos` the new coordinates for the center of the terrain chunk.\n- *float* `duration` the time taken for the terrain chunk to reach its destination.",
 				signature: "(string chunkName, Float3 pos, float duration) : bool"
 			},
 		]
@@ -2736,7 +2736,7 @@ export const triggerAPIs: IEntries = {
 	InstantiateTerrainChunk: {
 		signatures: [
 			{
-				description: "Instantiates a terrain chunk at the given location and returns the instanceId of the terrain chunk instance. Returns 0 on failure.\n\n- *string* `chunkName` the name of the terrain chunk to create an instance of.\n- *[Float3](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3)* `pos` the coordinates for the center of the terrain chunk instance.",
+				description: "Instantiates a terrain chunk at the given location and returns the instanceId of the terrain chunk instance. Returns 0 on failure.\n\n- *string* `chunkName` the name of the terrain chunk to create an instance of.\n- *[Float3](Trigger-API-Reference-DCEI-Types#float3)* `pos` the coordinates for the center of the terrain chunk instance.",
 				signature: "(string chunkName, Float3 pos) : int"
 			},
 		]
@@ -2752,7 +2752,7 @@ export const triggerAPIs: IEntries = {
 	GetTerrainChunkInstancePosition: {
 		signatures: [
 			{
-				description: "Returns the [3D position](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3) of a terrain chunk instance.\n\n- *int* `instanceId` the instanceId assigned to the terrain chunk instance.",
+				description: "Returns the [3D position](Trigger-API-Reference-DCEI-Types#float3) of a terrain chunk instance.\n\n- *int* `instanceId` the instanceId assigned to the terrain chunk instance.",
 				signature: "(int instanceId) : Float3"
 			},
 		]
@@ -2760,7 +2760,7 @@ export const triggerAPIs: IEntries = {
 	SetTerrainChunkInstancePosition: {
 		signatures: [
 			{
-				description: "Sets the [3D position](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3) of a terrain chunk instance. Returns true if the position was set successfully.\n\n- *int* `instanceId` the instanceId assigned to the terrain chunk instance.\n- *[Float3](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3)* `pos` the new coordinates for the center of the terrain chunk instance.",
+				description: "Sets the [3D position](Trigger-API-Reference-DCEI-Types#float3) of a terrain chunk instance. Returns true if the position was set successfully.\n\n- *int* `instanceId` the instanceId assigned to the terrain chunk instance.\n- *[Float3](Trigger-API-Reference-DCEI-Types#float3)* `pos` the new coordinates for the center of the terrain chunk instance.",
 				signature: "(int instanceId, Float3 pos) : bool"
 			},
 		]
@@ -2768,7 +2768,7 @@ export const triggerAPIs: IEntries = {
 	SetTerrainChunkInstancePositionWithInterpolation: {
 		signatures: [
 			{
-				description: "Sets the [3D position](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3) of a terrain chunk instance while animating it to that position. Returns true if the position was set successfully.\n\n- *int* `instanceId` the instanceId assigned to the terrain chunk instance.\n- *[Float3](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3)* `pos` the new coordinates for the center of the terrain chunk instance.\n- *float* `duration` the time taken for the terrain chunk instance to reach its destination.",
+				description: "Sets the [3D position](Trigger-API-Reference-DCEI-Types#float3) of a terrain chunk instance while animating it to that position. Returns true if the position was set successfully.\n\n- *int* `instanceId` the instanceId assigned to the terrain chunk instance.\n- *[Float3](Trigger-API-Reference-DCEI-Types#float3)* `pos` the new coordinates for the center of the terrain chunk instance.\n- *float* `duration` the time taken for the terrain chunk instance to reach its destination.",
 				signature: "(int instanceId, Float3 pos, float duration) : bool"
 			},
 		]
@@ -2805,26 +2805,26 @@ export const triggerAPIs: IEntries = {
 			},
 		]
 	},
-	GetCurrentLightColorRGB: {
+	GetCurrentLightColor: {
 		signatures: [
 			{
-				description: "Get the current light's RGB value\n\n",
+				description: "",
 				signature: "() : ColorRGB"
 			},
 		]
 	},
-	SetOverrideLightColorRGB: {
+	SetOverrideLightColor: {
 		signatures: [
 			{
-				description: "Set light color RGB value for a period of time\n\n",
+				description: "",
 				signature: "(ColorRGB color, float duration) : void"
 			},
 		]
 	},
-	SetSkyboxColorRGB: {
+	SetSkyboxColor: {
 		signatures: [
 			{
-				description: "Set skybox RGB color value for a period of time.\n\n",
+				description: "",
 				signature: "(ColorRGB color, float duration) : void"
 			},
 		]
@@ -2837,7 +2837,7 @@ export const triggerAPIs: IEntries = {
 			},
 		]
 	},
-	SetCustomLightColorRGB: {
+	SetCustomLightColor: {
 		signatures: [
 			{
 				description: "",
@@ -2861,7 +2861,7 @@ export const triggerAPIs: IEntries = {
 			},
 		]
 	},
-	GetCustomLightColorRGB: {
+	GetCustomLightColor: {
 		signatures: [
 			{
 				description: "",
@@ -2869,7 +2869,7 @@ export const triggerAPIs: IEntries = {
 			},
 		]
 	},
-	AddLineColorRGBA: {
+	AddLine: {
 		signatures: [
 			{
 				description: "",
@@ -2877,7 +2877,7 @@ export const triggerAPIs: IEntries = {
 			},
 		]
 	},
-	AddLineWithSpriteColorRGBA: {
+	AddLineWithSprite: {
 		signatures: [
 			{
 				description: "",
@@ -2896,7 +2896,7 @@ export const triggerAPIs: IEntries = {
 	MoveLineWithInterpolation: {
 		signatures: [
 			{
-				description: "Moves a line's start and end points (and thus the line itself) to new locations over the given duration.\n\n- *int* `lineId` the ID of the line to move.\n- *[Float3](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3)* `startPos` the new starting coordinates for the line.\n- *[Float3](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3)* `endPos` the new ending coordinates for the line.\n- *float* `duration` the duration of the line's movement.",
+				description: "Moves a line's start and end points (and thus the line itself) to new locations over the given duration.\n\n- *int* `lineId` the ID of the line to move.\n- *[Float3](Trigger-API-Reference-DCEI-Types#float3)* `startPos` the new starting coordinates for the line.\n- *[Float3](Trigger-API-Reference-DCEI-Types#float3)* `endPos` the new ending coordinates for the line.\n- *float* `duration` the duration of the line's movement.",
 				signature: "(int lineId, Float3 startPos, Float3 endPos, float duration) : void"
 			},
 		]
@@ -2909,7 +2909,7 @@ export const triggerAPIs: IEntries = {
 			},
 		]
 	},
-	ChangeLineColorRGBA: {
+	ChangeLineColor: {
 		signatures: [
 			{
 				description: "",
@@ -2925,7 +2925,7 @@ export const triggerAPIs: IEntries = {
 			},
 		]
 	},
-	AddGridColorRGBA: {
+	AddGrid: {
 		signatures: [
 			{
 				description: "",
@@ -2933,7 +2933,7 @@ export const triggerAPIs: IEntries = {
 			},
 		]
 	},
-	AddGridWithSpriteColorRGBA: {
+	AddGridWithSprite: {
 		signatures: [
 			{
 				description: "",
@@ -3048,7 +3048,7 @@ export const triggerAPIs: IEntries = {
 	SetFrameAlpha: {
 		signatures: [
 			{
-				description: "Sets the transparency for the given UI frame and all of its children. This option with have a compounding effect with an alpha value set by [SetBackgroundImageColor()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2). Child frames cannot be made less transparent than their parent with this function.\n\n- *Transform* `ui` the UI frame.\n- *float* `alpha` the frame transparency, from 0 to 1, where 0 is transparent and 1 is opaque.",
+				description: "Sets the transparency for the given UI frame and all of its children. This option with have a compounding effect with an alpha value set by [SetBackgroundImageColor()](Trigger-API-Reference-DCEI-Functions-Custom-UI2). Child frames cannot be made less transparent than their parent with this function.\n\n- *Transform* `ui` the UI frame.\n- *float* `alpha` the frame transparency, from 0 to 1, where 0 is transparent and 1 is opaque.",
 				signature: "(Transform ui, float alpha) : void"
 			},
 		]
@@ -3104,7 +3104,7 @@ export const triggerAPIs: IEntries = {
 	CreateGridFrame: {
 		signatures: [
 			{
-				description: "Creates a new grid. This frame will arrange child frames in a grid by determining the number of rows/columns automatically from the cellWidth and cellHeight properties. This should be followed by [SetGridCellHeight()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#setgridcellheight) and [SetGridCellWidth()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#setgridcellwidth) to set the aforementioned properties, as it does not have default values for either.\n\n- *Transform* `parent` the parent frame.",
+				description: "Creates a new grid. This frame will arrange child frames in a grid by determining the number of rows/columns automatically from the cellWidth and cellHeight properties. This should be followed by [SetGridCellHeight()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#setgridcellheight) and [SetGridCellWidth()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#setgridcellwidth) to set the aforementioned properties, as it does not have default values for either.\n\n- *Transform* `parent` the parent frame.",
 				signature: "(Transform parent) : Transform"
 			},
 		]
@@ -3160,7 +3160,7 @@ export const triggerAPIs: IEntries = {
 	CreateHScrollFrame: {
 		signatures: [
 			{
-				description: "Creates a new horizontal scrolling frame. This frame functions similarly to a [HStack](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhstack), in that it will arrange its child frames horizontally, however this frame also supports horizontal scrolling if the contents would be larger than the size of the scroll frame. Do not place content inside this frame directly, instead use [GetScrollContent()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#getscrollcontent) to fetch the content frame. By default, this frame type attempts to fill its parent size unless given explicit dimensions.\n\n- *Transform* `parent` the parent frame.",
+				description: "Creates a new horizontal scrolling frame. This frame functions similarly to a [HStack](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhstack), in that it will arrange its child frames horizontally, however this frame also supports horizontal scrolling if the contents would be larger than the size of the scroll frame. Do not place content inside this frame directly, instead use [GetScrollContent()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#getscrollcontent) to fetch the content frame. By default, this frame type attempts to fill its parent size unless given explicit dimensions.\n\n- *Transform* `parent` the parent frame.",
 				signature: "(Transform parent) : Transform"
 			},
 		]
@@ -3168,7 +3168,7 @@ export const triggerAPIs: IEntries = {
 	CreateVScrollFrame: {
 		signatures: [
 			{
-				description: "Creates a new vertically scrolling frame. This frame functions similarly to a [VStack](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvstack), in that it will arrange its child frames vertically, however this frame also supports vertical scrolling if the contents would be larger than the size of the scroll frame. Do not place content inside this frame directly, instead use [GetScrollContent()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#getscrollcontent) to fetch the content frame. By default, this frame type attempts to fill its parent size unless given explicit dimensions.\n\n- *Transform* `parent` the parent frame.",
+				description: "Creates a new vertically scrolling frame. This frame functions similarly to a [VStack](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvstack), in that it will arrange its child frames vertically, however this frame also supports vertical scrolling if the contents would be larger than the size of the scroll frame. Do not place content inside this frame directly, instead use [GetScrollContent()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#getscrollcontent) to fetch the content frame. By default, this frame type attempts to fill its parent size unless given explicit dimensions.\n\n- *Transform* `parent` the parent frame.",
 				signature: "(Transform parent) : Transform"
 			},
 		]
@@ -3176,7 +3176,7 @@ export const triggerAPIs: IEntries = {
 	CreateScrollFrame: {
 		signatures: [
 			{
-				description: "Creates a horizontally and vertically scrolling frame. Useful for making scrollable maps. Do not place content inside this frame directly, instead use [GetScrollContent()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#getscrollcontent)] to fetch the content frame. By default, this frame type attempts to fill its parent size unless given explicit dimensions.\n\n- *Transform* `parent` the parent frame.",
+				description: "Creates a horizontally and vertically scrolling frame. Useful for making scrollable maps. Do not place content inside this frame directly, instead use [GetScrollContent()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#getscrollcontent)] to fetch the content frame. By default, this frame type attempts to fill its parent size unless given explicit dimensions.\n\n- *Transform* `parent` the parent frame.",
 				signature: "(Transform parent) : Transform"
 			},
 		]
@@ -3256,7 +3256,7 @@ export const triggerAPIs: IEntries = {
 	GetFrameState: {
 		signatures: [
 			{
-				description: "Returns the XML UI [state](https://github.com/funovus/editor-wiki/wiki/Ui-XML-State) as a table for the given UI element. Updating the table values in script will update the state of the UI element.\n\n- *Transform* `ui` the UI frame to get the state of.",
+				description: "Returns the XML UI [state](Ui-XML-State) as a table for the given UI element. Updating the table values in script will update the state of the UI element.\n\n- *Transform* `ui` the UI frame to get the state of.",
 				signature: "(Transform ui) : object"
 			},
 		]
@@ -3336,7 +3336,7 @@ export const triggerAPIs: IEntries = {
 	AnimateCameraFrameViewportPosition: {
 		signatures: [
 			{
-				description: "Animates a camera frame UI to a new position. Returns the UI animation for use in [SetAnimationLoops()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#setanimationloops) and [StopAnimationLoops()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops).\n\n- *Transform* `ui` the camera frame UI to set the size of.\n- *int* `x` the new X coordinate.\n- *int* `y` the new Y coordinate.\n- *int* `z` the new Z coordinate.\n- *float* `duration` the duration of the camera frame animation. A duration of 0 will make the animation instant.\n- *string* `ease` the easing function to use for the animation. See https://easings.net/en for examples. Accepted values:\n\n  ```\n  Linear\n  InSine, OutSine, InOutSine\n  InQuad, OutQuad, InOutQuad\n  InCubic, OutCubic, InOutCubic\n  InQuart, OutQuart, InOutQuart\n  InQuint, OutQuint, InOutQuint\n  InExpo, OutExpo, InOutExpo\n  InCirc, OutCirc, InOutCirc\n  InElastic, OutElastic, InOutElastic\n  InBack, OutBack, InOutBack\n  InBounce, OutBounce, InOutBounce\n  Flash, InFlash, OutFlash, InOutFlash\n  ```",
+				description: "Animates a camera frame UI to a new position. Returns the UI animation for use in [SetAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#setanimationloops) and [StopAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops).\n\n- *Transform* `ui` the camera frame UI to set the size of.\n- *int* `x` the new X coordinate.\n- *int* `y` the new Y coordinate.\n- *int* `z` the new Z coordinate.\n- *float* `duration` the duration of the camera frame animation. A duration of 0 will make the animation instant.\n- *string* `ease` the easing function to use for the animation. See https://easings.net/en for examples. Accepted values:\n\n  ```\n  Linear\n  InSine, OutSine, InOutSine\n  InQuad, OutQuad, InOutQuad\n  InCubic, OutCubic, InOutCubic\n  InQuart, OutQuart, InOutQuart\n  InQuint, OutQuint, InOutQuint\n  InExpo, OutExpo, InOutExpo\n  InCirc, OutCirc, InOutCirc\n  InElastic, OutElastic, InOutElastic\n  InBack, OutBack, InOutBack\n  InBounce, OutBounce, InOutBounce\n  Flash, InFlash, OutFlash, InOutFlash\n  ```",
 				signature: "(Transform ui, float x, float y, float z, float duration, string ease) : Tweener"
 			},
 		]
@@ -3344,7 +3344,7 @@ export const triggerAPIs: IEntries = {
 	AnimateCameraFrameViewportRotation: {
 		signatures: [
 			{
-				description: "Animates a camera frame UI to a new rotation. Returns the UI animation for use in [SetAnimationLoops()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#setanimationloops) and [StopAnimationLoops()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops).\n\n- *Transform* `ui` the camera frame UI to set the rotation of.\n- *int* `x` the rotation about the X axis in degrees. A value of 180 will make the camera face backwards and be flipped vertically.\n- *int* `y` the rotation about the Y axis in degrees. A value of 180 will make the camera face backwards.\n- *int* `z` the rotation about the Z axis rotation in degrees. A value of 180 will make the camera be flipped vertically.\n- *float* `duration` the duration of the camera frame animation. A duration of 0 will make the animation instant.\n- *string* `ease` the easing function to use for the animation. See https://easings.net/en for examples. Accepted values:\n\n  ```\n  Linear\n  InSine, OutSine, InOutSine\n  InQuad, OutQuad, InOutQuad\n  InCubic, OutCubic, InOutCubic\n  InQuart, OutQuart, InOutQuart\n  InQuint, OutQuint, InOutQuint\n  InExpo, OutExpo, InOutExpo\n  InCirc, OutCirc, InOutCirc\n  InElastic, OutElastic, InOutElastic\n  InBack, OutBack, InOutBack\n  InBounce, OutBounce, InOutBounce\n  Flash, InFlash, OutFlash, InOutFlash\n  ```",
+				description: "Animates a camera frame UI to a new rotation. Returns the UI animation for use in [SetAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#setanimationloops) and [StopAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops).\n\n- *Transform* `ui` the camera frame UI to set the rotation of.\n- *int* `x` the rotation about the X axis in degrees. A value of 180 will make the camera face backwards and be flipped vertically.\n- *int* `y` the rotation about the Y axis in degrees. A value of 180 will make the camera face backwards.\n- *int* `z` the rotation about the Z axis rotation in degrees. A value of 180 will make the camera be flipped vertically.\n- *float* `duration` the duration of the camera frame animation. A duration of 0 will make the animation instant.\n- *string* `ease` the easing function to use for the animation. See https://easings.net/en for examples. Accepted values:\n\n  ```\n  Linear\n  InSine, OutSine, InOutSine\n  InQuad, OutQuad, InOutQuad\n  InCubic, OutCubic, InOutCubic\n  InQuart, OutQuart, InOutQuart\n  InQuint, OutQuint, InOutQuint\n  InExpo, OutExpo, InOutExpo\n  InCirc, OutCirc, InOutCirc\n  InElastic, OutElastic, InOutElastic\n  InBack, OutBack, InOutBack\n  InBounce, OutBounce, InOutBounce\n  Flash, InFlash, OutFlash, InOutFlash\n  ```",
 				signature: "(Transform ui, float x, float y, float z, float duration, string ease) : Tweener"
 			},
 		]
@@ -3352,7 +3352,7 @@ export const triggerAPIs: IEntries = {
 	AnimateCameraFrameOrthographicViewportSize: {
 		signatures: [
 			{
-				description: "Animates a camera frame UI to a new orthographic size. Returns the UI animation for use in [SetAnimationLoops()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#setanimationloops) and [StopAnimationLoops()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops).\n\n- *Transform* `ui` the camera frame UI to set the rotation of.\n- *int* `size` the new orthographic size.\n- *float* `duration` the duration of the camera frame animation. A duration of 0 will make the animation instant.\n- *string* `ease` the easing function to use for the animation. See https://easings.net/en for examples. Accepted values:\n\n  ```\n  Linear\n  InSine, OutSine, InOutSine\n  InQuad, OutQuad, InOutQuad\n  InCubic, OutCubic, InOutCubic\n  InQuart, OutQuart, InOutQuart\n  InQuint, OutQuint, InOutQuint\n  InExpo, OutExpo, InOutExpo\n  InCirc, OutCirc, InOutCirc\n  InElastic, OutElastic, InOutElastic\n  InBack, OutBack, InOutBack\n  InBounce, OutBounce, InOutBounce\n  Flash, InFlash, OutFlash, InOutFlash\n  ```",
+				description: "Animates a camera frame UI to a new orthographic size. Returns the UI animation for use in [SetAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#setanimationloops) and [StopAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops).\n\n- *Transform* `ui` the camera frame UI to set the rotation of.\n- *int* `size` the new orthographic size.\n- *float* `duration` the duration of the camera frame animation. A duration of 0 will make the animation instant.\n- *string* `ease` the easing function to use for the animation. See https://easings.net/en for examples. Accepted values:\n\n  ```\n  Linear\n  InSine, OutSine, InOutSine\n  InQuad, OutQuad, InOutQuad\n  InCubic, OutCubic, InOutCubic\n  InQuart, OutQuart, InOutQuart\n  InQuint, OutQuint, InOutQuint\n  InExpo, OutExpo, InOutExpo\n  InCirc, OutCirc, InOutCirc\n  InElastic, OutElastic, InOutElastic\n  InBack, OutBack, InOutBack\n  InBounce, OutBounce, InOutBounce\n  Flash, InFlash, OutFlash, InOutFlash\n  ```",
 				signature: "(Transform ui, float size, float duration, string ease) : Tweener"
 			},
 		]
@@ -3365,7 +3365,7 @@ export const triggerAPIs: IEntries = {
 			},
 		]
 	},
-	SetCameraFrameBackgroundColorRGBA: {
+	SetCameraFrameBackgroundColor: {
 		signatures: [
 			{
 				description: "",
@@ -3397,7 +3397,7 @@ export const triggerAPIs: IEntries = {
 			},
 		]
 	},
-	SetCameraFrameEffectColorRGB: {
+	SetCameraFrameEffectColor: {
 		signatures: [
 			{
 				description: "",
@@ -3416,7 +3416,7 @@ export const triggerAPIs: IEntries = {
 	SetScrollFrameScrollPosition: {
 		signatures: [
 			{
-				description: "Sets the scroll position for an [HScroll](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhscroll) or [VScroll](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvscroll) frames.\n\n- *Transform* `ui` the scroll frame (not the scroll content frame).\n- *float* `position` the offset to set the scroll to.",
+				description: "Sets the scroll position for an [HScroll](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhscroll) or [VScroll](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvscroll) frames.\n\n- *Transform* `ui` the scroll frame (not the scroll content frame).\n- *float* `position` the offset to set the scroll to.",
 				signature: "(Transform ui, float position) : void"
 			},
 		]
@@ -3432,7 +3432,7 @@ export const triggerAPIs: IEntries = {
 	SetScrollFrameScrollPosition2D: {
 		signatures: [
 			{
-				description: "Sets the position of a [Scroll](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newscroll) frame.\n\n- *Transform* `ui` the scroll frame (not the scroll content frame).\n- *[Float2](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float2)* `position` the new scroll position.",
+				description: "Sets the position of a [Scroll](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newscroll) frame.\n\n- *Transform* `ui` the scroll frame (not the scroll content frame).\n- *[Float2](Trigger-API-Reference-DCEI-Types#float2)* `position` the new scroll position.",
 				signature: "(Transform ui, Float2 position) : void"
 			},
 		]
@@ -3440,7 +3440,7 @@ export const triggerAPIs: IEntries = {
 	GetScrollFrameScrollPosition2D: {
 		signatures: [
 			{
-				description: "Returns the position of a [Scroll](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newscroll) frame.\n\n- *Transform* `ui` the scroll frame (not the scroll content frame).",
+				description: "Returns the position of a [Scroll](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newscroll) frame.\n\n- *Transform* `ui` the scroll frame (not the scroll content frame).",
 				signature: "(Transform ui) : Float2"
 			},
 		]
@@ -3549,7 +3549,7 @@ export const triggerAPIs: IEntries = {
 			},
 		]
 	},
-	SetTextFrameColorRGB: {
+	SetTextFrameColor: {
 		signatures: [
 			{
 				description: "",
@@ -3581,7 +3581,7 @@ export const triggerAPIs: IEntries = {
 			},
 		]
 	},
-	SetTextFrameOutlineColorRGBA: {
+	SetTextFrameOutlineColor: {
 		signatures: [
 			{
 				description: "",
@@ -3613,7 +3613,7 @@ export const triggerAPIs: IEntries = {
 			},
 		]
 	},
-	SetTextFrameShadowColorRGBA: {
+	SetTextFrameShadowColor: {
 		signatures: [
 			{
 				description: "",
@@ -3661,7 +3661,7 @@ export const triggerAPIs: IEntries = {
 			},
 		]
 	},
-	SetInputFrameColorRGB: {
+	SetInputFrameColor: {
 		signatures: [
 			{
 				description: "",
@@ -3693,7 +3693,7 @@ export const triggerAPIs: IEntries = {
 			},
 		]
 	},
-	SetInputFramePlaceholderColorRGB: {
+	SetInputFramePlaceholderColor: {
 		signatures: [
 			{
 				description: "",
@@ -3725,7 +3725,7 @@ export const triggerAPIs: IEntries = {
 			},
 		]
 	},
-	SetUserInputTextFrameColorRGB: {
+	SetUserInputTextFrameColor: {
 		signatures: [
 			{
 				description: "",
@@ -3768,7 +3768,7 @@ export const triggerAPIs: IEntries = {
 	SetFrameMaxSize: {
 		signatures: [
 			{
-				description: "Sets the maximum size of a frame. The frame will still shrink to fit its content if smaller than this maximum size.\n\nCan be used with [text](#newtext) frames to create dynamic text scaling (with [DCEI.SetTextFontSizeMin](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextfontsizemin)/[DCEI.SetTextFontSizeMax](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextfontsizemax)).\n\n- <i>Transform</i> `ui` the frame to adjust.\n- <i>float</i> `width` the new maximum width of the frame.\n- <i>float</i> `height` the new maximum height of the frame.",
+				description: "Sets the maximum size of a frame. The frame will still shrink to fit its content if smaller than this maximum size.\n\nCan be used with [text](#newtext) frames to create dynamic text scaling (with [DCEI.SetTextFontSizeMin](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextfontsizemin)/[DCEI.SetTextFontSizeMax](Trigger-API-Reference-DCEI-Functions-Custom-UI1#settextfontsizemax)).\n\n- <i>Transform</i> `ui` the frame to adjust.\n- <i>float</i> `width` the new maximum width of the frame.\n- <i>float</i> `height` the new maximum height of the frame.",
 				signature: "(Transform ui, float width, float height) : void"
 			},
 		]
@@ -3880,7 +3880,7 @@ export const triggerAPIs: IEntries = {
 	SetFrameSpacing: {
 		signatures: [
 			{
-				description: "Sets the spacing between child elements for a UI frame. This function affects frames that automatically position their children, such as stacks or scrolls. For scrolls, this function should be called on the content frame returned by [DCEI.GetScrollContent()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#getscrollcontent).\n\n- *Transform* `ui` the frame to set spacing for.\n- *float* `spacing` the spacing to set.",
+				description: "Sets the spacing between child elements for a UI frame. This function affects frames that automatically position their children, such as stacks or scrolls. For scrolls, this function should be called on the content frame returned by [DCEI.GetScrollContent()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#getscrollcontent).\n\n- *Transform* `ui` the frame to set spacing for.\n- *float* `spacing` the spacing to set.",
 				signature: "(Transform ui, float spacing) : void"
 			},
 		]
@@ -3984,7 +3984,7 @@ export const triggerAPIs: IEntries = {
 	SetFrameReverseChildrenFrameOrder: {
 		signatures: [
 			{
-				description: "Reverses the order in which frames are added to a [HStack](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhstack), [VStack](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvstack), [HScroll](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhscroll), or [VScroll](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvscroll). This will affect newly added child frames as well as any child frames that have already been added.\n\n- *Transform* `ui` the frame to reverse the layout order for.\n- *bool* `value` if true, reverses the layout order.",
+				description: "Reverses the order in which frames are added to a [HStack](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhstack), [VStack](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvstack), [HScroll](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhscroll), or [VScroll](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvscroll). This will affect newly added child frames as well as any child frames that have already been added.\n\n- *Transform* `ui` the frame to reverse the layout order for.\n- *bool* `value` if true, reverses the layout order.",
 				signature: "(Transform ui, bool value) : void"
 			},
 		]
@@ -4000,7 +4000,7 @@ export const triggerAPIs: IEntries = {
 	SetFrameImageExpression: {
 		signatures: [
 			{
-				description: "Sets the background image of a frame to the given expression. Expressions use data bound by [DCEI.BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) or [BindUnit()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit).\n\n- *Transform* `ui` the frame to set the background image for.\n- *string* `expression` the expression.",
+				description: "Sets the background image of a frame to the given expression. Expressions use data bound by [DCEI.BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) or [BindUnit()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit).\n\n- *Transform* `ui` the frame to set the background image for.\n- *string* `expression` the expression.",
 				signature: "(Transform ui, string expression) : void"
 			},
 		]
@@ -4008,7 +4008,7 @@ export const triggerAPIs: IEntries = {
 	SetFrameImageGrayScaleExpression: {
 		signatures: [
 			{
-				description: "Sets the background image of a frame to the given expression in gray scale. Expressions use data bound by [DCEI.BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) or [BindUnit()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit).\n\n- *Transform* `ui` the frame to set the background image for.\n- *string* `expression` the expression. The expression should evaluate out to a `0` or `1`, corresponding to a `false` or `true`, respectively. Does not accept `true` or `false` by itself.",
+				description: "Sets the background image of a frame to the given expression in gray scale. Expressions use data bound by [DCEI.BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) or [BindUnit()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit).\n\n- *Transform* `ui` the frame to set the background image for.\n- *string* `expression` the expression. The expression should evaluate out to a `0` or `1`, corresponding to a `false` or `true`, respectively. Does not accept `true` or `false` by itself.",
 				signature: "(Transform ui, string expression) : void"
 			},
 		]
@@ -4016,7 +4016,7 @@ export const triggerAPIs: IEntries = {
 	SetButtonFrameEnableExpression: {
 		signatures: [
 			{
-				description: "Sets an expression to enable a button. Expressions use data bound by [DCEI.BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) or [BindUnit()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit).\n\n- *Transform* `ui` the button to enable.\n- *string* `expression` the expression. The expression should evaluate out to a `0` or `1`, corresponding to a `false` or `true`, respectively. Does not accept `true` or `false` by itself.",
+				description: "Sets an expression to enable a button. Expressions use data bound by [DCEI.BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) or [BindUnit()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit).\n\n- *Transform* `ui` the button to enable.\n- *string* `expression` the expression. The expression should evaluate out to a `0` or `1`, corresponding to a `false` or `true`, respectively. Does not accept `true` or `false` by itself.",
 				signature: "(Transform ui, string expression) : void"
 			},
 		]
@@ -4032,7 +4032,7 @@ export const triggerAPIs: IEntries = {
 	SetFramePixelsPerUnitMultiplier: {
 		signatures: [
 			{
-				description: "Sets the pixels per unit multiplier for a UI frame. This multiplier is the ratio between screen units and image pixels. This can be used to adjust the tiling resolution of frames using [DCEI.SetBackgroundImageTiled()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagetiled) and the edge/corner resolution of nineslice textures.\n\n- *Transform* `ui` the frame to set the multiplier for.\n- *float* `pixelsPerUnitMultiplier` the pixels per unit multiplier.",
+				description: "Sets the pixels per unit multiplier for a UI frame. This multiplier is the ratio between screen units and image pixels. This can be used to adjust the tiling resolution of frames using [DCEI.SetBackgroundImageTiled()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagetiled) and the edge/corner resolution of nineslice textures.\n\n- *Transform* `ui` the frame to set the multiplier for.\n- *float* `pixelsPerUnitMultiplier` the pixels per unit multiplier.",
 				signature: "(Transform ui, float pixelsPerUnitMultiplier) : void"
 			},
 		]
@@ -4088,7 +4088,7 @@ export const triggerAPIs: IEntries = {
 	SetFrameImageFillAmountExpression: {
 		signatures: [
 			{
-				description: "Sets the fill amount for the background image. Expressions use data bound by [DCEI.BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) or [BindUnit()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit).\n\n- *Transform* `ui` the frame to set the background image fill amount for.\n- *string* `expression` an expression for the fill amount (between 0 and 1).\n- *bool* `inverse` if true, inverts the fill amount (does 1-expression).",
+				description: "Sets the fill amount for the background image. Expressions use data bound by [DCEI.BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) or [BindUnit()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit).\n\n- *Transform* `ui` the frame to set the background image fill amount for.\n- *string* `expression` an expression for the fill amount (between 0 and 1).\n- *bool* `inverse` if true, inverts the fill amount (does 1-expression).",
 				signature: "(Transform ui, string expression, bool inverse) : void"
 			},
 		]
@@ -4096,7 +4096,7 @@ export const triggerAPIs: IEntries = {
 	SetFrameWidthExpression: {
 		signatures: [
 			{
-				description: "Sets the width of a UI frame. Expressions use data bound by [DCEI.BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) or [BindUnit()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit).\n\n- *Transform* `ui` the frame to set the width for.\n- *string* `expression` an expression for the width.",
+				description: "Sets the width of a UI frame. Expressions use data bound by [DCEI.BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) or [BindUnit()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit).\n\n- *Transform* `ui` the frame to set the width for.\n- *string* `expression` an expression for the width.",
 				signature: "(Transform ui, string expression) : void"
 			},
 		]
@@ -4104,12 +4104,12 @@ export const triggerAPIs: IEntries = {
 	SetFrameHeightExpression: {
 		signatures: [
 			{
-				description: "Sets the height of a UI frame. Expressions use data bound by [DCEI.BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) or [BindUnit()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit).\n\n- *Transform* `ui` the frame to set the height for.\n- *string* `expression` an expression for the height.",
+				description: "Sets the height of a UI frame. Expressions use data bound by [DCEI.BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) or [BindUnit()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit).\n\n- *Transform* `ui` the frame to set the height for.\n- *string* `expression` an expression for the height.",
 				signature: "(Transform ui, string expression) : void"
 			},
 		]
 	},
-	SetFrameImageColorRGBA: {
+	SetFrameImageColor: {
 		signatures: [
 			{
 				description: "",
@@ -4120,7 +4120,7 @@ export const triggerAPIs: IEntries = {
 	SetFrameImageColorExpression: {
 		signatures: [
 			{
-				description: "Applies a tint color to the frame using RGBA values (valid values are between 0 and 1). Note that frames without background images can be tinted a solid color. Alpha 1 is completely opaque, alpha 0 is completely transparent. Expressions use data bound by [DCEI.BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) or [BindUnit()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit).\n\n- <i>Transform</i> `ui` the frame to tint.\n- <i>float</i> `r` an expression for the red value of the tint color (between 0 and 1).\n- <i>float</i> `g` an expression for the green value of the tint color (between 0 and 1).\n- <i>float</i> `b` an expression for the blue value of the tint color (between 0 and 1).\n- <i>float</i> `a` an expression for the alpha value of the tint color (between 0 and 1).",
+				description: "Applies a tint color to the frame using RGBA values (valid values are between 0 and 1). Note that frames without background images can be tinted a solid color. Alpha 1 is completely opaque, alpha 0 is completely transparent. Expressions use data bound by [DCEI.BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) or [BindUnit()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit).\n\n- <i>Transform</i> `ui` the frame to tint.\n- <i>float</i> `r` an expression for the red value of the tint color (between 0 and 1).\n- <i>float</i> `g` an expression for the green value of the tint color (between 0 and 1).\n- <i>float</i> `b` an expression for the blue value of the tint color (between 0 and 1).\n- <i>float</i> `a` an expression for the alpha value of the tint color (between 0 and 1).",
 				signature: "(Transform ui, string r, string g, string b, string a) : void"
 			},
 		]
@@ -4197,7 +4197,7 @@ export const triggerAPIs: IEntries = {
 			},
 		]
 	},
-	SetFrameTooltipTextColorRGB: {
+	SetFrameTooltipTextColor: {
 		signatures: [
 			{
 				description: "",
@@ -4208,7 +4208,7 @@ export const triggerAPIs: IEntries = {
 	SetOnDownCallback: {
 		signatures: [
 			{
-				description: "This event triggers when the given button is pressed down. This can feel more responsive than [DCEI.SetOnUpCallback()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setonupcallback).\n\n- *Transform* `ui` the button that triggers the event.\n- *object* `callback` the callback function that is called when the event is triggered.",
+				description: "This event triggers when the given button is pressed down. This can feel more responsive than [DCEI.SetOnUpCallback()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setonupcallback).\n\n- *Transform* `ui` the button that triggers the event.\n- *object* `callback` the callback function that is called when the event is triggered.",
 				signature: "(Transform ui, object callback) : void"
 			},
 		]
@@ -4216,7 +4216,7 @@ export const triggerAPIs: IEntries = {
 	SetOnUpCallback: {
 		signatures: [
 			{
-				description: "This event triggers when the given button press is released. This is functionally similar to [DCEI.SetOnClickCallback()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setonclickcallback) but the event will fire regardless of input position when the button is released.\n\nThis can be combined with [DCEI.SetOnDownCallback](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setondowncallback) to make something happen when a button is held down.\n\n- *Transform* `ui` the button that triggers the event.\n- *object* `callback` the callback function that is called when the event is triggered.",
+				description: "This event triggers when the given button press is released. This is functionally similar to [DCEI.SetOnClickCallback()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setonclickcallback) but the event will fire regardless of input position when the button is released.\n\nThis can be combined with [DCEI.SetOnDownCallback](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setondowncallback) to make something happen when a button is held down.\n\n- *Transform* `ui` the button that triggers the event.\n- *object* `callback` the callback function that is called when the event is triggered.",
 				signature: "(Transform ui, object callback) : void"
 			},
 		]
@@ -4224,7 +4224,7 @@ export const triggerAPIs: IEntries = {
 	SetOnClickCallback: {
 		signatures: [
 			{
-				description: "This event triggers when the specified UI button frame is clicked. This is functionally similar to [DCEI.SetOnUpCallback()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setonupcallback) with one key difference--this event will only fire if the input position is still over the button when released.\n\n- *Transform* `ui` the button that triggers the event.\n- *object* `callback` the callback function that is called when the event is triggered.",
+				description: "This event triggers when the specified UI button frame is clicked. This is functionally similar to [DCEI.SetOnUpCallback()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setonupcallback) with one key difference--this event will only fire if the input position is still over the button when released.\n\n- *Transform* `ui` the button that triggers the event.\n- *object* `callback` the callback function that is called when the event is triggered.",
 				signature: "(Transform ui, object callback) : void"
 			},
 		]
@@ -4248,7 +4248,7 @@ export const triggerAPIs: IEntries = {
 	SetButtonFrameEnable: {
 		signatures: [
 			{
-				description: "Enables or disables a button. Disabled buttons don't accept mouse input and have their background image tinted darker unless given a [disabled button background image](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#setdisabledbuttonbackgroundimage).\n\n- *Transform* `ui` the button frame.\n- *bool* `enable` if true, enables the button. This is true by default for newly created buttons.",
+				description: "Enables or disables a button. Disabled buttons don't accept mouse input and have their background image tinted darker unless given a [disabled button background image](Trigger-API-Reference-DCEI-Functions-Custom-UI3#setdisabledbuttonbackgroundimage).\n\n- *Transform* `ui` the button frame.\n- *bool* `enable` if true, enables the button. This is true by default for newly created buttons.",
 				signature: "(Transform ui, bool enable) : void"
 			},
 		]
@@ -4304,7 +4304,7 @@ export const triggerAPIs: IEntries = {
 	SetFrameActive: {
 		signatures: [
 			{
-				description: "Sets whether the given UI frame and its children are active. Inactive frames are not displayed.\n\nCreating new UI frames under inactive parent frames can cause issues and should be avoided. You can use [DCEI.UpdateUi()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#updateui) to safely create new frames under inactive parents.\n\n- *Transform* `ui` the UI frame to set the status of.\n- *bool* `value` if true, sets the frame to active. Newly created frames are active by default.",
+				description: "Sets whether the given UI frame and its children are active. Inactive frames are not displayed.\n\nCreating new UI frames under inactive parent frames can cause issues and should be avoided. You can use [DCEI.UpdateUi()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#updateui) to safely create new frames under inactive parents.\n\n- *Transform* `ui` the UI frame to set the status of.\n- *bool* `value` if true, sets the frame to active. Newly created frames are active by default.",
 				signature: "(Transform ui, bool value) : void"
 			},
 		]
@@ -4312,7 +4312,7 @@ export const triggerAPIs: IEntries = {
 	SetFrameBlockInput: {
 		signatures: [
 			{
-				description: "Makes a UI frame block all input. Requires a [background image](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimage) to be set (but it can be made [invisible](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagecolor)).\n\n- <i>Transform</i> `ui` the frame to adjust.\n- <i>boolean</i> `value` whether or not the frame blocks input.",
+				description: "Makes a UI frame block all input. Requires a [background image](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimage) to be set (but it can be made [invisible](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagecolor)).\n\n- <i>Transform</i> `ui` the frame to adjust.\n- <i>boolean</i> `value` whether or not the frame blocks input.",
 				signature: "(Transform ui, bool value) : void"
 			},
 		]
@@ -4472,7 +4472,7 @@ export const triggerAPIs: IEntries = {
 	GetFramePosition3D: {
 		signatures: [
 			{
-				description: "Returns the [3D Position](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3) of a UI frame. Similar to other UI getters, you may need to wait a frame after any UI adjustments to get the latest position.\n\n- *Transform* `ui` the button to get the position of.",
+				description: "Returns the [3D Position](Trigger-API-Reference-DCEI-Types#float3) of a UI frame. Similar to other UI getters, you may need to wait a frame after any UI adjustments to get the latest position.\n\n- *Transform* `ui` the button to get the position of.",
 				signature: "(Transform ui) : Float3"
 			},
 		]
@@ -4496,7 +4496,7 @@ export const triggerAPIs: IEntries = {
 	SetFrameAnimationLoops: {
 		signatures: [
 			{
-				description: "Plays a given UI animation a specified number of loops.\n\n- *Tweener* `tweener` the UI animation.\n- *int* `loops` the number of loops to play. If loops is set to -1 it will loop infinitely, until stopped with [DCEI.StopAnimationLoops()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops).\n- *string* `loopType` the type of loop. Options:\n```\nRestart - restarts animation from beginning for each loop.\nYoyo - animates forwards then backwards, alternating for each loop.\nIncremental - each loop is incrementally executed (useful for animating clock hands).\n```",
+				description: "Plays a given UI animation a specified number of loops.\n\n- *Tweener* `tweener` the UI animation.\n- *int* `loops` the number of loops to play. If loops is set to -1 it will loop infinitely, until stopped with [DCEI.StopAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops).\n- *string* `loopType` the type of loop. Options:\n```\nRestart - restarts animation from beginning for each loop.\nYoyo - animates forwards then backwards, alternating for each loop.\nIncremental - each loop is incrementally executed (useful for animating clock hands).\n```",
 				signature: "(Tweener tweener, int loops, string loopType) : void"
 			},
 		]
@@ -4512,7 +4512,7 @@ export const triggerAPIs: IEntries = {
 	AnimateFrameScale: {
 		signatures: [
 			{
-				description: "Animates a UI frame's scale over time.\n\n- <i>Transform</i> `ui` which frame to animate.\n- *[Float3](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3)* `start` the initial scale of the frame animation as `{x = 1, y = 1, z = 1}`.\n- *[Float3](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3)* `end` the final scale of the frame animation as `{x = 1, y = 1, z = 1}`.\n- <i>float</i> `duration` the duration of the animation.\n- <i>string</i> `ease` the easing function to use for the animation. See https://easings.net/en for examples. Accepted values:\n\n  ```\n  Linear\n  InSine, OutSine, InOutSine\n  InQuad, OutQuad, InOutQuad\n  InCubic, OutCubic, InOutCubic\n  InQuart, OutQuart, InOutQuart\n  InQuint, OutQuint, InOutQuint\n  InExpo, OutExpo, InOutExpo\n  InCirc, OutCirc, InOutCirc\n  InElastic, OutElastic, InOutElastic\n  InBack, OutBack, InOutBack\n  InBounce, OutBounce, InOutBounce\n  Flash, InFlash, OutFlash, InOutFlash\n  ```",
+				description: "Animates a UI frame's scale over time.\n\n- <i>Transform</i> `ui` which frame to animate.\n- *[Float3](Trigger-API-Reference-DCEI-Types#float3)* `start` the initial scale of the frame animation as `{x = 1, y = 1, z = 1}`.\n- *[Float3](Trigger-API-Reference-DCEI-Types#float3)* `end` the final scale of the frame animation as `{x = 1, y = 1, z = 1}`.\n- <i>float</i> `duration` the duration of the animation.\n- <i>string</i> `ease` the easing function to use for the animation. See https://easings.net/en for examples. Accepted values:\n\n  ```\n  Linear\n  InSine, OutSine, InOutSine\n  InQuad, OutQuad, InOutQuad\n  InCubic, OutCubic, InOutCubic\n  InQuart, OutQuart, InOutQuart\n  InQuint, OutQuint, InOutQuint\n  InExpo, OutExpo, InOutExpo\n  InCirc, OutCirc, InOutCirc\n  InElastic, OutElastic, InOutElastic\n  InBack, OutBack, InOutBack\n  InBounce, OutBounce, InOutBounce\n  Flash, InFlash, OutFlash, InOutFlash\n  ```",
 				signature: "(Transform ui, Float3 start, Float3 end, float duration, string ease) : Tweener"
 			},
 		]
@@ -4528,7 +4528,7 @@ export const triggerAPIs: IEntries = {
 	AnimateFrameRotation: {
 		signatures: [
 			{
-				description: "Animates a UI frame's rotation.\n\n- *Transform* `ui` the UI frame to animate the rotation for.\n- *[Float3](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3)* `start` the starting rotation.\n- *[Float3](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3)* `end` the ending rotation.\n- *float* `duration` the duration of the animation.\n- *string* `ease` the easing function to use for the animation. See https://easings.net/en for examples. Accepted values:\n\n  ```\n  Linear\n  InSine, OutSine, InOutSine\n  InQuad, OutQuad, InOutQuad\n  InCubic, OutCubic, InOutCubic\n  InQuart, OutQuart, InOutQuart\n  InQuint, OutQuint, InOutQuint\n  InExpo, OutExpo, InOutExpo\n  InCirc, OutCirc, InOutCirc\n  InElastic, OutElastic, InOutElastic\n  InBack, OutBack, InOutBack\n  InBounce, OutBounce, InOutBounce\n  Flash, InFlash, OutFlash, InOutFlash\n  ```",
+				description: "Animates a UI frame's rotation.\n\n- *Transform* `ui` the UI frame to animate the rotation for.\n- *[Float3](Trigger-API-Reference-DCEI-Types#float3)* `start` the starting rotation.\n- *[Float3](Trigger-API-Reference-DCEI-Types#float3)* `end` the ending rotation.\n- *float* `duration` the duration of the animation.\n- *string* `ease` the easing function to use for the animation. See https://easings.net/en for examples. Accepted values:\n\n  ```\n  Linear\n  InSine, OutSine, InOutSine\n  InQuad, OutQuad, InOutQuad\n  InCubic, OutCubic, InOutCubic\n  InQuart, OutQuart, InOutQuart\n  InQuint, OutQuint, InOutQuint\n  InExpo, OutExpo, InOutExpo\n  InCirc, OutCirc, InOutCirc\n  InElastic, OutElastic, InOutElastic\n  InBack, OutBack, InOutBack\n  InBounce, OutBounce, InOutBounce\n  Flash, InFlash, OutFlash, InOutFlash\n  ```",
 				signature: "(Transform ui, Float3 start, Float3 end, float duration, string ease) : Tweener"
 			},
 		]
@@ -4560,7 +4560,7 @@ export const triggerAPIs: IEntries = {
 	AnimateFrameScrollPosition: {
 		signatures: [
 			{
-				description: "Animates a scroll frame's scroll position. This function is for [HScrolls](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhscroll) and [VScrolls](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvscroll).\n\n- *Transform* `ui` the scroll frame to animate the scroll position for.\n- *float* `start` the starting position.\n- *float* `end` the ending position.\n- *float* `duration` the duration of the animation.\n- *string* `ease` the easing function to use for the animation. See https://easings.net/en for examples. Accepted values:\n\n  ```\n  Linear\n  InSine, OutSine, InOutSine\n  InQuad, OutQuad, InOutQuad\n  InCubic, OutCubic, InOutCubic\n  InQuart, OutQuart, InOutQuart\n  InQuint, OutQuint, InOutQuint\n  InExpo, OutExpo, InOutExpo\n  InCirc, OutCirc, InOutCirc\n  InElastic, OutElastic, InOutElastic\n  InBack, OutBack, InOutBack\n  InBounce, OutBounce, InOutBounce\n  Flash, InFlash, OutFlash, InOutFlash\n  ```",
+				description: "Animates a scroll frame's scroll position. This function is for [HScrolls](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhscroll) and [VScrolls](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvscroll).\n\n- *Transform* `ui` the scroll frame to animate the scroll position for.\n- *float* `start` the starting position.\n- *float* `end` the ending position.\n- *float* `duration` the duration of the animation.\n- *string* `ease` the easing function to use for the animation. See https://easings.net/en for examples. Accepted values:\n\n  ```\n  Linear\n  InSine, OutSine, InOutSine\n  InQuad, OutQuad, InOutQuad\n  InCubic, OutCubic, InOutCubic\n  InQuart, OutQuart, InOutQuart\n  InQuint, OutQuint, InOutQuint\n  InExpo, OutExpo, InOutExpo\n  InCirc, OutCirc, InOutCirc\n  InElastic, OutElastic, InOutElastic\n  InBack, OutBack, InOutBack\n  InBounce, OutBounce, InOutBounce\n  Flash, InFlash, OutFlash, InOutFlash\n  ```",
 				signature: "(Transform ui, float start, float end, float duration, string ease) : Tweener"
 			},
 		]
@@ -4568,7 +4568,7 @@ export const triggerAPIs: IEntries = {
 	AnimateFrameScrollPosition2D: {
 		signatures: [
 			{
-				description: "Animates a scroll frame's scroll position. This function is for [Scrolls](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newscroll).\n\n- *Transform* `ui` the scroll frame to animate the scroll position for.\n- *[Float2](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float2)* `start` the starting position.\n- *[Float2](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float2)* `end` the ending position.\n- *float* `duration` the duration of the animation.\n- *string* `ease` the easing function to use for the animation. See https://easings.net/en for examples. Accepted values:\n\n  ```\n  Linear\n  InSine, OutSine, InOutSine\n  InQuad, OutQuad, InOutQuad\n  InCubic, OutCubic, InOutCubic\n  InQuart, OutQuart, InOutQuart\n  InQuint, OutQuint, InOutQuint\n  InExpo, OutExpo, InOutExpo\n  InCirc, OutCirc, InOutCirc\n  InElastic, OutElastic, InOutElastic\n  InBack, OutBack, InOutBack\n  InBounce, OutBounce, InOutBounce\n  Flash, InFlash, OutFlash, InOutFlash\n  ```",
+				description: "Animates a scroll frame's scroll position. This function is for [Scrolls](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newscroll).\n\n- *Transform* `ui` the scroll frame to animate the scroll position for.\n- *[Float2](Trigger-API-Reference-DCEI-Types#float2)* `start` the starting position.\n- *[Float2](Trigger-API-Reference-DCEI-Types#float2)* `end` the ending position.\n- *float* `duration` the duration of the animation.\n- *string* `ease` the easing function to use for the animation. See https://easings.net/en for examples. Accepted values:\n\n  ```\n  Linear\n  InSine, OutSine, InOutSine\n  InQuad, OutQuad, InOutQuad\n  InCubic, OutCubic, InOutCubic\n  InQuart, OutQuart, InOutQuart\n  InQuint, OutQuint, InOutQuint\n  InExpo, OutExpo, InOutExpo\n  InCirc, OutCirc, InOutCirc\n  InElastic, OutElastic, InOutElastic\n  InBack, OutBack, InOutBack\n  InBounce, OutBounce, InOutBounce\n  Flash, InFlash, OutFlash, InOutFlash\n  ```",
 				signature: "(Transform ui, Float2 start, Float2 end, float duration, string ease) : Tweener"
 			},
 		]
@@ -4608,7 +4608,7 @@ export const triggerAPIs: IEntries = {
 	ShowAds: {
 		signatures: [
 			{
-				description: "Attempts to show ads in published mobile and web games. If successful, the first parameter of the callback function will return true. This can be simulated in [Play Settings](https://github.com/crunchystudio/editor-wiki/wiki/Data-Play-Settings).\n\n  - <i>object</i> `callback` this callback function is called once ShowAds() has resolved. If watching ads was successful, the first parameter of this callback function will return true.\n  - *bool* `fallbackToUnityAds` if true, uses unity ads as a fallback.",
+				description: "Attempts to show ads in published mobile and web games. If successful, the first parameter of the callback function will return true. This can be simulated in [Play Settings](Data-Play-Settings).\n\n  - <i>object</i> `callback` this callback function is called once ShowAds() has resolved. If watching ads was successful, the first parameter of this callback function will return true.\n  - *bool* `fallbackToUnityAds` if true, uses unity ads as a fallback.",
 				signature: "(TypedCallback<bool> callback, bool fallbackToUnityAds) : void"
 			},
 		]
@@ -4616,7 +4616,7 @@ export const triggerAPIs: IEntries = {
 	IsOnline: {
 		signatures: [
 			{
-				description: "Returns true if the user currently has internet access. This can be simulated in [Play Settings](https://github.com/crunchystudio/editor-wiki/wiki/Data-Play-Settings).\n\n",
+				description: "Returns true if the user currently has internet access. This can be simulated in [Play Settings](Data-Play-Settings).\n\n",
 				signature: "() : bool"
 			},
 		]
@@ -4624,7 +4624,7 @@ export const triggerAPIs: IEntries = {
 	IsDev: {
 		signatures: [
 			{
-				description: "Returns true if the user currently has developer access. This can be simulated in [Play Settings](https://github.com/crunchystudio/editor-wiki/wiki/Data-Play-Settings).\n\n",
+				description: "Returns true if the user currently has developer access. This can be simulated in [Play Settings](Data-Play-Settings).\n\n",
 				signature: "() : bool"
 			},
 		]
@@ -4744,7 +4744,7 @@ export const triggerAPIs: IEntries = {
 	GetUserId: {
 		signatures: [
 			{
-				description: "Returns the player's internal user ID. This can be simulated in [Play Settings](https://github.com/crunchystudio/editor-wiki/wiki/Data-Play-Settings).\n\n",
+				description: "Returns the player's internal user ID. This can be simulated in [Play Settings](Data-Play-Settings).\n\n",
 				signature: "() : string"
 			},
 		]
@@ -4944,7 +4944,7 @@ export const triggerAPIs: IEntries = {
 	PostLeaderBoardScore: {
 		signatures: [
 			{
-				description: "Attempts to post the player's score to the given leaderboard.\n\n- *string* `type` the leaderboard to post to.\n- *double* `score` the score to post.\n- *string* `payload` any additional information.\n- *int* `spentGems` the amount of gems spent as part of an anti-cheat measure.\n- *object* `callback` the callback function that handles a return. Passes the user's leaderboard score as per [GetLeaderBoardScore()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Service0#getleaderboardscore) as a parameter.",
+				description: "Attempts to post the player's score to the given leaderboard.\n\n- *string* `type` the leaderboard to post to.\n- *double* `score` the score to post.\n- *string* `payload` any additional information.\n- *int* `spentGems` the amount of gems spent as part of an anti-cheat measure.\n- *object* `callback` the callback function that handles a return. Passes the user's leaderboard score as per [GetLeaderBoardScore()](Trigger-API-Reference-DCEI-Functions-Service0#getleaderboardscore) as a parameter.",
 				signature: "(string type, double score, string payload, int spentGems, TypedCallback<object> callback) : void"
 			},
 		]
@@ -5008,7 +5008,7 @@ export const triggerAPIs: IEntries = {
 	Wait: {
 		signatures: [
 			{
-				description: "Waits for the given amount of time. Note that Wait cannot be used inside [simple](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Events-Unit0#triggeraddunitspawnevent) callback functions or main body.\n\n- *float* `time` the amount of time to wait.\n- *bool* `useRealTime` if true, uses real time.",
+				description: "Waits for the given amount of time. Note that Wait cannot be used inside [simple](Trigger-API-Reference-DCEI-Events-Unit0#triggeraddunitspawnevent) callback functions or main body.\n\n- *float* `time` the amount of time to wait.\n- *bool* `useRealTime` if true, uses real time.",
 				signature: "(float time, bool useRealTime) : void"
 			},
 		]
@@ -5032,7 +5032,7 @@ export const triggerAPIs: IEntries = {
 		description: "Returns the triggering effect's name."
 	},
 	TriggeringEffectIsCritical: {
-		description: ""
+		description: "Returns if the damage is a critical damage. Only works in [TriggerAddUnitDamageEvent](Trigger-API-Reference-DCEI-Events-Unit0#triggeraddunitdamageevent)"
 	},
 	TriggeringAbilityId: {
 		description: "Returns the triggering ability's id."

@@ -72,4 +72,4 @@ Finally, SAVE and hit Play to see our new weapon in action!
 
 Tutorial Map: [Tutorial 1–2 Weapon](https://github.com/funovus/editor-wiki/tree/master/Wiki%20Demo%20Maps/Tutorials/Tutorial%201-2%20Weapon)
 
-[Next Up: Tutorial 1–3: Improving Things With Actors](https://github.com/crunchystudio/editor-wiki/wiki/Tutorial-1%E2%80%933)
+[Next Up: Tutorial 1–3: Improving Things With Actors](Tutorial-1%E2%80%933)

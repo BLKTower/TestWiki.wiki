@@ -1,10 +1,12 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
 - [Trigger API Reference\DCEI Functions\Unit (1/3)](#trigger-api-referencedcei-functionsunit-13)
   * [unit CreateUnitFilter(UnitFilter filter)](#unit-createunitfilterunitfilter-filter)
   * [unit CreateUnit(int teamId, int playerId, string unitType, float x, float z, float dx, float dz)](#unit-createunitint-teamid-int-playerid-string-unittype-float-x-float-z-float-dx-float-dz)
   * [void KillUnit(unit unit)](#void-killunitunit-unit)
+  * [void RemoveUnit(unit unit)](#void-removeunitunit-unit)
   * [void RemoveUnitSync(unit unit)](#void-removeunitsyncunit-unit)
   * [string GetUnitType(unit unit)](#string-getunittypeunit-unit)
   * [double GetUnitTypeHealth(string unitType)](#double-getunittypehealthstring-unittype)
@@ -31,18 +33,19 @@
   * [void RemoveTag(unit unit, string tagName, int stackCount)](#void-removetagunit-unit-string-tagname-int-stackcount)
   * [int GetUnitTagCount(unit unit, string tagName)](#int-getunittagcountunit-unit-string-tagname)
   * [object GetUnitTagList(unit unit)](#object-getunittaglistunit-unit)
-  * [float GetUnitTotalDamage(unit unit)](#float-getunittotaldamageunit-unit)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [Trigger API Reference](https://github.com/BLKTower/TestWiki/wiki/Trigger-API-Reference)\\DCEI Functions\Unit (1/3)
+# [Trigger API Reference](Trigger-API-Reference)\\DCEI Functions\Unit (1/3) {Trigger-API-ReferenceDCEI-FunctionsUnit-13}
 
 [](overview-start)
 
 [](overview-end)
 
-## unit CreateUnitFilter(UnitFilter filter)
+## unit CreateUnitFilter(UnitFilter filter) {unit-CreateUnitFilterUnitFilter-filter}
 ```cs
 unit CreateUnitFilter(UnitFilter filter)
 ```
@@ -67,7 +70,7 @@ local unit_filter = DCEI.CreateUnitFilter({team = 1, name = "Standard MeleeUnit"
 
 [](extra-section-end)
 
-## unit CreateUnit(int teamId, int playerId, string unitType, float x, float z, float dx, float dz)
+## unit CreateUnit(int teamId, int playerId, string unitType, float x, float z, float dx, float dz) {unit-CreateUnitint-teamId-int-playerId-string-unitType-float-x-float-z-float-dx-float-dz}
 ```cs
 unit CreateUnit(int teamId, int playerId, string unitType, float x, float z, float dx, float dz)
 ```
@@ -98,10 +101,10 @@ DCEI.CreateUnit(team_id, player_id, unit_type, x, z)
 
 [](extra-section-start)
 #### Related
-- [TriggerAddUnitSpawnEvent()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Events-Unit#triggeraddunitspawnevent)
+- [TriggerAddUnitSpawnEvent()](Trigger-API-Reference-DCEI-Events-Unit#triggeraddunitspawnevent)
 [](extra-section-end)
 
-## void KillUnit(unit unit)
+## void KillUnit(unit unit) {void-KillUnitunit-unit}
 ```cs
 void KillUnit(unit unit)
 ```
@@ -129,13 +132,38 @@ DCEI.KillUnitAsync(unit)
 
 [](extra-section-start)
 #### Related
-- [TriggerAddUnitDiedEvent()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Events-Unit#triggeraddunitdiedevent)
+- [TriggerAddUnitDiedEvent()](Trigger-API-Reference-DCEI-Events-Unit#triggeraddunitdiedevent)
 [](extra-section-end)
 
-## void RemoveUnitSync(unit unit)
+## void RemoveUnit(unit unit) {void-RemoveUnitunit-unit}
+```cs
+void RemoveUnit(unit unit)
+```
+#### Description
+[](description-start)
+
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void RemoveUnitSync(unit unit) {void-RemoveUnitSyncunit-unit}
 ```cs
 void RemoveUnitSync(unit unit)
 ```
+**:warning:Warning:warning::** This api was deprecated at 7/19/2022, and will be removed after 90 days.
+
 #### Description
 [](description-start)
 Removes a unit.
@@ -160,10 +188,10 @@ DCEI.RemoveUnitSync(unit)
 
 [](extra-section-start)
 #### Related
--  [TriggerAddUnitRemovedEvent()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Events-Unit#triggeraddunitremovedevent)
+-  [TriggerAddUnitRemovedEvent()](Trigger-API-Reference-DCEI-Events-Unit#triggeraddunitremovedevent)
 [](extra-section-end)
 
-## string GetUnitType(unit unit)
+## string GetUnitType(unit unit) {string-GetUnitTypeunit-unit}
 ```cs
 string GetUnitType(unit unit)
 ```
@@ -196,7 +224,7 @@ DCEI.LogMessage(unit_name)
 
 [](extra-section-end)
 
-## double GetUnitTypeHealth(string unitType)
+## double GetUnitTypeHealth(string unitType) {double-GetUnitTypeHealthstring-unitType}
 ```cs
 double GetUnitTypeHealth(string unitType)
 ```
@@ -221,16 +249,16 @@ DCEI.LogMessage(health)
 
 [](extra-section-start)
 #### Related
-- [Max Health (Data)](https://github.com/crunchystudio/editor-wiki/wiki/Data-Unit#max-health)
+- [Max Health (Data)](Data-Unit#max-health)
 [](extra-section-end)
 
-## string GetUnitDisplayName(unit unit)
+## string GetUnitDisplayName(unit unit) {string-GetUnitDisplayNameunit-unit}
 ```cs
 string GetUnitDisplayName(unit unit)
 ```
 #### Description
 [](description-start)
-Returns the [Display Name](https://github.com/crunchystudio/editor-wiki/wiki/Data-Unit#display-name) of a unit as a string.
+Returns the [Display Name](Data-Unit#display-name) of a unit as a string.
 [](description-end)
 
 #### Parameters
@@ -253,10 +281,10 @@ DCEI.LogMessage(display_name)
 
 [](extra-section-start)
 #### Related
-- [Display Name (Data)](https://github.com/crunchystudio/editor-wiki/wiki/Data-Unit#display-name)
+- [Display Name (Data)](Data-Unit#display-name)
 [](extra-section-end)
 
-## string GetUnitCategory(unit unit)
+## string GetUnitCategory(unit unit) {string-GetUnitCategoryunit-unit}
 ```cs
 string GetUnitCategory(unit unit)
 ```
@@ -289,7 +317,7 @@ DCEI.LogMessage(unit_category)
 
 [](extra-section-end)
 
-## void Move(unit unit, float x, float z)
+## void Move(unit unit, float x, float z) {void-Moveunit-unit-float-x-float-z}
 ```cs
 void Move(unit unit, float x, float z)
 ```
@@ -333,10 +361,10 @@ DCEI.Move(unit, 15, 15)
 #### Related
 - [DirectionalMove()](#directionalmove)
 - [MoveAttack()](#moveattack)
-- [TriggerAddUnitMoveCommandEvent()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Events-Unit#triggeraddunitmovecommandevent)
+- [TriggerAddUnitMoveCommandEvent()](Trigger-API-Reference-DCEI-Events-Unit#triggeraddunitmovecommandevent)
 [](extra-section-end)
 
-## void Attack(unit unit, unit target)
+## void Attack(unit unit, unit target) {void-Attackunit-unit-unit-target}
 ```cs
 void Attack(unit unit, unit target)
 ```
@@ -370,7 +398,7 @@ DCEI.Attack(unit, target)
 - [MoveAttack()](#moveattack)
 [](extra-section-end)
 
-## void DirectionalMove(unit target, float right, float up)
+## void DirectionalMove(unit target, float right, float up) {void-DirectionalMoveunit-target-float-right-float-up}
 ```cs
 void DirectionalMove(unit target, float right, float up)
 ```
@@ -411,11 +439,11 @@ DCEI.TriggerAddJoystickEvent(OnJoystickMove)
 [](extra-section-start)
 #### Related
 - [Move()](#move)
-- [TriggerAddUnitMoveCommandEvent()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Events-Unit#triggeraddunitmovecommandevent)
-- [TriggerAddJoystickEvent()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Events-Input#triggeraddjoystickevent)
+- [TriggerAddUnitMoveCommandEvent()](Trigger-API-Reference-DCEI-Events-Unit#triggeraddunitmovecommandevent)
+- [TriggerAddJoystickEvent()](Trigger-API-Reference-DCEI-Events-Input#triggeraddjoystickevent)
 [](extra-section-end)
 
-## void TurnUnitTowards(unit unit, float dx, float dz, float duration)
+## void TurnUnitTowards(unit unit, float dx, float dz, float duration) {void-TurnUnitTowardsunit-unit-float-dx-float-dz-float-duration}
 ```cs
 void TurnUnitTowards(unit unit, float dx, float dz, float duration)
 ```
@@ -452,7 +480,7 @@ DCEI.TurnUnitTowards(unit, -1.0,-1.0, 3.0)
 - [SetUnitRotationEuler()](#setunitrotationeuler)
 [](extra-section-end)
 
-## float GetHealth(unit unit)
+## float GetHealth(unit unit) {float-GetHealthunit-unit}
 ```cs
 float GetHealth(unit unit)
 ```
@@ -495,7 +523,7 @@ end,
 
 [](extra-section-end)
 
-## void AddHealth(unit unit, float value)
+## void AddHealth(unit unit, float value) {void-AddHealthunit-unit-float-value}
 ```cs
 void AddHealth(unit unit, float value)
 ```
@@ -538,7 +566,7 @@ end,
 
 [](extra-section-end)
 
-## void SetHealth(unit unit, float value)
+## void SetHealth(unit unit, float value) {void-SetHealthunit-unit-float-value}
 ```cs
 void SetHealth(unit unit, float value)
 ```
@@ -582,7 +610,7 @@ end,
 
 [](extra-section-end)
 
-## void SetUnitOwner(unit unit, int playerId)
+## void SetUnitOwner(unit unit, int playerId) {void-SetUnitOwnerunit-unit-int-playerId}
 ```cs
 void SetUnitOwner(unit unit, int playerId)
 ```
@@ -613,7 +641,7 @@ DCEI.TriggerAddUnitEnterRegionEvent(DCEI.UnitAny, DCEI.RegionAny, OnRegionEnter)
 
 [](extra-section-end)
 
-## void SetUnitTeamId(unit unit, int teamId)
+## void SetUnitTeamId(unit unit, int teamId) {void-SetUnitTeamIdunit-unit-int-teamId}
 ```cs
 void SetUnitTeamId(unit unit, int teamId)
 ```
@@ -644,7 +672,7 @@ DCEI.TriggerAddUnitEnterRegionEvent(DCEI.UnitAny, DCEI.RegionAny, OnRegionEnter)
 
 [](extra-section-end)
 
-## float GetMana(unit unit)
+## float GetMana(unit unit) {float-GetManaunit-unit}
 ```cs
 float GetMana(unit unit)
 ```
@@ -687,7 +715,7 @@ end,
 
 [](extra-section-end)
 
-## void AddMana(unit unit, float value)
+## void AddMana(unit unit, float value) {void-AddManaunit-unit-float-value}
 ```cs
 void AddMana(unit unit, float value)
 ```
@@ -731,7 +759,7 @@ end,
 
 [](extra-section-end)
 
-## void SetMana(unit unit, float value)
+## void SetMana(unit unit, float value) {void-SetManaunit-unit-float-value}
 ```cs
 void SetMana(unit unit, float value)
 ```
@@ -775,7 +803,7 @@ end,
 
 [](extra-section-end)
 
-## Float2 GetUnitFacing2D(unit unit)
+## Float2 GetUnitFacing2D(unit unit) {Float2-GetUnitFacing2Dunit-unit}
 ```cs
 Float2 GetUnitFacing2D(unit unit)
 ```
@@ -808,16 +836,16 @@ DCEI.LogMessage(unit_type .. " is facing " .. facing.x .. ", " .. facing.y)
 - [TurnUnitTowards()](#turnunittowards)
 - [GetUnitRotationEuler()](#getunitrotationeuler)
 - [SetUnitRotationEuler()](#setunitrotationeuler)
-- [Float2](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float2)
+- [Float2](Trigger-API-Reference-DCEI-Types#float2)
 [](extra-section-end)
 
-## float GetUnitBounty(unit unit)
+## float GetUnitBounty(unit unit) {float-GetUnitBountyunit-unit}
 ```cs
 float GetUnitBounty(unit unit)
 ```
 #### Description
 [](description-start)
-Returns the [bounty](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Unit#setgoldbounty) of a unit.
+Returns the [bounty](Trigger-API-Reference-DCEI-Functions-Unit#setgoldbounty) of a unit.
 [](description-end)
 
 #### Parameters
@@ -845,7 +873,7 @@ DCEI.LogMessage(unit_type .. " has a bounty of " .. bounty .. " gold.")
 - [SetGoldBounty()](#setgoldbounty)
 [](extra-section-end)
 
-## object GetUnitBehaviorList(unit unit)
+## object GetUnitBehaviorList(unit unit) {object-GetUnitBehaviorListunit-unit}
 ```cs
 object GetUnitBehaviorList(unit unit)
 ```
@@ -873,7 +901,7 @@ end
 
 [](extra-section-end)
 
-## object GetUnitWeaponList(unit unit)
+## object GetUnitWeaponList(unit unit) {object-GetUnitWeaponListunit-unit}
 ```cs
 object GetUnitWeaponList(unit unit)
 ```
@@ -899,10 +927,10 @@ end
 
 [](extra-section-start)
 #### Related
-- [IsUnitWeaponEnabled()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Weapon#isunitweaponenabled)
+- [IsUnitWeaponEnabled()](Trigger-API-Reference-DCEI-Functions-Weapon#isunitweaponenabled)
 [](extra-section-end)
 
-## object GetUnitAbilityList(unit unit)
+## object GetUnitAbilityList(unit unit) {object-GetUnitAbilityListunit-unit}
 ```cs
 object GetUnitAbilityList(unit unit)
 ```
@@ -930,7 +958,7 @@ end
 
 [](extra-section-end)
 
-## void ApplyTag(unit unit, string tagName, float duration, int stackCount)
+## void ApplyTag(unit unit, string tagName, float duration, int stackCount) {void-ApplyTagunit-unit-string-tagName-float-duration-int-stackCount}
 ```cs
 void ApplyTag(unit unit, string tagName, float duration, int stackCount)
 ```
@@ -972,7 +1000,7 @@ DCEI.LogMessage(tag_count)
 
 [](extra-section-end)
 
-## void RemoveTag(unit unit, string tagName, int stackCount)
+## void RemoveTag(unit unit, string tagName, int stackCount) {void-RemoveTagunit-unit-string-tagName-int-stackCount}
 ```cs
 void RemoveTag(unit unit, string tagName, int stackCount)
 ```
@@ -1013,7 +1041,7 @@ DCEI.LogMessage(tag_count)
 
 [](extra-section-end)
 
-## int GetUnitTagCount(unit unit, string tagName)
+## int GetUnitTagCount(unit unit, string tagName) {int-GetUnitTagCountunit-unit-string-tagName}
 ```cs
 int GetUnitTagCount(unit unit, string tagName)
 ```
@@ -1053,7 +1081,7 @@ DCEI.LogMessage(tag_count)
 
 [](extra-section-end)
 
-## object GetUnitTagList(unit unit)
+## object GetUnitTagList(unit unit) {object-GetUnitTagListunit-unit}
 ```cs
 object GetUnitTagList(unit unit)
 ```
@@ -1074,38 +1102,6 @@ local tags = DCEI.GetUnitTagList(unit)
 for _, tag in ipairs(tags) do
     DCEI.LogMessage(tag)
 end
-```
-[](example-usage-end)
-
-[](extra-section-start)
-
-[](extra-section-end)
-
-## float GetUnitTotalDamage(unit unit)
-```cs
-float GetUnitTotalDamage(unit unit)
-```
-#### Description
-[](description-start)
-Returns the total amount of damage a unit has dealt.
-[](description-end)
-
-#### Parameters
-[](parameters-start)
-- *unit* `unit` the unit to get the total damage of.
-[](parameters-end)
-
-#### Example Usage
-[](example-usage-start)
-```lua
-local team_id = 1
-local player_id = 1
-local unit_type = "Standard MeleeUnit"
-local x, y = 16, 16
-local unit = DCEI.CreateUnit(team_id, player_id, unit_type, x, y)
-
-local total_damage = DCEI.GetUnitTotalDamage(unit)
-DCEI.LogMessage(total_damage)
 ```
 [](example-usage-end)
 

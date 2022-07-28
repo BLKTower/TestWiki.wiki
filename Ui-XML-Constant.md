@@ -8,7 +8,7 @@
 
 ***
 
-# [Ui XML Reference](https://github.com/funovus/editor-wiki/wiki/Ui-XML)\\Constant
+# [Ui XML Reference](Ui-XML)\\Constant
 
 [](overview-start)
 

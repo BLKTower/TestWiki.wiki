@@ -1,24 +1,27 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
 - [Data\Effect\Issue Ability](#dataeffectissue-ability)
   * [Ability Reference](#ability-reference)
   * [Ability Caster](#ability-caster)
   * [Ability Target](#ability-target)
   * [Ignore Cost](#ignore-cost)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [](dcei.engine.proto.Effect.issue_ability)**[Data](https://github.com/funovus/editor-wiki/wiki/Data)\\[Effect](https://github.com/funovus/editor-wiki/wiki/Data-Effect)\Issue Ability**
+# [](dcei.engine.proto.Effect.issue_ability)**[Data](Data)\\[Effect](Data-Effect)\Issue Ability** {DataDataEffectData-EffectIssue-Ability}
 Orders a unit to cast an ability.
 
 [](manual-wiki-start)
 
 [](manual-wiki-end)
 
-## [](dcei.engine.proto.EffectIssueAbility.oneof_ability_reference)**Ability Reference**
-[](dcei.engine.proto.EffectIssueAbility.oneof_ability_reference)**SelectableType: [EffectIssueAbility.Ability Reference](https://github.com/funovus/editor-wiki/wiki/SelectableType#effectissueabilityability-reference)**
+## [](dcei.engine.proto.EffectIssueAbility.oneof_ability_reference)**Ability Reference**  {Ability-Reference}
+[](dcei.engine.proto.EffectIssueAbility.oneof_ability_reference)**SelectableType: [EffectIssueAbility.Ability Reference](SelectableType#effectissueabilityability-reference)**
 
 Determines whether ability is referenced by name or tag.
 
@@ -26,21 +29,21 @@ Determines whether ability is referenced by name or tag.
 
 [](manual-wiki-end)
 
-## [](dcei.engine.proto.EffectIssueAbility.ability_caster)**Ability Caster**
+## [](dcei.engine.proto.EffectIssueAbility.ability_caster)**Ability Caster**  {Ability-Caster}
 Which unit to issue an ability order to.
 
 [](manual-wiki-start)
 
 [](manual-wiki-end)
 
-## [](dcei.engine.proto.EffectIssueAbility.ability_target)**Ability Target**
+## [](dcei.engine.proto.EffectIssueAbility.ability_target)**Ability Target**  {Ability-Target}
 Which unit should be the target of the ability.
 
 [](manual-wiki-start)
 
 [](manual-wiki-end)
 
-## [](dcei.engine.proto.EffectIssueAbility.ignore_cost)**Ignore Cost**
+## [](dcei.engine.proto.EffectIssueAbility.ignore_cost)**Ignore Cost**  {Ignore-Cost}
 If checked, the ability won't use cost or cooldown when casting.
 
 [](manual-wiki-start)

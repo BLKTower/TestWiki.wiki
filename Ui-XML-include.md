@@ -7,7 +7,7 @@
 
 ***
 
-# [Ui XML Reference](https://github.com/funovus/editor-wiki/wiki/Ui-XML)\\include
+# [Ui XML Reference](Ui-XML)\\include
 
 [](overview-start)
 

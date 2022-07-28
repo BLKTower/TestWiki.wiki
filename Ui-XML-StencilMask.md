@@ -7,7 +7,7 @@
 
 ***
 
-# [Ui XML Reference](https://github.com/funovus/editor-wiki/wiki/Ui-XML)\\StencilMask
+# [Ui XML Reference](Ui-XML)\\StencilMask
 
 [](overview-start)
 
@@ -35,10 +35,10 @@ The stencil mask, given a negative padding, is slightly larger than it's parent 
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [NewStencilMask()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newstencilmask)
+- [NewStencilMask()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newstencilmask)
 
 #### Related UI XML Properties:
-- [Mask](https://github.com/funovus/editor-wiki/wiki/Ui-XML-Mask)
+- [Mask](Ui-XML-Mask)
 [](extra-section-end)
 
 [](overview-end)
@@ -74,7 +74,7 @@ Here the stencil mask cuts a static hole in its child button frame.
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetStencilMaskOnlyAffectChildren()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#setstencilmaskonlyaffectchildren)
+- [SetStencilMaskOnlyAffectChildren()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#setstencilmaskonlyaffectchildren)
 [](extra-section-end)
 
 [](manual-wiki-end)

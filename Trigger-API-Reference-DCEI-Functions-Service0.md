@@ -1,16 +1,17 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
 - [Trigger API Reference\DCEI Functions\Service (1/2)](#trigger-api-referencedcei-functionsservice-12)
-  * [string GetTranslationText(string key, Dictionary<string, object> parameters)](#string-gettranslationtextstring-key-dictionary<string-object>-parameters)
+  * [string GetTranslationText(string key, Dictionary\<string, object> parameters)](#string-gettranslationtextstring-key-dictionarystring-object-parameters)
   * [bool IsAdsReady()](#bool-isadsready)
-  * [void ShowAds(TypedCallback<bool> callback, bool fallbackToUnityAds)](#void-showadstypedcallback<bool>-callback-bool-fallbacktounityads)
+  * [void ShowAds(TypedCallback\<bool> callback, bool fallbackToUnityAds)](#void-showadstypedcallbackbool-callback-bool-fallbacktounityads)
   * [bool IsOnline()](#bool-isonline)
   * [bool IsDev()](#bool-isdev)
   * [void ShowSettings()](#void-showsettings)
-  * [void GetSaveDataHistory(int count, TypedCallback<object> callback)](#void-getsavedatahistoryint-count-typedcallback<object>-callback)
+  * [void GetSaveDataHistory(int count, TypedCallback\<object> callback)](#void-getsavedatahistoryint-count-typedcallbackobject-callback)
   * [void ResetSavedMapDataByIndex(int index)](#void-resetsavedmapdatabyindexint-index)
-  * [void GetMail(TypedCallback<object> callback, bool forceFetch)](#void-getmailtypedcallback<object>-callback-bool-forcefetch)
+  * [void GetMail(TypedCallback\<object> callback, bool forceFetch)](#void-getmailtypedcallbackobject-callback-bool-forcefetch)
   * [void DeleteMail(int instanceId)](#void-deletemailint-instanceid)
   * [int ScheduleNotification(string title, string body, double timeInSeconds)](#int-schedulenotificationstring-title-string-body-double-timeinseconds)
   * [void CancelNotification(int id)](#void-cancelnotificationint-id)
@@ -20,29 +21,31 @@
   * [void OpenUrl(string url)](#void-openurlstring-url)
   * [void RequestAppStoreReview()](#void-requestappstorereview)
   * [void RequestInAppReview(Action successCallback, Action failureCallback)](#void-requestinappreviewaction-successcallback-action-failurecallback)
-  * [void GetServerTime(TypedCallback<int> callback)](#void-getservertimetypedcallback<int>-callback)
+  * [void GetServerTime(TypedCallback\<int> callback)](#void-getservertimetypedcallbackint-callback)
   * [string GetUserId()](#string-getuserid)
   * [string GetUserName()](#string-getusername)
   * [string GetUserTag()](#string-getusertag)
-  * [void WildCastleCreateGuild(string guildName, TypedCallback prepareCallback, TypedCallback<object> resultCallback)](#void-wildcastlecreateguildstring-guildname-typedcallback-preparecallback-typedcallback<object>-resultcallback)
-  * [void WildCastleLeaveGuild(TypedCallback<object> callback)](#void-wildcastleleaveguildtypedcallback<object>-callback)
-  * [void WildCastlePullGuild(TypedCallback<object> callback)](#void-wildcastlepullguildtypedcallback<object>-callback)
-  * [void WildCastleSearchGuild(string guildNameOrTag, TypedCallback<object> callback)](#void-wildcastlesearchguildstring-guildnameortag-typedcallback<object>-callback)
-  * [void WildCastleApplyForGuild(string guildId, TypedCallback<object> callback)](#void-wildcastleapplyforguildstring-guildid-typedcallback<object>-callback)
-  * [void WildCastlePullGuildApplicants(TypedCallback<object> callback)](#void-wildcastlepullguildapplicantstypedcallback<object>-callback)
-  * [void WildCastleResponseToJoinGuild(string targetPlayerUuid, bool accept, TypedCallback<object> callback)](#void-wildcastleresponsetojoinguildstring-targetplayeruuid-bool-accept-typedcallback<object>-callback)
-  * [void WildCastleKickOutGuildMember(string targetPlayerUuid, TypedCallback<object> callback)](#void-wildcastlekickoutguildmemberstring-targetplayeruuid-typedcallback<object>-callback)
+  * [void WildCastleCreateGuild(string guildName, TypedCallback prepareCallback, TypedCallback\<object> resultCallback)](#void-wildcastlecreateguildstring-guildname-typedcallback-preparecallback-typedcallbackobject-resultcallback)
+  * [void WildCastleLeaveGuild(TypedCallback\<object> callback)](#void-wildcastleleaveguildtypedcallbackobject-callback)
+  * [void WildCastlePullGuild(TypedCallback\<object> callback)](#void-wildcastlepullguildtypedcallbackobject-callback)
+  * [void WildCastleSearchGuild(string guildNameOrTag, TypedCallback\<object> callback)](#void-wildcastlesearchguildstring-guildnameortag-typedcallbackobject-callback)
+  * [void WildCastleApplyForGuild(string guildId, TypedCallback\<object> callback)](#void-wildcastleapplyforguildstring-guildid-typedcallbackobject-callback)
+  * [void WildCastlePullGuildApplicants(TypedCallback\<object> callback)](#void-wildcastlepullguildapplicantstypedcallbackobject-callback)
+  * [void WildCastleResponseToJoinGuild(string targetPlayerUuid, bool accept, TypedCallback\<object> callback)](#void-wildcastleresponsetojoinguildstring-targetplayeruuid-bool-accept-typedcallbackobject-callback)
+  * [void WildCastleKickOutGuildMember(string targetPlayerUuid, TypedCallback\<object> callback)](#void-wildcastlekickoutguildmemberstring-targetplayeruuid-typedcallbackobject-callback)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [Trigger API Reference](https://github.com/BLKTower/TestWiki/wiki/Trigger-API-Reference)\\DCEI Functions\Service (1/2)
+# [Trigger API Reference](Trigger-API-Reference)\\DCEI Functions\Service (1/2) {Trigger-API-ReferenceDCEI-FunctionsService-12}
 
 [](overview-start)
 
 [](overview-end)
 
-## string GetTranslationText(string key, Dictionary<string, object> parameters)
+## string GetTranslationText(string key, Dictionary\<string, object> parameters) {string-GetTranslationTextstring-key-Dictionarystring-object-parameters}
 ```cs
 string GetTranslationText(string key, Dictionary<string, object> parameters)
 ```
@@ -50,7 +53,7 @@ string GetTranslationText(string key, Dictionary<string, object> parameters)
 [](description-start)
 Returns a localized string from localization data using the specified key. Additional parameters can be used for replacement text.
 
-You can change what language is used in the editor in [Play Settings](https://github.com/crunchystudio/editor-wiki/wiki/Data-Play-Settings).
+You can change what language is used in the editor in [Play Settings](Data-Play-Settings).
 [](description-end)
 
 #### Parameters
@@ -75,7 +78,7 @@ DCEI.LogMessage(text)
 
 [](extra-section-end)
 
-## bool IsAdsReady()
+## bool IsAdsReady() {bool-IsAdsReady}
 ```cs
 bool IsAdsReady()
 ```
@@ -98,13 +101,13 @@ end
 
 [](extra-section-end)
 
-## void ShowAds(TypedCallback<bool> callback, bool fallbackToUnityAds)
+## void ShowAds(TypedCallback\<bool> callback, bool fallbackToUnityAds) {void-ShowAdsTypedCallbackbool-callback-bool-fallbackToUnityAds}
 ```cs
 void ShowAds(TypedCallback<bool> callback, bool fallbackToUnityAds)
 ```
 #### Description
 [](description-start)
-Attempts to show ads in published mobile and web games. If successful, the first parameter of the callback function will return true. This can be simulated in [Play Settings](https://github.com/crunchystudio/editor-wiki/wiki/Data-Play-Settings).
+Attempts to show ads in published mobile and web games. If successful, the first parameter of the callback function will return true. This can be simulated in [Play Settings](Data-Play-Settings).
 [](description-end)
 
 #### Parameters
@@ -132,13 +135,13 @@ DCEI.ShowAds(ResolveAds)
 
 [](extra-section-end)
 
-## bool IsOnline()
+## bool IsOnline() {bool-IsOnline}
 ```cs
 bool IsOnline()
 ```
 #### Description
 [](description-start)
-Returns true if the user currently has internet access. This can be simulated in [Play Settings](https://github.com/crunchystudio/editor-wiki/wiki/Data-Play-Settings).
+Returns true if the user currently has internet access. This can be simulated in [Play Settings](Data-Play-Settings).
 [](description-end)
 
 #### Example Usage
@@ -155,13 +158,13 @@ end
 
 [](extra-section-end)
 
-## bool IsDev()
+## bool IsDev() {bool-IsDev}
 ```cs
 bool IsDev()
 ```
 #### Description
 [](description-start)
-Returns true if the user currently has developer access. This can be simulated in [Play Settings](https://github.com/crunchystudio/editor-wiki/wiki/Data-Play-Settings).
+Returns true if the user currently has developer access. This can be simulated in [Play Settings](Data-Play-Settings).
 [](description-end)
 
 #### Example Usage
@@ -178,7 +181,7 @@ end
 
 [](extra-section-end)
 
-## void ShowSettings()
+## void ShowSettings() {void-ShowSettings}
 ```cs
 void ShowSettings()
 ```
@@ -198,7 +201,7 @@ DCEI.ShowSettings()
 
 [](extra-section-end)
 
-## void GetSaveDataHistory(int count, TypedCallback<object> callback)
+## void GetSaveDataHistory(int count, TypedCallback\<object> callback) {void-GetSaveDataHistoryint-count-TypedCallbackobject-callback}
 ```cs
 void GetSaveDataHistory(int count, TypedCallback<object> callback)
 ```
@@ -231,7 +234,7 @@ DCEI.GetSaveDataHistory(count, ResultCallback)
 
 [](extra-section-end)
 
-## void ResetSavedMapDataByIndex(int index)
+## void ResetSavedMapDataByIndex(int index) {void-ResetSavedMapDataByIndexint-index}
 ```cs
 void ResetSavedMapDataByIndex(int index)
 ```
@@ -256,7 +259,7 @@ DCEI.ResetSavedMapDataByIndex(1)
 
 [](extra-section-end)
 
-## void GetMail(TypedCallback<object> callback, bool forceFetch)
+## void GetMail(TypedCallback\<object> callback, bool forceFetch) {void-GetMailTypedCallbackobject-callback-bool-forceFetch}
 ```cs
 void GetMail(TypedCallback<object> callback, bool forceFetch)
 ```
@@ -285,7 +288,7 @@ DCEI.GetMail(MailHandler, false)
 
 [](extra-section-end)
 
-## void DeleteMail(int instanceId)
+## void DeleteMail(int instanceId) {void-DeleteMailint-instanceId}
 ```cs
 void DeleteMail(int instanceId)
 ```
@@ -310,7 +313,7 @@ DCEI.DeleteMail(1)
 
 [](extra-section-end)
 
-## int ScheduleNotification(string title, string body, double timeInSeconds)
+## int ScheduleNotification(string title, string body, double timeInSeconds) {int-ScheduleNotificationstring-title-string-body-double-timeInSeconds}
 ```cs
 int ScheduleNotification(string title, string body, double timeInSeconds)
 ```
@@ -337,7 +340,7 @@ DCEI.ScheduleNotification("Title", "Notification", 120)
 
 [](extra-section-end)
 
-## void CancelNotification(int id)
+## void CancelNotification(int id) {void-CancelNotificationint-id}
 ```cs
 void CancelNotification(int id)
 ```
@@ -362,7 +365,7 @@ DCEI.CancelNotification(1)
 
 [](extra-section-end)
 
-## object GetLastNotificationId()
+## object GetLastNotificationId() {object-GetLastNotificationId}
 ```cs
 object GetLastNotificationId()
 ```
@@ -382,7 +385,7 @@ local last_notif_id = DCEI.GetLastNotificationId()
 
 [](extra-section-end)
 
-## void ShowSendSMS(int platform)
+## void ShowSendSMS(int platform) {void-ShowSendSMSint-platform}
 ```cs
 void ShowSendSMS(int platform)
 ```
@@ -407,7 +410,7 @@ DCEI.ShowSendSMS(1)
 
 [](extra-section-end)
 
-## void RestartApplication()
+## void RestartApplication() {void-RestartApplication}
 ```cs
 void RestartApplication()
 ```
@@ -427,7 +430,7 @@ DCEI.RestartApplication()
 
 [](extra-section-end)
 
-## void OpenUrl(string url)
+## void OpenUrl(string url) {void-OpenUrlstring-url}
 ```cs
 void OpenUrl(string url)
 ```
@@ -444,7 +447,7 @@ Opens a web url in the user's default browser.
 #### Example Usage
 [](example-usage-start)
 ```lua
-DCEI.OpenUrl("https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Service0#openurl")
+DCEI.OpenUrl("http://localhost:7777/Wiki/TestBranch/Trigger-API-Reference-DCEI-Functions-Service0#openurl")
 ```
 [](example-usage-end)
 
@@ -452,7 +455,7 @@ DCEI.OpenUrl("https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-
 
 [](extra-section-end)
 
-## void RequestAppStoreReview()
+## void RequestAppStoreReview() {void-RequestAppStoreReview}
 ```cs
 void RequestAppStoreReview()
 ```
@@ -472,7 +475,7 @@ DCEI.RequestAppStoreReview()
 
 [](extra-section-end)
 
-## void RequestInAppReview(Action successCallback, Action failureCallback)
+## void RequestInAppReview(Action successCallback, Action failureCallback) {void-RequestInAppReviewAction-successCallback-Action-failureCallback}
 ```cs
 void RequestInAppReview(Action successCallback, Action failureCallback)
 ```
@@ -498,7 +501,7 @@ DCEI.RequestInAppReview(SuccessCallback, FailureCallback)
 
 [](extra-section-end)
 
-## void GetServerTime(TypedCallback<int> callback)
+## void GetServerTime(TypedCallback\<int> callback) {void-GetServerTimeTypedCallbackint-callback}
 ```cs
 void GetServerTime(TypedCallback<int> callback)
 ```
@@ -538,13 +541,13 @@ Say if a daily rewards calendar resets at midnight PST, that you only need to ch
 
 [](extra-section-end)
 
-## string GetUserId()
+## string GetUserId() {string-GetUserId}
 ```cs
 string GetUserId()
 ```
 #### Description
 [](description-start)
-Returns the player's internal user ID. This can be simulated in [Play Settings](https://github.com/crunchystudio/editor-wiki/wiki/Data-Play-Settings).
+Returns the player's internal user ID. This can be simulated in [Play Settings](Data-Play-Settings).
 [](description-end)
 
 #### Example Usage
@@ -559,7 +562,7 @@ DCEI.LogMessage(user_id)
 
 [](extra-section-end)
 
-## string GetUserName()
+## string GetUserName() {string-GetUserName}
 ```cs
 string GetUserName()
 ```
@@ -580,7 +583,7 @@ DCEI.LogMessage(user_name)
 
 [](extra-section-end)
 
-## string GetUserTag()
+## string GetUserTag() {string-GetUserTag}
 ```cs
 string GetUserTag()
 ```
@@ -601,7 +604,7 @@ DCEI.LogMessage(user_tag)
 
 [](extra-section-end)
 
-## void WildCastleCreateGuild(string guildName, TypedCallback prepareCallback, TypedCallback<object> resultCallback)
+## void WildCastleCreateGuild(string guildName, TypedCallback prepareCallback, TypedCallback\<object> resultCallback) {void-WildCastleCreateGuildstring-guildName-TypedCallback-prepareCallback-TypedCallbackobject-resultCallback}
 ```cs
 void WildCastleCreateGuild(string guildName, TypedCallback prepareCallback, TypedCallback<object> resultCallback)
 ```
@@ -624,7 +627,7 @@ void WildCastleCreateGuild(string guildName, TypedCallback prepareCallback, Type
 
 [](extra-section-end)
 
-## void WildCastleLeaveGuild(TypedCallback<object> callback)
+## void WildCastleLeaveGuild(TypedCallback\<object> callback) {void-WildCastleLeaveGuildTypedCallbackobject-callback}
 ```cs
 void WildCastleLeaveGuild(TypedCallback<object> callback)
 ```
@@ -647,7 +650,7 @@ void WildCastleLeaveGuild(TypedCallback<object> callback)
 
 [](extra-section-end)
 
-## void WildCastlePullGuild(TypedCallback<object> callback)
+## void WildCastlePullGuild(TypedCallback\<object> callback) {void-WildCastlePullGuildTypedCallbackobject-callback}
 ```cs
 void WildCastlePullGuild(TypedCallback<object> callback)
 ```
@@ -670,7 +673,7 @@ void WildCastlePullGuild(TypedCallback<object> callback)
 
 [](extra-section-end)
 
-## void WildCastleSearchGuild(string guildNameOrTag, TypedCallback<object> callback)
+## void WildCastleSearchGuild(string guildNameOrTag, TypedCallback\<object> callback) {void-WildCastleSearchGuildstring-guildNameOrTag-TypedCallbackobject-callback}
 ```cs
 void WildCastleSearchGuild(string guildNameOrTag, TypedCallback<object> callback)
 ```
@@ -693,7 +696,7 @@ void WildCastleSearchGuild(string guildNameOrTag, TypedCallback<object> callback
 
 [](extra-section-end)
 
-## void WildCastleApplyForGuild(string guildId, TypedCallback<object> callback)
+## void WildCastleApplyForGuild(string guildId, TypedCallback\<object> callback) {void-WildCastleApplyForGuildstring-guildId-TypedCallbackobject-callback}
 ```cs
 void WildCastleApplyForGuild(string guildId, TypedCallback<object> callback)
 ```
@@ -716,7 +719,7 @@ void WildCastleApplyForGuild(string guildId, TypedCallback<object> callback)
 
 [](extra-section-end)
 
-## void WildCastlePullGuildApplicants(TypedCallback<object> callback)
+## void WildCastlePullGuildApplicants(TypedCallback\<object> callback) {void-WildCastlePullGuildApplicantsTypedCallbackobject-callback}
 ```cs
 void WildCastlePullGuildApplicants(TypedCallback<object> callback)
 ```
@@ -739,7 +742,7 @@ void WildCastlePullGuildApplicants(TypedCallback<object> callback)
 
 [](extra-section-end)
 
-## void WildCastleResponseToJoinGuild(string targetPlayerUuid, bool accept, TypedCallback<object> callback)
+## void WildCastleResponseToJoinGuild(string targetPlayerUuid, bool accept, TypedCallback\<object> callback) {void-WildCastleResponseToJoinGuildstring-targetPlayerUuid-bool-accept-TypedCallbackobject-callback}
 ```cs
 void WildCastleResponseToJoinGuild(string targetPlayerUuid, bool accept, TypedCallback<object> callback)
 ```
@@ -762,7 +765,7 @@ void WildCastleResponseToJoinGuild(string targetPlayerUuid, bool accept, TypedCa
 
 [](extra-section-end)
 
-## void WildCastleKickOutGuildMember(string targetPlayerUuid, TypedCallback<object> callback)
+## void WildCastleKickOutGuildMember(string targetPlayerUuid, TypedCallback\<object> callback) {void-WildCastleKickOutGuildMemberstring-targetPlayerUuid-TypedCallbackobject-callback}
 ```cs
 void WildCastleKickOutGuildMember(string targetPlayerUuid, TypedCallback<object> callback)
 ```

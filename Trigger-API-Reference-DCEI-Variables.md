@@ -1,5 +1,6 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
 - [Trigger API Reference\DCEI Variables](#trigger-api-referencedcei-variables)
   * [Service](#service)
@@ -11,11 +12,13 @@
   * [Region](#region)
   * [Input](#input)
   * [Player](#player)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [Trigger API Reference](https://github.com/BLKTower/TestWiki/wiki/Trigger-API-Reference)\\DCEI Variables
+# [Trigger API Reference](Trigger-API-Reference)\\DCEI Variables
 
 [](overview-start)
 
@@ -124,10 +127,10 @@ DCEI.TriggerAddEffectEvent("DoNothing", OnDoNothing, true)
 
 [](extra-section-start)
 #### Related
-- [TriggerAddEffectEvent](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Events-Effect0#triggeraddeffectevent)
-- [EffectContext](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#effectcontext)
-- [TriggeringEffectId](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Variables#triggeringeffectid)
-- [TriggeringEffectName](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Variables#triggeringeffectname)
+- [TriggerAddEffectEvent](Trigger-API-Reference-DCEI-Events-Effect0#triggeraddeffectevent)
+- [EffectContext](Trigger-API-Reference-DCEI-Types#effectcontext)
+- [TriggeringEffectId](Trigger-API-Reference-DCEI-Variables#triggeringeffectid)
+- [TriggeringEffectName](Trigger-API-Reference-DCEI-Variables#triggeringeffectname)
 [](extra-section-end)
 
 ### TriggeringEffectId
@@ -184,12 +187,18 @@ bool TriggeringEffectIsCritical
 ```
 #### Description
 [](description-start)
-
+Returns if the damage is a critical damage. Only works in [TriggerAddUnitDamageEvent](Trigger-API-Reference-DCEI-Events-Unit0#triggeraddunitdamageevent)
 [](description-end)
 
 #### Example Usage
 [](example-usage-start)
+```lua
+function OnTakingDamage()
+    local is_critical = DCEI.TriggeringEffectIsCritical
+end
 
+DCEI.TriggerAddUnitDamageEvent(DCEI.UnitAny, OnTakingDamage)
+```
 [](example-usage-end)
 
 [](extra-section-start)

@@ -9,7 +9,7 @@
 
 ***
 
-# [Ui XML Reference](https://github.com/funovus/editor-wiki/wiki/Ui-XML)\\Scroll
+# [Ui XML Reference](Ui-XML)\\Scroll
 
 [](overview-start)
 
@@ -34,10 +34,10 @@ This xml script produces the following UI:
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [NewScroll()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newscroll)
+- [NewScroll()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newscroll)
 
 #### Related UI XML Properties:
-- [ScrollContent](https://github.com/funovus/editor-wiki/wiki/Ui-XML-ScrollContent)
+- [ScrollContent](Ui-XML-ScrollContent)
 [](extra-section-end)
 
 [](overview-end)
@@ -72,7 +72,7 @@ The inertia status of the Scroll frame, where `true` is enabled and `false` is d
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetScrollInertia()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrollinertia)
+- [SetScrollInertia()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrollinertia)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -104,7 +104,7 @@ The deceleration rate for the inertia, if enabled. A value of 0 will cause insta
 [](extra-section-start)
 #### Related Trigger Function(s):
 Related Trigger Function(s):
-- [SetScrollDecelerationRate()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrolldecelerationrate)
+- [SetScrollDecelerationRate()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrolldecelerationrate)
 [](extra-section-end)
 
 [](manual-wiki-end)
@@ -135,7 +135,7 @@ The content alignment of the Scroll frame.This value determines where the initia
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [SetScrollContentAlignment()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrollcontentalignment)
+- [SetScrollContentAlignment()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#setscrollcontentalignment)
 [](extra-section-end)
 
 [](manual-wiki-end)

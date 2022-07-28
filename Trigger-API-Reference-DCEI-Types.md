@@ -1,5 +1,6 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
 - [Trigger API Reference\DCEI Types](#trigger-api-referencedcei-types)
   * [UnitBehaviorStatus](#unitbehaviorstatus)
@@ -31,11 +32,13 @@
   * [SpawnGroup](#spawngroup)
   * [SpawnWaveInitialBehavior](#spawnwaveinitialbehavior)
   * [SpawnWaveOptions](#spawnwaveoptions)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [Trigger API Reference](https://github.com/BLKTower/TestWiki/wiki/Trigger-API-Reference)\\DCEI Types
+# [Trigger API Reference](Trigger-API-Reference)\\DCEI Types
 
 [](overview-start)
 
@@ -55,7 +58,7 @@ int stack_count
 ```
 #### Description
 [](description-start)
-
+Unit's behavior stats, including behavior name and stack count.
 [](description-end)
 
 #### Example Usage
@@ -81,7 +84,7 @@ string family
 ```
 #### Description
 [](description-start)
-
+Usually used to make something on happens with certain behaviors.
 [](description-end)
 
 #### Example Usage
@@ -107,7 +110,7 @@ string family
 ```
 #### Description
 [](description-start)
-
+Usually used to make something on happens with certain abilities.
 [](description-end)
 
 #### Example Usage
@@ -133,7 +136,7 @@ string family
 ```
 #### Description
 [](description-start)
-
+Usually used to make something on happens with certain weapons.
 [](description-end)
 
 #### Example Usage
@@ -159,7 +162,7 @@ bool not_critical_only
 ```
 #### Description
 [](description-start)
-
+Usually used to make the effect only triggers with only critical or not critical damage events.
 [](description-end)
 
 #### Example Usage
@@ -185,7 +188,7 @@ int stack_count
 ```
 #### Description
 [](description-start)
-
+Tag status on unit, with name and stack count.
 [](description-end)
 
 #### Example Usage
@@ -288,12 +291,15 @@ float y
 ```
 #### Description
 [](description-start)
-
+Usually use for Position 2D.
 [](description-end)
 
 #### Example Usage
 [](example-usage-start)
-
+```Lua
+local pos = {x = 1, y = 1}
+DCEI.SetUnitPosition2D(unit, pos.x, pos.y)
+```
 [](example-usage-end)
 
 [](extra-section-start)
@@ -315,16 +321,28 @@ float gold
 ```
 #### Description
 [](description-start)
-
+Ability cost table.
 [](description-end)
 
 #### Example Usage
 [](example-usage-start)
+```Lua
+function OnAbilityUse()
+    local id = DCEI.TriggeringAbilityId
+    local name = DCEI.TriggeringAbilityName
+    DCEI.LogMessage(name .. " use")
+    local cost = DCEI.GetAbilityCost(name)
+    for key, value in pairs(cost) do
+        DCEI.LogMessage(key .. " : " .. value)
+    end
+end
 
+DCEI.TriggerAddUseAbilityEvent(DCEI.UnitAny, OnAbilityUse)
+```
 [](example-usage-end)
 
 [](extra-section-start)
-
+[GetAbilityCost](Trigger-API-Reference-DCEI-Functions-Ability0#getabilitycost)
 [](extra-section-end)
 
 ## BehaviorModifier
@@ -345,7 +363,7 @@ float multiplier_factor
 ```
 #### Description
 [](description-start)
-
+--remove
 [](description-end)
 
 #### Example Usage
@@ -372,12 +390,18 @@ float z
 ```
 #### Description
 [](description-start)
-
+Can be used as Position 3D or Scale 3D.
 [](description-end)
 
 #### Example Usage
 [](example-usage-start)
-
+```Lua
+local duration = 1
+local ease = "Linear"
+local k1 = {x = min_scale, y = min_scale, z = min_scale}
+local k2 = {x = max_scale, y = max_scale, z = max_scale}
+local anim = DCEI.AnimateFrameScale(layout.Frame, k1, k2, duration, ease)
+```
 [](example-usage-end)
 
 [](extra-section-start)
@@ -402,7 +426,7 @@ string damage_source_name
 ```
 #### Description
 [](description-start)
-
+Get effect's context.
 [](description-end)
 
 #### Example Usage
@@ -429,16 +453,20 @@ bool center_at_unit_top
 ```
 #### Description
 [](description-start)
-
+Built in unit label option table.
 [](description-end)
 
 #### Example Usage
 [](example-usage-start)
-
+```Lua
+local label_options = {offset = {right = 1, up = 1, front = 1}, center_at_unit_origin = true, center_at_unit_top = true}
+DCEI.ShowUnitLabel(unit, "Unit", label_options)
+```
 [](example-usage-end)
 
 [](extra-section-start)
-
+[ShowUnitLabel](Trigger-API-Reference-DCEI-Functions-UI0#showunitlabel)
+[HideUnitLabel](Trigger-API-Reference-DCEI-Functions-UI0#hideunitlabel)
 [](extra-section-end)
 
 ## Offset
@@ -456,16 +484,28 @@ double front
 ```
 #### Description
 [](description-start)
-
+Helper table in some API for offset
 [](description-end)
 
 #### Example Usage
 [](example-usage-start)
+```Lua
+local frame = DCEI.NewText(DCEI.GetUiRoot())
+DCEI.SetText(frame, "Bob")
 
+local unit = DCEI.CreateUnit(1, 1, "Standard MeleeUnit", 16, 16, 0, -1)
+
+local options = {
+    offset = {up = 1.2},
+    center_at_unit_origin = true
+}
+
+DCEI.AttachToUnit(frame, unit, options)
+```
 [](example-usage-end)
 
 [](extra-section-start)
-
+[AttachFrameToUnit](Trigger-API-Reference-DCEI-Functions-Custom-UI5#attachframetounit)
 [](extra-section-end)
 
 ## TextOptions
@@ -481,7 +521,7 @@ Offset offset
 ```
 #### Description
 [](description-start)
-
+Text option.
 [](description-end)
 
 #### Example Usage
@@ -509,12 +549,16 @@ float a
 ```
 #### Description
 [](description-start)
-
+Color table. Notice the float is 0~1 instead of 0~255.
 [](description-end)
 
 #### Example Usage
 [](example-usage-start)
-
+```Lua
+local frame = DCEI.NewFrame(DCEI.GetUiRoot())
+DCEI.SetBackgroundImageColor(frame, 251/255, 79/255, 79/255, 1)
+DCEI.SetSize(frame, 100, 100)
+```
 [](example-usage-end)
 
 [](extra-section-start)
@@ -536,12 +580,14 @@ float b
 ```
 #### Description
 [](description-start)
-
+Color table. Notice the float is 0~1 instead of 0~255.
 [](description-end)
 
 #### Example Usage
 [](example-usage-start)
-
+```Lua
+DCEI.SetTextFrameColorRGB(text_frame, { r = 0.5, g = 0.5, b = 0.5 })
+```
 [](example-usage-end)
 
 [](extra-section-start)
@@ -564,7 +610,7 @@ int node_index
 ```
 #### Description
 [](description-start)
-
+--remove
 [](description-end)
 
 #### Example Usage
@@ -590,7 +636,7 @@ float duration
 ```
 #### Description
 [](description-start)
-
+--remove
 [](description-end)
 
 #### Example Usage
@@ -619,7 +665,7 @@ ColorRGBA debug_draw_color
 ```
 #### Description
 [](description-start)
-
+--remove
 [](description-end)
 
 #### Example Usage
@@ -659,7 +705,7 @@ JoystickOptions Default
 ```
 #### Description
 [](description-start)
-
+All the joystick options for virtual joystick.
 [](description-end)
 
 #### Example Usage
@@ -685,7 +731,7 @@ bool hide
 ```
 #### Description
 [](description-start)
-
+All the joystick button options for virtual joystick.
 [](description-end)
 
 #### Example Usage
@@ -714,7 +760,7 @@ Color title_box_color
 ```
 #### Description
 [](description-start)
-
+Big head message options
 [](description-end)
 
 #### Example Usage
@@ -741,7 +787,7 @@ double offset
 ```
 #### Description
 [](description-start)
-
+--remove
 [](description-end)
 
 #### Example Usage
@@ -774,7 +820,7 @@ List<string> yield_group
 ```
 #### Description
 [](description-start)
-
+--remove
 [](description-end)
 
 #### Example Usage
@@ -800,7 +846,7 @@ int stack
 ```
 #### Description
 [](description-start)
-
+--remove
 [](description-end)
 
 #### Example Usage
@@ -830,7 +876,7 @@ List<SpawnWaveInitialBehavior> behaviors
 ```
 #### Description
 [](description-start)
-
+--remove
 [](description-end)
 
 #### Example Usage

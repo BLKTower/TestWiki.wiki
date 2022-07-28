@@ -1,5 +1,6 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
 - [Data\Effect\Set Waypoints](#dataeffectset-waypoints)
   * [Target](#target)
@@ -8,61 +9,63 @@
   * [Dispersal Offset Range](#dispersal-offset-range)
   * [Use Natural Dispersal](#use-natural-dispersal)
   * [Ignore Rally Disabled Lanes](#ignore-rally-disabled-lanes)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [](dcei.engine.proto.Effect.set_waypoints)**[Data](https://github.com/funovus/editor-wiki/wiki/Data)\\[Effect](https://github.com/funovus/editor-wiki/wiki/Data-Effect)\Set Waypoints**
+# [](dcei.engine.proto.Effect.set_waypoints)**[Data](Data)\\[Effect](Data-Effect)\Set Waypoints** {DataDataEffectData-EffectSet-Waypoints}
 Sets the waypoint path for TD_Creep or Generic Controllable units.
 
 [](manual-wiki-start)
 
 [](manual-wiki-end)
 
-## [](dcei.engine.proto.EffectSetWaypoints.target)**Target**
+## [](dcei.engine.proto.EffectSetWaypoints.target)**Target**  {Target}
 Which unit to set waypoints for.
 
 [](manual-wiki-start)
 
 [](manual-wiki-end)
 
-## [](dcei.engine.proto.EffectSetWaypoints.waypoints)**Waypoints**
+## [](dcei.engine.proto.EffectSetWaypoints.waypoints)**Waypoints**  {Waypoints}
 Which method is used for setting waypoints.
 
 [](manual-wiki-start)
 
 [](manual-wiki-end)
 
-### [](dcei.engine.proto.EffectSetWaypoints.Waypoints.oneof_waypoints_type)**Waypoints Type**
-[](dcei.engine.proto.EffectSetWaypoints.Waypoints.oneof_waypoints_type)**SelectableType: [EffectSetWaypoints.Waypoints.Waypoints Type](https://github.com/funovus/editor-wiki/wiki/SelectableType#effectsetwaypointswaypointswaypoints-type)**
+### [](dcei.engine.proto.EffectSetWaypoints.Waypoints.oneof_waypoints_type)**Waypoints Type**  {Waypoints-Type}
+[](dcei.engine.proto.EffectSetWaypoints.Waypoints.oneof_waypoints_type)**SelectableType: [EffectSetWaypoints.Waypoints.Waypoints Type](SelectableType#effectsetwaypointswaypointswaypoints-type)**
 
 
 [](manual-wiki-start)
 
 [](manual-wiki-end)
 
-## [](dcei.engine.proto.EffectSetWaypoints.dispersal_offset)**Dispersal Offset**
+## [](dcei.engine.proto.EffectSetWaypoints.dispersal_offset)**Dispersal Offset**  {Dispersal-Offset}
 Sets the waypoints offset across the lane width (0 = left edge, 1 = right edge).
 
 [](manual-wiki-start)
 
 [](manual-wiki-end)
 
-## [](dcei.engine.proto.EffectSetWaypoints.dispersal_offset_range)**Dispersal Offset Range**
+## [](dcei.engine.proto.EffectSetWaypoints.dispersal_offset_range)**Dispersal Offset Range**  {Dispersal-Offset-Range}
 A random number between this and 0 will be added to the dispersal offset.
 
 [](manual-wiki-start)
 
 [](manual-wiki-end)
 
-## [](dcei.engine.proto.EffectSetWaypoints.use_natural_dispersal)**Use Natural Dispersal**
+## [](dcei.engine.proto.EffectSetWaypoints.use_natural_dispersal)**Use Natural Dispersal**  {Use-Natural-Dispersal}
 If checked, determine dispersal automatically from unit's current position.
 
 [](manual-wiki-start)
 
 [](manual-wiki-end)
 
-## [](dcei.engine.proto.EffectSetWaypoints.ignore_rally_disabled_lanes)**Ignore Rally Disabled Lanes**
+## [](dcei.engine.proto.EffectSetWaypoints.ignore_rally_disabled_lanes)**Ignore Rally Disabled Lanes**  {Ignore-Rally-Disabled-Lanes}
 When checked, lanes marked as "Disable Rally" as valid waypoints.
 
 [](manual-wiki-start)

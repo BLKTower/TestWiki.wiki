@@ -1,7 +1,16 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
-- [Trigger API Reference\DCEI Functions\Custom UI (5/7)](#trigger-api-referencedcei-functionscustom-ui-57)
+- [Trigger API Reference\DCEI Functions\Custom UI (5/8)](#trigger-api-referencedcei-functionscustom-ui-58)
+  * [void SetFramePaddingLeft(Transform ui, float padding)](#void-setframepaddinglefttransform-ui-float-padding)
+  * [void SetFramePaddingRight(Transform ui, float padding)](#void-setframepaddingrighttransform-ui-float-padding)
+  * [void SetFramePaddingTop(Transform ui, float padding)](#void-setframepaddingtoptransform-ui-float-padding)
+  * [void SetFramePaddingBottom(Transform ui, float padding)](#void-setframepaddingbottomtransform-ui-float-padding)
+  * [void SetFrameSpacing(Transform ui, float spacing)](#void-setframespacingtransform-ui-float-spacing)
+  * [void SetFrameLeftAlignment(Transform ui)](#void-setframeleftalignmenttransform-ui)
+  * [void SetFrameRightAlignment(Transform ui)](#void-setframerightalignmenttransform-ui)
+  * [void SetFrameTopAlignment(Transform ui)](#void-setframetopalignmenttransform-ui)
   * [void SetFrameBottomAlignment(Transform ui)](#void-setframebottomalignmenttransform-ui)
   * [void SetFrameCenterAlignment(Transform ui)](#void-setframecenteralignmenttransform-ui)
   * [void SetFrameLeftAlignmentInParent(Transform ui)](#void-setframeleftalignmentinparenttransform-ui)
@@ -24,25 +33,285 @@
   * [void SetFrameImageFillVertical(Transform ui)](#void-setframeimagefillverticaltransform-ui)
   * [void SetFrameImageFillRadial(Transform ui)](#void-setframeimagefillradialtransform-ui)
   * [void SetFrameImageFillOrigin(Transform ui, int origin)](#void-setframeimagefillorigintransform-ui-int-origin)
-  * [void SetFrameImageFillAmountExpression(Transform ui, string expression, bool inverse)](#void-setframeimagefillamountexpressiontransform-ui-string-expression-bool-inverse)
-  * [void SetFrameWidthExpression(Transform ui, string expression)](#void-setframewidthexpressiontransform-ui-string-expression)
-  * [void SetFrameHeightExpression(Transform ui, string expression)](#void-setframeheightexpressiontransform-ui-string-expression)
-  * [void SetFrameImageColorRGBA(Transform ui, ColorRGBA color)](#void-setframeimagecolorrgbatransform-ui-colorrgba-color)
-  * [void SetFrameImageColorExpression(Transform ui, string r, string g, string b, string a)](#void-setframeimagecolorexpressiontransform-ui-string-r-string-g-string-b-string-a)
-  * [void SetFrameImageGrayScale(Transform ui, bool isGrayScale)](#void-setframeimagegrayscaletransform-ui-bool-isgrayscale)
-  * [void SetFrameTooltipText(Transform ui, string text)](#void-setframetooltiptexttransform-ui-string-text)
-  * [void SetFrameTooltipOffset(int offset)](#void-setframetooltipoffsetint-offset)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [Trigger API Reference](https://github.com/BLKTower/TestWiki/wiki/Trigger-API-Reference)\\DCEI Functions\Custom UI (5/7)
+# [Trigger API Reference](Trigger-API-Reference)\\DCEI Functions\Custom UI (5/8) {Trigger-API-ReferenceDCEI-FunctionsCustom-UI-58}
 
 [](overview-start)
 
 [](overview-end)
 
-## void SetFrameBottomAlignment(Transform ui)
+## void SetFramePaddingLeft(Transform ui, float padding) {void-SetFramePaddingLeftTransform-ui-float-padding}
+```cs
+void SetFramePaddingLeft(Transform ui, float padding)
+```
+#### Description
+[](description-start)
+Sets the left padding for a UI frame.
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+- *Transform* `ui` the frame to set left padding for.
+- *float* `padding` the left padding to set.
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+```lua
+local frame1 = DCEI.NewFrame(DCEI.GetUiRoot())
+DCEI.SetBackgroundImageColor(frame1, 1, 0, 1, 0.4)
+DCEI.SetPaddingLeft(frame, 20)
+
+local frame2 = DCEI.NewFrame(frame1)
+DCEI.SetSize(frame2, 100, 100)
+DCEI.SetBackgroundImageColor(frame2, 0, 1, 1, 0.4)
+```
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void SetFramePaddingRight(Transform ui, float padding) {void-SetFramePaddingRightTransform-ui-float-padding}
+```cs
+void SetFramePaddingRight(Transform ui, float padding)
+```
+#### Description
+[](description-start)
+Sets the right padding for a UI frame.
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+- *Transform* `ui` the frame to set right padding for.
+- *float* `padding` the right padding to set.
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+```lua
+local frame1 = DCEI.NewFrame(DCEI.GetUiRoot())
+DCEI.SetBackgroundImageColor(frame1, 1, 0, 1, 0.4)
+DCEI.SetPaddingRight(frame1, 20)
+
+local frame2 = DCEI.NewFrame(frame1)
+DCEI.SetSize(frame2, 100, 100)
+DCEI.SetBackgroundImageColor(frame2, 0, 1, 1, 0.4)
+```
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void SetFramePaddingTop(Transform ui, float padding) {void-SetFramePaddingTopTransform-ui-float-padding}
+```cs
+void SetFramePaddingTop(Transform ui, float padding)
+```
+#### Description
+[](description-start)
+Sets the top padding for a UI frame.
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+- *Transform* `ui` the frame to set top padding for.
+- *float* `padding` the top padding to set.
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+```lua
+local frame1 = DCEI.NewFrame(DCEI.GetUiRoot())
+DCEI.SetBackgroundImageColor(frame1, 1, 0, 1, 0.4)
+DCEI.SetPaddingTop(frame1, 20)
+
+local frame2 = DCEI.NewFrame(frame1)
+DCEI.SetSize(frame2, 100, 100)
+DCEI.SetBackgroundImageColor(frame2, 0, 1, 1, 0.4)
+```
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void SetFramePaddingBottom(Transform ui, float padding) {void-SetFramePaddingBottomTransform-ui-float-padding}
+```cs
+void SetFramePaddingBottom(Transform ui, float padding)
+```
+#### Description
+[](description-start)
+Sets the bottom padding for a UI frame.
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+- *Transform* `ui` the frame to set bottom padding for.
+- *float* `padding` the bottom padding to set.
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+```lua
+local frame1 = DCEI.NewFrame(DCEI.GetUiRoot())
+DCEI.SetBackgroundImageColor(frame1, 1, 0, 1, 0.4)
+DCEI.SetPaddingBottom(frame1, 20)
+
+local frame2 = DCEI.NewFrame(frame1)
+DCEI.SetSize(frame2, 100, 100)
+DCEI.SetBackgroundImageColor(frame2, 0, 1, 1, 0.4)
+```
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void SetFrameSpacing(Transform ui, float spacing) {void-SetFrameSpacingTransform-ui-float-spacing}
+```cs
+void SetFrameSpacing(Transform ui, float spacing)
+```
+#### Description
+[](description-start)
+Sets the spacing between child elements for a UI frame. This function affects frames that automatically position their children, such as stacks or scrolls. For scrolls, this function should be called on the content frame returned by [DCEI.GetScrollContent()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#getscrollcontent).
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+- *Transform* `ui` the frame to set spacing for.
+- *float* `spacing` the spacing to set.
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+```lua
+local stack = DCEI.NewVStack(DCEI.GetUiRoot())
+DCEI.SetBackgroundImageColor(stack, 0, 0, 0, 0.4)
+DCEI.SetSpacing(stack, 20)
+DCEI.SetPadding(stack, 20)
+
+local frame1 = DCEI.NewFrame(stack)
+DCEI.SetSize(frame1, 100, 100)
+DCEI.SetBackgroundImageColor(frame1, 1, 0, 1, 0.4)
+
+local frame2 = DCEI.NewFrame(stack)
+DCEI.SetSize(frame2, 100, 100)
+DCEI.SetBackgroundImageColor(frame2, 0, 1, 1, 0.4)
+```
+[](example-usage-end)
+
+[](extra-section-start)
+#### Related
+- [NewVStack()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvstack)
+- [NewHStack()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newHstack)
+- [NewGrid()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newgrid)
+- [NewHScroll()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhscroll)
+- [NewVScroll()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvscroll)
+[](extra-section-end)
+
+## void SetFrameLeftAlignment(Transform ui) {void-SetFrameLeftAlignmentTransform-ui}
+```cs
+void SetFrameLeftAlignment(Transform ui)
+```
+#### Description
+[](description-start)
+Sets left alignment for a UI frame's contents.
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+- *Transform* `ui` the frame to set content alignment for.
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+```lua
+local frame1 = DCEI.NewFrame(DCEI.GetUiRoot())
+DCEI.SetSize(frame1, 200, 200)
+DCEI.SetBackgroundImageColor(frame1, 1, 0, 1, 0.4)
+DCEI.SetLeftAlignment(frame1)
+
+local frame2 = DCEI.NewFrame(frame1)
+DCEI.SetSize(frame2, 100, 100)
+DCEI.SetBackgroundImageColor(frame2, 0, 1, 1, 0.4)
+```
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void SetFrameRightAlignment(Transform ui) {void-SetFrameRightAlignmentTransform-ui}
+```cs
+void SetFrameRightAlignment(Transform ui)
+```
+#### Description
+[](description-start)
+Sets right alignment for a UI frame's contents.
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+- *Transform* `ui` the frame to set content alignment for.
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+```lua
+local frame1 = DCEI.NewFrame(DCEI.GetUiRoot())
+DCEI.SetSize(frame1, 200, 200)
+DCEI.SetBackgroundImageColor(frame1, 1, 0, 1, 0.4)
+DCEI.SetRightAlignment(frame1)
+
+local frame2 = DCEI.NewFrame(frame1)
+DCEI.SetSize(frame2, 100, 100)
+DCEI.SetBackgroundImageColor(frame2, 0, 1, 1, 0.4)
+```
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void SetFrameTopAlignment(Transform ui) {void-SetFrameTopAlignmentTransform-ui}
+```cs
+void SetFrameTopAlignment(Transform ui)
+```
+#### Description
+[](description-start)
+Sets top alignment for a UI frame's contents.
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+- *Transform* `ui` the frame to set content alignment for.
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+```lua
+local frame1 = DCEI.NewFrame(DCEI.GetUiRoot())
+DCEI.SetSize(frame1, 200, 200)
+DCEI.SetBackgroundImageColor(frame1, 1, 0, 1, 0.4)
+DCEI.SetTopAlignment(frame1)
+
+local frame2 = DCEI.NewFrame(frame1)
+DCEI.SetSize(frame2, 100, 100)
+DCEI.SetBackgroundImageColor(frame2, 0, 1, 1, 0.4)
+```
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void SetFrameBottomAlignment(Transform ui) {void-SetFrameBottomAlignmentTransform-ui}
 ```cs
 void SetFrameBottomAlignment(Transform ui)
 ```
@@ -74,7 +343,7 @@ DCEI.SetBackgroundImageColor(frame2, 0, 1, 1, 0.4)
 
 [](extra-section-end)
 
-## void SetFrameCenterAlignment(Transform ui)
+## void SetFrameCenterAlignment(Transform ui) {void-SetFrameCenterAlignmentTransform-ui}
 ```cs
 void SetFrameCenterAlignment(Transform ui)
 ```
@@ -113,7 +382,7 @@ DCEI.TriggerAddTimerEventElapsed(
 
 [](extra-section-end)
 
-## void SetFrameLeftAlignmentInParent(Transform ui)
+## void SetFrameLeftAlignmentInParent(Transform ui) {void-SetFrameLeftAlignmentInParentTransform-ui}
 ```cs
 void SetFrameLeftAlignmentInParent(Transform ui)
 ```
@@ -147,7 +416,7 @@ DCEI.SetLeftAlignmentInParent(frame2)
 
 [](extra-section-end)
 
-## void SetFrameRightAlignmentInParent(Transform ui)
+## void SetFrameRightAlignmentInParent(Transform ui) {void-SetFrameRightAlignmentInParentTransform-ui}
 ```cs
 void SetFrameRightAlignmentInParent(Transform ui)
 ```
@@ -181,7 +450,7 @@ DCEI.SetRightAlignmentInParent(frame2)
 
 [](extra-section-end)
 
-## void SetFrameTopAlignmentInParent(Transform ui)
+## void SetFrameTopAlignmentInParent(Transform ui) {void-SetFrameTopAlignmentInParentTransform-ui}
 ```cs
 void SetFrameTopAlignmentInParent(Transform ui)
 ```
@@ -215,7 +484,7 @@ DCEI.SetTopAlignmentInParent(frame2)
 
 [](extra-section-end)
 
-## void SetFrameBottomAlignmentInParent(Transform ui)
+## void SetFrameBottomAlignmentInParent(Transform ui) {void-SetFrameBottomAlignmentInParentTransform-ui}
 ```cs
 void SetFrameBottomAlignmentInParent(Transform ui)
 ```
@@ -249,7 +518,7 @@ DCEI.SetBottomAlignmentInParent(frame2)
 
 [](extra-section-end)
 
-## void SetFrameCenterAlignmentInParent(Transform ui)
+## void SetFrameCenterAlignmentInParent(Transform ui) {void-SetFrameCenterAlignmentInParentTransform-ui}
 ```cs
 void SetFrameCenterAlignmentInParent(Transform ui)
 ```
@@ -290,7 +559,7 @@ DCEI.TriggerAddTimerEventElapsed(
 
 [](extra-section-end)
 
-## void SetFrameHorizontalOffsetInParent(Transform ui, float value)
+## void SetFrameHorizontalOffsetInParent(Transform ui, float value) {void-SetFrameHorizontalOffsetInParentTransform-ui-float-value}
 ```cs
 void SetFrameHorizontalOffsetInParent(Transform ui, float value)
 ```
@@ -321,7 +590,7 @@ DCEI.SetHorizontalOffsetInParent(frame, 200)
 
 [](extra-section-end)
 
-## void SetFrameVerticalOffsetInParent(Transform ui, float value)
+## void SetFrameVerticalOffsetInParent(Transform ui, float value) {void-SetFrameVerticalOffsetInParentTransform-ui-float-value}
 ```cs
 void SetFrameVerticalOffsetInParent(Transform ui, float value)
 ```
@@ -352,13 +621,13 @@ DCEI.SetVerticalOffsetInParent(frame, 100)
 
 [](extra-section-end)
 
-## void SetFrameReverseChildrenFrameOrder(Transform ui, bool value)
+## void SetFrameReverseChildrenFrameOrder(Transform ui, bool value) {void-SetFrameReverseChildrenFrameOrderTransform-ui-bool-value}
 ```cs
 void SetFrameReverseChildrenFrameOrder(Transform ui, bool value)
 ```
 #### Description
 [](description-start)
-Reverses the order in which frames are added to a [HStack](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhstack), [VStack](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvstack), [HScroll](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhscroll), or [VScroll](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvscroll). This will affect newly added child frames as well as any child frames that have already been added.
+Reverses the order in which frames are added to a [HStack](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhstack), [VStack](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvstack), [HScroll](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhscroll), or [VScroll](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvscroll). This will affect newly added child frames as well as any child frames that have already been added.
 [](description-end)
 
 #### Parameters
@@ -394,14 +663,14 @@ DCEI.TriggerAddTimerEventElapsed(
 
 [](extra-section-start)
 #### Related
-- [NewVStack()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvstack)
-- [NewHStack()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newHstack)
-- [NewGrid()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newgrid)
-- [NewHScroll()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhscroll)
-- [NewVScroll()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvscroll)
+- [NewVStack()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvstack)
+- [NewHStack()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newHstack)
+- [NewGrid()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newgrid)
+- [NewHScroll()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhscroll)
+- [NewVScroll()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvscroll)
 [](extra-section-end)
 
-## void SetFrameImage(Transform ui, string name)
+## void SetFrameImage(Transform ui, string name) {void-SetFrameImageTransform-ui-string-name}
 ```cs
 void SetFrameImage(Transform ui, string name)
 ```
@@ -429,13 +698,13 @@ DCEI.SetBackgroundImage(frame, "airship_onMap")
 
 [](extra-section-end)
 
-## void SetFrameImageExpression(Transform ui, string expression)
+## void SetFrameImageExpression(Transform ui, string expression) {void-SetFrameImageExpressionTransform-ui-string-expression}
 ```cs
 void SetFrameImageExpression(Transform ui, string expression)
 ```
 #### Description
 [](description-start)
-Sets the background image of a frame to the given expression. Expressions use data bound by [DCEI.BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) or [BindUnit()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit).
+Sets the background image of a frame to the given expression. Expressions use data bound by [DCEI.BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) or [BindUnit()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit).
 [](description-end)
 
 #### Parameters
@@ -469,17 +738,17 @@ DCEI.SetBackgroundImageExpression(unit_frame, "selected.Info.Icon")
 
 [](extra-section-start)
 #### Related
-- [BindUnit()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit)
-- [BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata)
+- [BindUnit()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit)
+- [BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata)
 [](extra-section-end)
 
-## void SetFrameImageGrayScaleExpression(Transform ui, string expression)
+## void SetFrameImageGrayScaleExpression(Transform ui, string expression) {void-SetFrameImageGrayScaleExpressionTransform-ui-string-expression}
 ```cs
 void SetFrameImageGrayScaleExpression(Transform ui, string expression)
 ```
 #### Description
 [](description-start)
-Sets the background image of a frame to the given expression in gray scale. Expressions use data bound by [DCEI.BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) or [BindUnit()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit).
+Sets the background image of a frame to the given expression in gray scale. Expressions use data bound by [DCEI.BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) or [BindUnit()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit).
 [](description-end)
 
 #### Parameters
@@ -517,17 +786,17 @@ DCEI.SetBackgroundImageGrayScaleExpression(unit_frame, "selected.Health.Fraction
 
 [](extra-section-start)
 #### Related
-- [BindUnit()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit)
-- [BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata)
+- [BindUnit()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit)
+- [BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata)
 [](extra-section-end)
 
-## void SetButtonFrameEnableExpression(Transform ui, string expression)
+## void SetButtonFrameEnableExpression(Transform ui, string expression) {void-SetButtonFrameEnableExpressionTransform-ui-string-expression}
 ```cs
 void SetButtonFrameEnableExpression(Transform ui, string expression)
 ```
 #### Description
 [](description-start)
-Sets an expression to enable a button. Expressions use data bound by [DCEI.BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) or [BindUnit()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit).
+Sets an expression to enable a button. Expressions use data bound by [DCEI.BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) or [BindUnit()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit).
 [](description-end)
 
 #### Parameters
@@ -561,8 +830,8 @@ DCEI.SetEnableButtonExpression(unit_button, "selected.Health.Fraction")
 
 [](extra-section-start)
 #### Related
-- [BindUnit()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit)
-- [BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata)
+- [BindUnit()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit)
+- [BindData()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata)
 - [](extra-section-end)
 
 ## SetBackgroundImageTiled()
@@ -571,7 +840,7 @@ void SetBackgroundImageTiled(Transform ui, bool setTiled)
 ```
 #### Description
 [](description-start)
-Sets the tiling of the background image for a UI frame. If tiling is disabled, the image is stretched to fill the frame. You can adjust the tiling resolution with [DCEI.SetPixelsPerUnitMultiplier](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setpixelsperunitmultiplier).
+Sets the tiling of the background image for a UI frame. If tiling is disabled, the image is stretched to fill the frame. You can adjust the tiling resolution with [DCEI.SetPixelsPerUnitMultiplier](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setpixelsperunitmultiplier).
 [](description-end)
 
 #### Parameters
@@ -593,7 +862,7 @@ DCEI.SetBackgroundImageTiled(frame, true)
 [](extra-section-start)
 [](extra-section-end)
 
-## void SetFrameImageTiled(Transform ui, bool setTiled)
+## void SetFrameImageTiled(Transform ui, bool setTiled) {void-SetFrameImageTiledTransform-ui-bool-setTiled}
 ```cs
 void SetFrameImageTiled(Transform ui, bool setTiled)
 ```
@@ -616,13 +885,13 @@ void SetFrameImageTiled(Transform ui, bool setTiled)
 
 [](extra-section-end)
 
-## void SetFramePixelsPerUnitMultiplier(Transform ui, float pixelsPerUnitMultiplier)
+## void SetFramePixelsPerUnitMultiplier(Transform ui, float pixelsPerUnitMultiplier) {void-SetFramePixelsPerUnitMultiplierTransform-ui-float-pixelsPerUnitMultiplier}
 ```cs
 void SetFramePixelsPerUnitMultiplier(Transform ui, float pixelsPerUnitMultiplier)
 ```
 #### Description
 [](description-start)
-Sets the pixels per unit multiplier for a UI frame. This multiplier is the ratio between screen units and image pixels. This can be used to adjust the tiling resolution of frames using [DCEI.SetBackgroundImageTiled()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagetiled) and the edge/corner resolution of nineslice textures.
+Sets the pixels per unit multiplier for a UI frame. This multiplier is the ratio between screen units and image pixels. This can be used to adjust the tiling resolution of frames using [DCEI.SetBackgroundImageTiled()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagetiled) and the edge/corner resolution of nineslice textures.
 [](description-end)
 
 #### Parameters
@@ -644,10 +913,10 @@ DCEI.SetPixelsPerUnitMultiplier(frame, 5)
 
 [](extra-section-start)
 #### Related
-- [SetBackgroundImageTiled()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagetiled)
+- [SetBackgroundImageTiled()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagetiled)
 [](extra-section-end)
 
-## void SetFrameImageFillAmount(Transform ui, float fill)
+## void SetFrameImageFillAmount(Transform ui, float fill) {void-SetFrameImageFillAmountTransform-ui-float-fill}
 ```cs
 void SetFrameImageFillAmount(Transform ui, float fill)
 ```
@@ -674,16 +943,16 @@ DCEI.SetBackgroundImageFillAmount(frame, 0.5)
 
 [](extra-section-start)
 #### Related
-- [GetBackgroundImageFillAmount()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#getbackgroundimagefillamount)
-- [SetBackgroundImageFillHorizontal()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillhorizontal)
-- [SetBackgroundImageFillVertical()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillvertical)
-- [SetBackgroundImageFillRadial()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillradial)
-- [SetBackgroundImageFillOrigin()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillorigin)
-- [SetBackgroundImageFillAmountExpression()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillamountexpression)
-- [AnimateBackgroundImageFillAmount()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#animatebackgroundimagefillamount)
+- [GetBackgroundImageFillAmount()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#getbackgroundimagefillamount)
+- [SetBackgroundImageFillHorizontal()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillhorizontal)
+- [SetBackgroundImageFillVertical()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillvertical)
+- [SetBackgroundImageFillRadial()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillradial)
+- [SetBackgroundImageFillOrigin()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillorigin)
+- [SetBackgroundImageFillAmountExpression()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillamountexpression)
+- [AnimateBackgroundImageFillAmount()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#animatebackgroundimagefillamount)
 [](extra-section-end)
 
-## float GetFrameImageFillAmount(Transform ui)
+## float GetFrameImageFillAmount(Transform ui) {float-GetFrameImageFillAmountTransform-ui}
 ```cs
 float GetFrameImageFillAmount(Transform ui)
 ```
@@ -711,16 +980,16 @@ DCEI.LogMessage("Frame background image fill amount: " .. fill)
 [](example-usage-end)
 
 [](extra-section-start)
-- [SetBackgroundImageFillAmount()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillamount)
-- [SetBackgroundImageFillHorizontal()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillhorizontal)
-- [SetBackgroundImageFillVertical()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillvertical)
-- [SetBackgroundImageFillRadial()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillradial)
-- [SetBackgroundImageFillOrigin()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillorigin)
-- [SetBackgroundImageFillAmountExpression()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillamountexpression)
-- [AnimateBackgroundImageFillAmount()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#animatebackgroundimagefillamount)
+- [SetBackgroundImageFillAmount()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillamount)
+- [SetBackgroundImageFillHorizontal()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillhorizontal)
+- [SetBackgroundImageFillVertical()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillvertical)
+- [SetBackgroundImageFillRadial()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillradial)
+- [SetBackgroundImageFillOrigin()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillorigin)
+- [SetBackgroundImageFillAmountExpression()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillamountexpression)
+- [AnimateBackgroundImageFillAmount()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#animatebackgroundimagefillamount)
 [](extra-section-end)
 
-## void SetFrameImageFillHorizontal(Transform ui)
+## void SetFrameImageFillHorizontal(Transform ui) {void-SetFrameImageFillHorizontalTransform-ui}
 ```cs
 void SetFrameImageFillHorizontal(Transform ui)
 ```
@@ -746,16 +1015,16 @@ DCEI.SetBackgroundImageFillHorizontal(frame)
 [](example-usage-end)
 
 [](extra-section-start)
-- [SetBackgroundImageFillAmount()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillamount)
-- [GetBackgroundImageFillAmount()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#getbackgroundimagefillamount)
-- [SetBackgroundImageFillVertical()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillvertical)
-- [SetBackgroundImageFillRadial()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillradial)
-- [SetBackgroundImageFillOrigin()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillorigin)
-- [SetBackgroundImageFillAmountExpression()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillamountexpression)
-- [AnimateBackgroundImageFillAmount()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#animatebackgroundimagefillamount)
+- [SetBackgroundImageFillAmount()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillamount)
+- [GetBackgroundImageFillAmount()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#getbackgroundimagefillamount)
+- [SetBackgroundImageFillVertical()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillvertical)
+- [SetBackgroundImageFillRadial()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillradial)
+- [SetBackgroundImageFillOrigin()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillorigin)
+- [SetBackgroundImageFillAmountExpression()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillamountexpression)
+- [AnimateBackgroundImageFillAmount()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#animatebackgroundimagefillamount)
 [](extra-section-end)
 
-## void SetFrameImageFillVertical(Transform ui)
+## void SetFrameImageFillVertical(Transform ui) {void-SetFrameImageFillVerticalTransform-ui}
 ```cs
 void SetFrameImageFillVertical(Transform ui)
 ```
@@ -781,16 +1050,16 @@ DCEI.SetBackgroundImageFillVertical(frame)
 [](example-usage-end)
 
 [](extra-section-start)
-- [SetBackgroundImageFillAmount()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillamount)
-- [GetBackgroundImageFillAmount()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#getbackgroundimagefillamount)
-- [SetBackgroundImageFillHorizontal()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillhorizontal)
-- [SetBackgroundImageFillRadial()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillradial)
-- [SetBackgroundImageFillOrigin()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillorigin)
-- [SetBackgroundImageFillAmountExpression()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillamountexpression)
-- [AnimateBackgroundImageFillAmount()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#animatebackgroundimagefillamount)
+- [SetBackgroundImageFillAmount()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillamount)
+- [GetBackgroundImageFillAmount()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#getbackgroundimagefillamount)
+- [SetBackgroundImageFillHorizontal()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillhorizontal)
+- [SetBackgroundImageFillRadial()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillradial)
+- [SetBackgroundImageFillOrigin()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillorigin)
+- [SetBackgroundImageFillAmountExpression()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillamountexpression)
+- [AnimateBackgroundImageFillAmount()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#animatebackgroundimagefillamount)
 [](extra-section-end)
 
-## void SetFrameImageFillRadial(Transform ui)
+## void SetFrameImageFillRadial(Transform ui) {void-SetFrameImageFillRadialTransform-ui}
 ```cs
 void SetFrameImageFillRadial(Transform ui)
 ```
@@ -816,16 +1085,16 @@ DCEI.SetBackgroundImageFillRadial(frame)
 [](example-usage-end)
 
 [](extra-section-start)
-- [SetBackgroundImageFillAmount()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillamount)
-- [GetBackgroundImageFillAmount()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#getbackgroundimagefillamount)
-- [SetBackgroundImageFillHorizontal()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillhorizontal)
-- [SetBackgroundImageFillVertical()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillvertical)
-- [SetBackgroundImageFillOrigin()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillorigin)
-- [SetBackgroundImageFillAmountExpression()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillamountexpression)
-- [AnimateBackgroundImageFillAmount()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#animatebackgroundimagefillamount)
+- [SetBackgroundImageFillAmount()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillamount)
+- [GetBackgroundImageFillAmount()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#getbackgroundimagefillamount)
+- [SetBackgroundImageFillHorizontal()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillhorizontal)
+- [SetBackgroundImageFillVertical()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillvertical)
+- [SetBackgroundImageFillOrigin()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillorigin)
+- [SetBackgroundImageFillAmountExpression()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillamountexpression)
+- [AnimateBackgroundImageFillAmount()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#animatebackgroundimagefillamount)
 [](extra-section-end)
 
-## void SetFrameImageFillOrigin(Transform ui, int origin)
+## void SetFrameImageFillOrigin(Transform ui, int origin) {void-SetFrameImageFillOriginTransform-ui-int-origin}
 ```cs
 void SetFrameImageFillOrigin(Transform ui, int origin)
 ```
@@ -858,325 +1127,12 @@ DCEI.SetBackgroundImageFillAmount(countdown, 0.75)
 [](example-usage-end)
 
 [](extra-section-start)
-- [SetBackgroundImageFillAmount()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillamount)
-- [GetBackgroundImageFillAmount()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#getbackgroundimagefillamount)
-- [SetBackgroundImageFillHorizontal()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillhorizontal)
-- [SetBackgroundImageFillVertical()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillvertical)
-- [SetBackgroundImageFillRadial()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillradial)
-- [SetBackgroundImageFillAmountExpression()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillamountexpression)
-- [AnimateBackgroundImageFillAmount()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#animatebackgroundimagefillamount)
-[](extra-section-end)
-
-## void SetFrameImageFillAmountExpression(Transform ui, string expression, bool inverse)
-```cs
-void SetFrameImageFillAmountExpression(Transform ui, string expression, bool inverse)
-```
-#### Description
-[](description-start)
-Sets the fill amount for the background image. Expressions use data bound by [DCEI.BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) or [BindUnit()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit).
-[](description-end)
-
-#### Parameters
-[](parameters-start)
-- *Transform* `ui` the frame to set the background image fill amount for.
-- *string* `expression` an expression for the fill amount (between 0 and 1).
-- *bool* `inverse` if true, inverts the fill amount (does 1-expression).
-[](parameters-end)
-
-#### Example Usage
-[](example-usage-start)
-```lua
-local vstack = DCEI.NewVStack(DCEI.GetUiRoot())
-
-local data = {fill = 0.7}
-DCEI.BindData("data", data)
-
-local data_frame = DCEI.NewFrame(vstack)
-DCEI.SetSize(data_frame, 100, 100)
-DCEI.SetBackgroundImage(data_frame, "airship_onMap")
-DCEI.SetBackgroundImageFillAmountExpression(data_frame, "data.fill", false)
-
-local unit_frame = DCEI.NewFrame(vstack)
-DCEI.SetBackgroundImage(unit_frame, "quest_page_progression_fill")
-DCEI.SetSize(unit_frame, 100, 10)
-
-local unit = DCEI.CreateUnit(1, 1, "Standard MeleeUnit", 16, 16, 0, -1)
-DCEI.BindUnit("selected", unit)
-DCEI.SetBackgroundImageFillAmountExpression(unit_frame, "selected.Health.Fraction", false)
-```
-[](example-usage-end)
-
-[](extra-section-start)
-#### Related
-- [BindUnit()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit)
-- [BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata)
-- [SetBackgroundImageFillAmount()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillamount)
-- [GetBackgroundImageFillAmount()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#getbackgroundimagefillamount)
-- [SetBackgroundImageFillHorizontal()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillhorizontal)
-- [SetBackgroundImageFillVertical()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillvertical)
-- [SetBackgroundImageFillRadial()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillradial)
-- [SetBackgroundImageFillOrigin()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillorigin)
-- [AnimateBackgroundImageFillAmount()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#animatebackgroundimagefillamount)
-[](extra-section-end)
-
-## void SetFrameWidthExpression(Transform ui, string expression)
-```cs
-void SetFrameWidthExpression(Transform ui, string expression)
-```
-#### Description
-[](description-start)
-Sets the width of a UI frame. Expressions use data bound by [DCEI.BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) or [BindUnit()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit).
-[](description-end)
-
-#### Parameters
-[](parameters-start)
-- *Transform* `ui` the frame to set the width for.
-- *string* `expression` an expression for the width.
-[](parameters-end)
-
-#### Example Usage
-[](example-usage-start)
-```lua
-local vstack = DCEI.NewVStack(DCEI.GetUiRoot())
-
-local data_frame = DCEI.NewFrame(vstack)
-DCEI.SetBackgroundImageColor(data_frame, 0.5, 0, 1, 1)
-
-local data = {width = 100, height = 100}
-DCEI.BindData("data", data)
-DCEI.SetWidthExpression(data_frame, "data.width")
-DCEI.SetHeightExpression(data_frame, "data.height")
-
-local unit_frame = DCEI.NewFrame(vstack)
-DCEI.SetBackgroundImageColor(unit_frame, 0, 1, 0.5, 1)
-
-local unit = DCEI.CreateUnit(1, 1, "Standard MeleeUnit", 16, 16, 0, -1)
-DCEI.BindUnit("selected", unit)
-DCEI.SetWidthExpression(unit_frame, "selected.Health.Max")
-DCEI.SetHeightExpression(unit_frame, "selected.Health.Current")
-```
-[](example-usage-end)
-
-[](extra-section-start)
-#### Related
-- [BindUnit()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit)
-- [BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata)
-[](extra-section-end)
-
-## void SetFrameHeightExpression(Transform ui, string expression)
-```cs
-void SetFrameHeightExpression(Transform ui, string expression)
-```
-#### Description
-[](description-start)
-Sets the height of a UI frame. Expressions use data bound by [DCEI.BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) or [BindUnit()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit).
-[](description-end)
-
-#### Parameters
-[](parameters-start)
-- *Transform* `ui` the frame to set the height for.
-- *string* `expression` an expression for the height.
-[](parameters-end)
-
-#### Example Usage
-[](example-usage-start)
-```lua
-local vstack = DCEI.NewVStack(DCEI.GetUiRoot())
-
-local data_frame = DCEI.NewFrame(vstack)
-DCEI.SetBackgroundImageColor(data_frame, 0.5, 0, 1, 1)
-
-local data = {width = 100, height = 100}
-DCEI.BindData("data", data)
-DCEI.SetWidthExpression(data_frame, "data.width")
-DCEI.SetHeightExpression(data_frame, "data.height")
-
-local unit_frame = DCEI.NewFrame(vstack)
-DCEI.SetBackgroundImageColor(unit_frame, 0, 1, 0.5, 1)
-
-local unit = DCEI.CreateUnit(1, 1, "Standard MeleeUnit", 16, 16, 0, -1)
-DCEI.BindUnit("selected", unit)
-DCEI.SetWidthExpression(unit_frame, "selected.Health.Max")
-DCEI.SetHeightExpression(unit_frame, "selected.Health.Current")
-```
-[](example-usage-end)
-
-[](extra-section-start)
-#### Related
-- [BindUnit()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit)
-- [BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata)
-[](extra-section-end)
-
-## void SetFrameImageColorRGBA(Transform ui, ColorRGBA color)
-```cs
-void SetFrameImageColorRGBA(Transform ui, ColorRGBA color)
-```
-#### Description
-[](description-start)
-
-[](description-end)
-
-#### Parameters
-[](parameters-start)
-
-[](parameters-end)
-
-#### Example Usage
-[](example-usage-start)
-
-[](example-usage-end)
-
-[](extra-section-start)
-
-[](extra-section-end)
-
-## void SetFrameImageColorExpression(Transform ui, string r, string g, string b, string a)
-```cs
-void SetFrameImageColorExpression(Transform ui, string r, string g, string b, string a)
-```
-#### Description
-[](description-start)
-Applies a tint color to the frame using RGBA values (valid values are between 0 and 1). Note that frames without background images can be tinted a solid color. Alpha 1 is completely opaque, alpha 0 is completely transparent. Expressions use data bound by [DCEI.BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata) or [BindUnit()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit).
-[](description-end)
-
-#### Parameters
-[](parameters-start)
-- <i>Transform</i> `ui` the frame to tint.
-- <i>float</i> `r` an expression for the red value of the tint color (between 0 and 1).
-- <i>float</i> `g` an expression for the green value of the tint color (between 0 and 1).
-- <i>float</i> `b` an expression for the blue value of the tint color (between 0 and 1).
-- <i>float</i> `a` an expression for the alpha value of the tint color (between 0 and 1).
-[](parameters-end)
-
-#### Example Usage
-[](example-usage-start)
-```lua
-local vstack = DCEI.NewVStack(DCEI.GetUiRoot())
-
-local data = {bg_color = {r = 0.5, g = 0, b = 1, a = 1}}
-DCEI.BindData("data", data)
-
-local data_frame = DCEI.NewFrame(vstack)
-DCEI.SetSize(data_frame, 200, 100)
-DCEI.SetBackgroundImageColorExpression(data_frame, "data.bg_color.r", "data.bg_color.g", "data.bg_color.b", "data.bg_color.a")
-
-local unit_frame = DCEI.NewFrame(vstack)
-DCEI.SetSize(unit_frame, 200, 100)
-
-local unit = DCEI.CreateUnit(1, 1, "Standard MeleeUnit", 16, 16, 0, -1)
-DCEI.BindUnit("selected", unit)
-
-local rgbval = "selected.Health.Fraction"
-DCEI.SetBackgroundImageColorExpression(unit_frame, rgbval, rgbval, rgbval, rgbval)
-```
-[](example-usage-end)
-
-[](extra-section-start)
-#### Related
-- [BindUnit()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#bindunit)
-- [BindData()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#binddata)
-[](extra-section-end)
-
-## void SetFrameImageGrayScale(Transform ui, bool isGrayScale)
-```cs
-void SetFrameImageGrayScale(Transform ui, bool isGrayScale)
-```
-#### Description
-[](description-start)
-Sets if the background image is rendered in gray scale for a UI frame.
-[](description-end)
-
-#### Parameters
-[](parameters-start)
-- *Transform* `ui` the frame to set the background image gray scale for.
-- *bool* `isGrayScale` if true, renders the background image in gray scale. The default value is false for newly created frames.
-[](parameters-end)
-
-#### Example Usage
-[](example-usage-start)
-```lua
-local frame = DCEI.NewFrame(DCEI.GetUiRoot())
-DCEI.SetSize(frame, 100, 100)
-DCEI.SetBackgroundImage(frame, "airship_onMap")
-DCEI.SetBackgroundImageGrayScale(frame, true)
-```
-[](example-usage-end)
-
-[](extra-section-start)
-
-[](extra-section-end)
-
-## void SetFrameTooltipText(Transform ui, string text)
-```cs
-void SetFrameTooltipText(Transform ui, string text)
-```
-#### Description
-[](description-start)
-Sets the tooltip text for a UI frame. Child frame tooltips will display over parent frame tooltips.
-[](description-end)
-
-#### Parameters
-[](parameters-start)
-- *Transform* `ui` the frame to set the tooltip text for.
-- *string* `text` the text of the tooltip.
-[](parameters-end)
-
-#### Example Usage
-[](example-usage-start)
-```lua
-local frame = DCEI.NewFrame(DCEI.GetUiRoot())
-DCEI.SetSize(frame, 100, 100)
-DCEI.SetBackgroundImage(frame, "airship_onMap")
-DCEI.SetTooltipText(frame, "Frame 1")
-```
-[](example-usage-end)
-
-[](extra-section-start)
-#### Related
-- [SetTooltipOffset()](#settooltipoffset)
-- [SetTooltipStyle()](#settooltipstyle)
-- [SetTooltipPosition()](#settooltipposition)
-- [SetTooltipBackgroundImage()](#settooltipbackgroundimage)
-- [SetTooltipFontSize()](#settooltipfontsize)
-- [SetTooltipPadding()](#settooltippadding)
-- [SetTooltipMaxWidth()](#settooltipmaxwidth)
-- [SetTooltipTextColor()](#settooltiptextcolor)
-[](extra-section-end)
-
-## void SetFrameTooltipOffset(int offset)
-```cs
-void SetFrameTooltipOffset(int offset)
-```
-#### Description
-[](description-start)
-Sets the tooltip offset from the cursor. This will affect all tooltips.
-[](description-end)
-
-#### Parameters
-[](parameters-start)
-- *int* `offset` the offset from the cursor. Negative numbers will cause the tooltip to flicker.
-[](parameters-end)
-
-#### Example Usage
-[](example-usage-start)
-```lua
-local frame = DCEI.NewFrame(DCEI.GetUiRoot())
-DCEI.SetSize(frame, 100, 100)
-DCEI.SetBackgroundImage(frame, "airship_onMap")
-DCEI.SetTooltipText(frame, "Frame 1")
-DCEI.SetTooltipOffset(100)
-```
-[](example-usage-end)
-
-[](extra-section-start)
-#### Related
-- [SetTooltipText()](#settooltiptext)
-- [SetTooltipStyle()](#settooltipstyle)
-- [SetTooltipPosition()](#settooltipposition)
-- [SetTooltipBackgroundImage()](#settooltipbackgroundimage)
-- [SetTooltipFontSize()](#settooltipfontsize)
-- [SetTooltipPadding()](#settooltippadding)
-- [SetTooltipMaxWidth()](#settooltipmaxwidth)
-- [SetTooltipTextColor()](#settooltiptextcolor)
+- [SetBackgroundImageFillAmount()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillamount)
+- [GetBackgroundImageFillAmount()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#getbackgroundimagefillamount)
+- [SetBackgroundImageFillHorizontal()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillhorizontal)
+- [SetBackgroundImageFillVertical()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillvertical)
+- [SetBackgroundImageFillRadial()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillradial)
+- [SetBackgroundImageFillAmountExpression()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillamountexpression)
+- [AnimateBackgroundImageFillAmount()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#animatebackgroundimagefillamount)
 [](extra-section-end)
 

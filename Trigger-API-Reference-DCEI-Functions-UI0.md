@@ -1,5 +1,6 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
 - [Trigger API Reference\DCEI Functions\UI (1/2)](#trigger-api-referencedcei-functionsui-12)
   * [void ShowFeedbackMessage(string message)](#void-showfeedbackmessagestring-message)
@@ -32,17 +33,19 @@
   * [void ShowBigHeadMessage(string title, string message, string image)](#void-showbigheadmessagestring-title-string-message-string-image)
   * [void ShowBigHeadMessage(string title, string message, string image, BigHeadMessageOptions options)](#void-showbigheadmessagestring-title-string-message-string-image-bigheadmessageoptions-options)
   * [void HideBigHeadMessage()](#void-hidebigheadmessage)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [Trigger API Reference](https://github.com/BLKTower/TestWiki/wiki/Trigger-API-Reference)\\DCEI Functions\UI (1/2)
+# [Trigger API Reference](Trigger-API-Reference)\\DCEI Functions\UI (1/2) {Trigger-API-ReferenceDCEI-FunctionsUI-12}
 
 [](overview-start)
 
 [](overview-end)
 
-## void ShowFeedbackMessage(string message)
+## void ShowFeedbackMessage(string message) {void-ShowFeedbackMessagestring-message}
 ```cs
 void ShowFeedbackMessage(string message)
 ```
@@ -67,7 +70,7 @@ DCEI.ShowFeedbackMessage("Message")
 
 [](extra-section-end)
 
-## void ShowSystemUi(int typeId)
+## void ShowSystemUi(int typeId) {void-ShowSystemUiint-typeId}
 ```cs
 void ShowSystemUi(int typeId)
 ```
@@ -97,7 +100,7 @@ DCEI.ShowSystemUi(0)
 
 [](extra-section-end)
 
-## void HideSystemUi(int typeId)
+## void HideSystemUi(int typeId) {void-HideSystemUiint-typeId}
 ```cs
 void HideSystemUi(int typeId)
 ```
@@ -127,7 +130,7 @@ DCEI.HideSystemUi(1)
 
 [](extra-section-end)
 
-## void ShowAbilitiesUi(int id, unit unit)
+## void ShowAbilitiesUi(int id, unit unit) {void-ShowAbilitiesUiint-id-unit-unit}
 ```cs
 void ShowAbilitiesUi(int id, unit unit)
 ```
@@ -153,7 +156,7 @@ DCEI.ShowAbilitiesUi(1, unit)
 
 [](extra-section-end)
 
-## void ShowAbilitiesUiInSlot(int id, unit unit, int slotKey)
+## void ShowAbilitiesUiInSlot(int id, unit unit, int slotKey) {void-ShowAbilitiesUiInSlotint-id-unit-unit-int-slotKey}
 ```cs
 void ShowAbilitiesUiInSlot(int id, unit unit, int slotKey)
 ```
@@ -180,7 +183,7 @@ DCEI.ShowAbilitiesUiInSlot(1, unit, 3)
 
 [](extra-section-end)
 
-## void HideAbilitiesUi(int id, unit unit)
+## void HideAbilitiesUi(int id, unit unit) {void-HideAbilitiesUiint-id-unit-unit}
 ```cs
 void HideAbilitiesUi(int id, unit unit)
 ```
@@ -206,7 +209,7 @@ DCEI.HideAbilitiesUi(1, unit)
 
 [](extra-section-end)
 
-## void ShowAbilitiesUiForPlayer(int id, unit unit, int player)
+## void ShowAbilitiesUiForPlayer(int id, unit unit, int player) {void-ShowAbilitiesUiForPlayerint-id-unit-unit-int-player}
 ```cs
 void ShowAbilitiesUiForPlayer(int id, unit unit, int player)
 ```
@@ -233,7 +236,7 @@ DCEI.ShowAbilitiesUiForPlayer(1, unit, 1)
 
 [](extra-section-end)
 
-## void HideAbilitiesUiForPlayer(int id, unit unit, int player)
+## void HideAbilitiesUiForPlayer(int id, unit unit, int player) {void-HideAbilitiesUiForPlayerint-id-unit-unit-int-player}
 ```cs
 void HideAbilitiesUiForPlayer(int id, unit unit, int player)
 ```
@@ -260,7 +263,7 @@ DCEI.HideAbilitiesUiForPlayer(1, unit, 1)
 
 [](extra-section-end)
 
-## void ShowUnitStatusUi(int id, unit unit)
+## void ShowUnitStatusUi(int id, unit unit) {void-ShowUnitStatusUiint-id-unit-unit}
 ```cs
 void ShowUnitStatusUi(int id, unit unit)
 ```
@@ -298,7 +301,7 @@ DCEI.ShowUnitStatusUi(9, unit)
 
 [](extra-section-end)
 
-## void ShowUnitStatusUiForPlayer(int id, unit unit, int player)
+## void ShowUnitStatusUiForPlayer(int id, unit unit, int player) {void-ShowUnitStatusUiForPlayerint-id-unit-unit-int-player}
 ```cs
 void ShowUnitStatusUiForPlayer(int id, unit unit, int player)
 ```
@@ -337,7 +340,7 @@ DCEI.ShowUnitStatusUi(9, unit, 1)
 
 [](extra-section-end)
 
-## void SetUnitHealthBarUiScale(float scale)
+## void SetUnitHealthBarUiScale(float scale) {void-SetUnitHealthBarUiScalefloat-scale}
 ```cs
 void SetUnitHealthBarUiScale(float scale)
 ```
@@ -348,7 +351,7 @@ Sets the scale of the unit health bar UI.
 
 #### Parameters
 [](parameters-start)
-- *float* `scale` the scale of the unit health bar. A value of `0` will hide the health bar, useful when using [ShowUnitStatusUi()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-UI0#showunitstatusui) or custom frames.
+- *float* `scale` the scale of the unit health bar. A value of `0` will hide the health bar, useful when using [ShowUnitStatusUi()](Trigger-API-Reference-DCEI-Functions-UI0#showunitstatusui) or custom frames.
 [](parameters-end)
 
 #### Example Usage
@@ -362,13 +365,13 @@ DCEI.SetUnitHealthBarUiScale(0.5)
 
 [](extra-section-end)
 
-## void SetGoldRewardTextScale(float scale)
+## void SetGoldRewardTextScale(float scale) {void-SetGoldRewardTextScalefloat-scale}
 ```cs
 void SetGoldRewardTextScale(float scale)
 ```
 #### Description
 [](description-start)
-Sets the scale of the gold reward text, displayed when units with a [bounty](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Unit1#setgoldbounty) are killed.
+Sets the scale of the gold reward text, displayed when units with a [bounty](Trigger-API-Reference-DCEI-Functions-Unit1#setgoldbounty) are killed.
 [](description-end)
 
 #### Parameters
@@ -387,7 +390,7 @@ DCEI.SetGoldRewardTextScale(2)
 
 [](extra-section-end)
 
-## void ShowSpeechBubble(unit unit, int width, string content, string title)
+## void ShowSpeechBubble(unit unit, int width, string content, string title) {void-ShowSpeechBubbleunit-unit-int-width-string-content-string-title}
 ```cs
 void ShowSpeechBubble(unit unit, int width, string content, string title)
 ```
@@ -415,7 +418,7 @@ DCEI.ShowSpeechBubble(unit, 100, "Content", "Title")
 
 [](extra-section-end)
 
-## void ShowSpeechBubble(unit unit, int width, string content, string title, TextOptions options)
+## void ShowSpeechBubble(unit unit, int width, string content, string title, TextOptions options) {void-ShowSpeechBubbleunit-unit-int-width-string-content-string-title-TextOptions-options}
 ```cs
 void ShowSpeechBubble(unit unit, int width, string content, string title, TextOptions options)
 ```
@@ -430,7 +433,7 @@ Displays a speech bubble for the given unit. Speech bubble will disappear if the
 - *int* `width` theoretically, the width of the speech bubble. Appears to instead control the offset of the bubble containing the text from the arrow.
 - *string* `content` the content of the speech bubble.
 - *string* `title` the title of the speech bubble. Commonly used to show speaker name.
-- *[TextOptions](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#textoptions)* `options` the text options for the speech bubble. This controls the offset of the entire speech bubble.
+- *[TextOptions](Trigger-API-Reference-DCEI-Types#textoptions)* `options` the text options for the speech bubble. This controls the offset of the entire speech bubble.
 [](parameters-end)
 
 #### Example Usage
@@ -445,7 +448,7 @@ DCEI.ShowSpeechBubble(unit, 100, "Content", "Title", text_options)
 
 [](extra-section-end)
 
-## void ShowUnitLabel(unit unit, string content)
+## void ShowUnitLabel(unit unit, string content) {void-ShowUnitLabelunit-unit-string-content}
 ```cs
 void ShowUnitLabel(unit unit, string content)
 ```
@@ -471,7 +474,7 @@ DCEI.ShowUnitLabel(unit, "Unit")
 
 [](extra-section-end)
 
-## void ShowUnitLabel(unit unit, string content, UnitLabelOptions options)
+## void ShowUnitLabel(unit unit, string content, UnitLabelOptions options) {void-ShowUnitLabelunit-unit-string-content-UnitLabelOptions-options}
 ```cs
 void ShowUnitLabel(unit unit, string content, UnitLabelOptions options)
 ```
@@ -484,7 +487,7 @@ Shows a text tag attached to a unit. Will not overwrite existing labels.
 [](parameters-start)
 - <i>unit</i> `unit` the unit show to a label for.
 - <i>string</i> `content` the text to display.
-- *[UnitLabelOptions](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#unitlabeloptions)* `options` accepted values:
+- *[UnitLabelOptions](Trigger-API-Reference-DCEI-Types#unitlabeloptions)* `options` accepted values:
   - <i>table</i> `offset` the offset of the label, default is `{up = 0, front = 0, right = 0}`.
   - <i>boolean</i> `center_at_unit_origin` when true, uses the unit's origin point rather than status bar height for UI attachment. Default is true.
   - *boolean* `center_at_unit_top` when true, uses the top of the unit rather than the bottom of the unit for UI attachment.
@@ -502,7 +505,7 @@ DCEI.ShowUnitLabel(unit, "Unit", label_options)
 
 [](extra-section-end)
 
-## void HideUnitLabel(unit unit)
+## void HideUnitLabel(unit unit) {void-HideUnitLabelunit-unit}
 ```cs
 void HideUnitLabel(unit unit)
 ```
@@ -527,7 +530,7 @@ DCEI.HideUnitLabel(unit)
 
 [](extra-section-end)
 
-## void ShowFloatingText(float x, float y, float z, string content)
+## void ShowFloatingText(float x, float y, float z, string content) {void-ShowFloatingTextfloat-x-float-y-float-z-string-content}
 ```cs
 void ShowFloatingText(float x, float y, float z, string content)
 ```
@@ -555,7 +558,7 @@ DCEI.ShowFloatingText(12, 4, 12, "Floating Text")
 
 [](extra-section-end)
 
-## void ShowFloatingText(Float3 pos, string content, float stayDuration, int animationType, float animationDuration, TextOptions options)
+## void ShowFloatingText(Float3 pos, string content, float stayDuration, int animationType, float animationDuration, TextOptions options) {void-ShowFloatingTextFloat3-pos-string-content-float-stayDuration-int-animationType-float-animationDuration-TextOptions-options}
 ```cs
 void ShowFloatingText(Float3 pos, string content, float stayDuration, int animationType, float animationDuration, TextOptions options)
 ```
@@ -566,7 +569,7 @@ Displays floating text at the specified location.
 
 #### Parameters
 [](parameters-start)
-- *[Float3](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3)* `pos` the position for the floating text.
+- *[Float3](Trigger-API-Reference-DCEI-Types#float3)* `pos` the position for the floating text.
 - *string* `content` the content of the floating text.
 - *float* `stayDuration` the duration of the floating text. There is a short, fixed fade in and our duration at the start and end, respectively. If duration this is longer than the `animationDuration`, this duration will be used.
 - *int* `animationType` the animation of the floating text:
@@ -575,7 +578,7 @@ Displays floating text at the specified location.
   1 - text slowly floats upwards
   ```
 - *float* `animationDuration` The duration of the animation. If this duration is longer than the `stayDuration`, this duration will be used.
-- *[TextOptions](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#textoptions)* `options` the text options for floating text.
+- *[TextOptions](Trigger-API-Reference-DCEI-Types#textoptions)* `options` the text options for floating text.
 [](parameters-end)
 
 #### Example Usage
@@ -591,7 +594,7 @@ DCEI.ShowFloatingText(float_text_pos, "Floating Text", 5, 1, 5, text_options)
 
 [](extra-section-end)
 
-## void ShowFloatingTextWithOptions(Float3 pos, string content, float stayDuration, int animationType, float animationDuration, TextOptions options)
+## void ShowFloatingTextWithOptions(Float3 pos, string content, float stayDuration, int animationType, float animationDuration, TextOptions options) {void-ShowFloatingTextWithOptionsFloat3-pos-string-content-float-stayDuration-int-animationType-float-animationDuration-TextOptions-options}
 ```cs
 void ShowFloatingTextWithOptions(Float3 pos, string content, float stayDuration, int animationType, float animationDuration, TextOptions options)
 ```
@@ -602,7 +605,7 @@ Displays floating text at the specified location.
 
 #### Parameters
 [](parameters-start)
-- *[Float3](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3)* `pos` the position for the floating text.
+- *[Float3](Trigger-API-Reference-DCEI-Types#float3)* `pos` the position for the floating text.
 - *string* `content` the content of the floating text.
 - *float* `stayDuration` the duration of the floating text. There is a short, fixed fade in and our duration at the start and end, respectively. If duration this is longer than the `animationDuration`, this duration will be used.
 - *int* `animationType` the animation of the floating text:
@@ -611,7 +614,7 @@ Displays floating text at the specified location.
   1 - text slowly floats upwards
   ```
 - *float* `animationDuration` The duration of the animation. If this duration is longer than the `stayDuration`, this duration will be used.
-- *[TextOptions](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#textoptions)* `options` the text options for floating text.
+- *[TextOptions](Trigger-API-Reference-DCEI-Types#textoptions)* `options` the text options for floating text.
 [](parameters-end)
 
 #### Example Usage
@@ -627,7 +630,7 @@ DCEI.ShowFloatingTextWithOptions(float_text_pos, "Floating Text", 5, 1, 5, text_
 
 [](extra-section-end)
 
-## void ShowFloatingTextAtUnit(unit unit, string content, float stayDuration, int animationType, float animationDuration, UnitLabelOptions options)
+## void ShowFloatingTextAtUnit(unit unit, string content, float stayDuration, int animationType, float animationDuration, UnitLabelOptions options) {void-ShowFloatingTextAtUnitunit-unit-string-content-float-stayDuration-int-animationType-float-animationDuration-UnitLabelOptions-options}
 ```cs
 void ShowFloatingTextAtUnit(unit unit, string content, float stayDuration, int animationType, float animationDuration, UnitLabelOptions options)
 ```
@@ -647,7 +650,7 @@ Displays floating text at the specified unit.
   1 - text slowly floats upwards
   ```
 - *float* `animationDuration` The duration of the animation. If this duration is longer than the `stayDuration`, this duration will be used.
-- *[UnitLabelOptions](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#unitlabeloptions)* `options` accepted values:
+- *[UnitLabelOptions](Trigger-API-Reference-DCEI-Types#unitlabeloptions)* `options` accepted values:
   - <i>table</i> `offset` the offset of the label, default is `{up = 0, front = 0, right = 0}`.
   - <i>boolean</i> `center_at_unit_origin` when true, uses the unit's origin point rather than status bar height for UI attachment. Default is true.
   - *boolean* `center_at_unit_top` when true, uses the top of the unit rather than the bottom of the unit for UI attachment.
@@ -665,7 +668,7 @@ DCEI.ShowFloatingTextAtUnit(unit, "Floating Text", 5, 0, 5, label_options)
 
 [](extra-section-end)
 
-## void HideSpeechBubble(unit unit)
+## void HideSpeechBubble(unit unit) {void-HideSpeechBubbleunit-unit}
 ```cs
 void HideSpeechBubble(unit unit)
 ```
@@ -690,7 +693,7 @@ DCEI.HideSpeechBubble(unit)
 
 [](extra-section-end)
 
-## void ShowUnitStatusUiInSlot(int id, unit unit, int slotKey)
+## void ShowUnitStatusUiInSlot(int id, unit unit, int slotKey) {void-ShowUnitStatusUiInSlotint-id-unit-unit-int-slotKey}
 ```cs
 void ShowUnitStatusUiInSlot(int id, unit unit, int slotKey)
 ```
@@ -729,7 +732,7 @@ DCEI.ShowUnitStatusUiInSlot(4, unit, 1)
 
 [](extra-section-end)
 
-## void SetHeroStatusUiVisibility(bool visible)
+## void SetHeroStatusUiVisibility(bool visible) {void-SetHeroStatusUiVisibilitybool-visible}
 ```cs
 void SetHeroStatusUiVisibility(bool visible)
 ```
@@ -752,7 +755,7 @@ Set Hero Status UI visible or not
 
 [](extra-section-end)
 
-## void HideUnitStatusUi(int id, unit unit)
+## void HideUnitStatusUi(int id, unit unit) {void-HideUnitStatusUiint-id-unit-unit}
 ```cs
 void HideUnitStatusUi(int id, unit unit)
 ```
@@ -790,7 +793,7 @@ DCEI.HideUnitStatusUi(2, unit)
 
 [](extra-section-end)
 
-## void HideUnitStatusUiForPlayer(int id, unit unit, int player)
+## void HideUnitStatusUiForPlayer(int id, unit unit, int player) {void-HideUnitStatusUiForPlayerint-id-unit-unit-int-player}
 ```cs
 void HideUnitStatusUiForPlayer(int id, unit unit, int player)
 ```
@@ -829,7 +832,7 @@ DCEI.HideUnitStatusUiForPlayer(2, unit, 1)
 
 [](extra-section-end)
 
-## void ShowMessageWithButtonText(string title, string content, string button, string image1, string image2, string image3)
+## void ShowMessageWithButtonText(string title, string content, string button, string image1, string image2, string image3) {void-ShowMessageWithButtonTextstring-title-string-content-string-button-string-image1-string-image2-string-image3}
 ```cs
 void ShowMessageWithButtonText(string title, string content, string button, string image1, string image2, string image3)
 ```
@@ -859,7 +862,7 @@ DCEI.ShowMessageWithButtonText("Title", "Content", "Button", "airship_onMap", "c
 
 [](extra-section-end)
 
-## void ShowBigHeadMessage(string title, string message, string image)
+## void ShowBigHeadMessage(string title, string message, string image) {void-ShowBigHeadMessagestring-title-string-message-string-image}
 ```cs
 void ShowBigHeadMessage(string title, string message, string image)
 ```
@@ -886,7 +889,7 @@ DCEI.ShowBigHeadMessage("Title", "Message", "bighead_hero_smith")
 
 [](extra-section-end)
 
-## void ShowBigHeadMessage(string title, string message, string image, BigHeadMessageOptions options)
+## void ShowBigHeadMessage(string title, string message, string image, BigHeadMessageOptions options) {void-ShowBigHeadMessagestring-title-string-message-string-image-BigHeadMessageOptions-options}
 ```cs
 void ShowBigHeadMessage(string title, string message, string image, BigHeadMessageOptions options)
 ```
@@ -900,7 +903,7 @@ Displays a "big head" message with additional options. Will not overwrite an exi
 - *string* `title` the title of the big head message.
 - *string* `message` the text of the big head message.
 - *string* `image` the big head image. Note that specific big head images must be used.
-- *[BigHeadMessageOptions](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#bigheadmessageoptions)* `options` the additional options for a big head message.
+- *[BigHeadMessageOptions](Trigger-API-Reference-DCEI-Types#bigheadmessageoptions)* `options` the additional options for a big head message.
 [](parameters-end)
 
 #### Example Usage
@@ -915,7 +918,7 @@ DCEI.ShowBigHeadMessage("Title", "Message", "bighead_hero_smith", big_head_optio
 
 [](extra-section-end)
 
-## void HideBigHeadMessage()
+## void HideBigHeadMessage() {void-HideBigHeadMessage}
 ```cs
 void HideBigHeadMessage()
 ```

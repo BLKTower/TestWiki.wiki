@@ -6,11 +6,11 @@
 
 ***
 
-# [Ui XML Reference](https://github.com/funovus/editor-wiki/wiki/Ui-XML)\\ScrollContent
+# [Ui XML Reference](Ui-XML)\\ScrollContent
 
 [](overview-start)
 
-The scrollable content frame. Automatically created by creating a [NewHScroll()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhscroll), [NewVScroll()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvscroll), or [NewScroll()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newscroll) in lua. When creating the scroll elements in xml, the explicit declaration of this frame is only necessary to set the [padding](https://github.com/funovus/editor-wiki/wiki/Ui-XML-CommonAttributes#padding) and [spacing](https://github.com/funovus/editor-wiki/wiki/Ui-XML-CommonAttributes#spacing) for the child frames.
+The scrollable content frame. Automatically created by creating a [NewHScroll()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhscroll), [NewVScroll()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvscroll), or [NewScroll()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newscroll) in lua. When creating the scroll elements in xml, the explicit declaration of this frame is only necessary to set the [padding](Ui-XML-CommonAttributes#padding) and [spacing](Ui-XML-CommonAttributes#spacing) for the child frames.
 
 #### Example Usage
 [](example-usage-start)
@@ -31,15 +31,15 @@ This XML produces the following UI:
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [GetScrollContent()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI1#getscrollcontent)
-- [NewHScroll()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhscroll)
-- [NewVScroll()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvscroll)
-- [NewScroll()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newscroll)
+- [GetScrollContent()](Trigger-API-Reference-DCEI-Functions-Custom-UI1#getscrollcontent)
+- [NewHScroll()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhscroll)
+- [NewVScroll()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvscroll)
+- [NewScroll()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newscroll)
 
 #### Related UI XML Properties:
-- [VScroll](https://github.com/funovus/editor-wiki/wiki/Ui-XML-VScroll)
-- [HScroll](https://github.com/funovus/editor-wiki/wiki/Ui-XML-HScroll)
-- [Scroll](https://github.com/funovus/editor-wiki/wiki/Ui-XML-Scroll)
+- [VScroll](Ui-XML-VScroll)
+- [HScroll](Ui-XML-HScroll)
+- [Scroll](Ui-XML-Scroll)
 [](extra-section-end)
 
 [](overview-end)

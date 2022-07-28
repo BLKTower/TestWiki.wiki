@@ -1,25 +1,28 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
 - [Trigger API Reference\DCEI Events\Effect](#trigger-api-referencedcei-eventseffect)
-  * [void TriggerAddEffectEvent(string effectName, TypedCallback<EffectContext> trigger, bool simple)](#void-triggeraddeffecteventstring-effectname-typedcallback<effectcontext>-trigger-bool-simple)
+  * [void TriggerAddEffectEvent(string effectName, TypedCallback\<EffectContext> trigger, bool simple)](#void-triggeraddeffecteventstring-effectname-typedcallbackeffectcontext-trigger-bool-simple)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [Trigger API Reference](https://github.com/BLKTower/TestWiki/wiki/Trigger-API-Reference)\\DCEI Events\Effect
+# [Trigger API Reference](Trigger-API-Reference)\\DCEI Events\Effect {Trigger-API-ReferenceDCEI-EventsEffect}
 
 [](overview-start)
 
 [](overview-end)
 
-## void TriggerAddEffectEvent(string effectName, TypedCallback<EffectContext> trigger, bool simple)
+## void TriggerAddEffectEvent(string effectName, TypedCallback\<EffectContext> trigger, bool simple) {void-TriggerAddEffectEventstring-effectName-TypedCallbackEffectContext-trigger-bool-simple}
 ```cs
 void TriggerAddEffectEvent(string effectName, TypedCallback<EffectContext> trigger, bool simple)
 ```
 #### Description
 [](description-start)
-This event is triggered when an effect occurs. Use [TriggeringEffectName](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Variables#triggeringeffectname) and [TriggeringEffectContext](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Variables#triggeringeffectcontext) to get the name and context of the effect. This function can also pass the effect context as a parameter to the callback function.
+This event is triggered when an effect occurs. Use [TriggeringEffectName](Trigger-API-Reference-DCEI-Variables#triggeringeffectname) and [TriggeringEffectContext](Trigger-API-Reference-DCEI-Variables#triggeringeffectcontext) to get the name and context of the effect. This function can also pass the effect context as a parameter to the callback function.
 [](description-end)
 
 #### Parameters
@@ -55,8 +58,8 @@ DCEI.TriggerAddEffectEvent("DoNothing", OnDoNothing, true)
 [](extra-section-start)
 #### Related
 
-- [TriggeringEffectContext](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Variables#triggeringeffectcontext)
-- [TriggeringEffectId](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Variables#triggeringeffectid)
-- [TriggeringEffectName](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Variables#triggeringeffectname)
+- [TriggeringEffectContext](Trigger-API-Reference-DCEI-Variables#triggeringeffectcontext)
+- [TriggeringEffectId](Trigger-API-Reference-DCEI-Variables#triggeringeffectid)
+- [TriggeringEffectName](Trigger-API-Reference-DCEI-Variables#triggeringeffectname)
 [](extra-section-end)
 

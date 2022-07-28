@@ -10,7 +10,7 @@
 
 ***
 
-# [Ui XML Reference](https://github.com/funovus/editor-wiki/wiki/Ui-XML)\\State
+# [Ui XML Reference](Ui-XML)\\State
 
 [](overview-start)
 
@@ -43,7 +43,7 @@ This XML produces the following UI:
 
 [](extra-section-start)
 #### Related Trigger Function(s):
-- [GetXmlUiState()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#getxmluistate)
+- [GetXmlUiState()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#getxmluistate)
 [](extra-section-end)
 
 [](overview-end)

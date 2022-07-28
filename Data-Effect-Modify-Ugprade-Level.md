@@ -10,7 +10,7 @@
 
 ***
 
-# [](dcei.engine.proto.Effect.modify_ugprade_level)**[Data](https://github.com/crunchystudio/editor-wiki/wiki/Data)\\[Effect](https://github.com/crunchystudio/editor-wiki/wiki/Data-Effect)\Modify Ugprade Level**
+# [](dcei.engine.proto.Effect.modify_ugprade_level)**[Data](Data)\\[Effect](Data-Effect)\Modify Ugprade Level**
 
 [](manual-wiki-start)
 

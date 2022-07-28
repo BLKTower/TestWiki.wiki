@@ -1,5 +1,6 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
 - [Trigger API Reference\DCEI Functions\Input](#trigger-api-referencedcei-functionsinput)
   * [Float2 GetMousePosition2D()](#float2-getmouseposition2d)
@@ -10,17 +11,19 @@
   * [void HideJoystickButton(int joystickButtonId)](#void-hidejoystickbuttonint-joystickbuttonid)
   * [void ShowJoystickButton(int joystickButtonId)](#void-showjoystickbuttonint-joystickbuttonid)
   * [bool HasUserInput()](#bool-hasuserinput)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [Trigger API Reference](https://github.com/BLKTower/TestWiki/wiki/Trigger-API-Reference)\\DCEI Functions\Input
+# [Trigger API Reference](Trigger-API-Reference)\\DCEI Functions\Input {Trigger-API-ReferenceDCEI-FunctionsInput}
 
 [](overview-start)
 
 [](overview-end)
 
-## Float2 GetMousePosition2D()
+## Float2 GetMousePosition2D() {Float2-GetMousePosition2D}
 ```cs
 Float2 GetMousePosition2D()
 ```
@@ -41,7 +44,7 @@ DCEI.LogMessage("x: " .. mouse_pos.x .. " y: " .. mouse_pos.y)
 
 [](extra-section-end)
 
-## Float2 GetTouchPosition2D()
+## Float2 GetTouchPosition2D() {Float2-GetTouchPosition2D}
 ```cs
 Float2 GetTouchPosition2D()
 ```
@@ -62,7 +65,7 @@ DCEI.LogMessage("x: " .. touch_pos.x .. " y: " .. touch_pos.y)
 
 [](extra-section-end)
 
-## Float2 GetSwipeScreenPosition()
+## Float2 GetSwipeScreenPosition() {Float2-GetSwipeScreenPosition}
 ```cs
 Float2 GetSwipeScreenPosition()
 ```
@@ -83,7 +86,7 @@ DCEI.LogMessage("x: " .. swipe_pos.x .. " y: " .. swipe_pos.y)
 
 [](extra-section-end)
 
-## void HideJoystick(int joystickId)
+## void HideJoystick(int joystickId) {void-HideJoystickint-joystickId}
 ```cs
 void HideJoystick(int joystickId)
 ```
@@ -108,7 +111,7 @@ DCEI.HideJoystick(0)
 
 [](extra-section-end)
 
-## void ShowJoystick(int joystickId)
+## void ShowJoystick(int joystickId) {void-ShowJoystickint-joystickId}
 ```cs
 void ShowJoystick(int joystickId)
 ```
@@ -119,7 +122,7 @@ Shows the given joystick.
 
 #### Parameters
 [](parameters-start)
-- *int* `joystickId` the ID of the joystick to show. Use [TriggerAddJoystickEvent()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Events-Input0#triggeraddjoystickevent) or [TriggerAddJoystickEventWithJoystickOptions()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Events-Input0#triggeraddjoystickeventwithjoystickoptions) to create a joystick.
+- *int* `joystickId` the ID of the joystick to show. Use [TriggerAddJoystickEvent()](Trigger-API-Reference-DCEI-Events-Input0#triggeraddjoystickevent) or [TriggerAddJoystickEventWithJoystickOptions()](Trigger-API-Reference-DCEI-Events-Input0#triggeraddjoystickeventwithjoystickoptions) to create a joystick.
 [](parameters-end)
 
 #### Example Usage
@@ -131,15 +134,15 @@ DCEI.ShowJoystick(0)
 
 [](extra-section-start)
 #### Related
-- [TriggerAddJoystickEvent()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Events-Input0#triggeraddjoystickevent)
-- [TriggerAddJoystickEventWithJoystickOptions()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Events-Input0#triggeraddjoystickeventwithjoystickoptions)
-- [TriggerAddJoystickTapEvent()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Events-Input0#triggeraddjoysticktapevent)
-- [TriggerAddJoystickSwipeEvent()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Events-Input0#triggeraddjoystickswipeevent)
-- [TriggerAddJoystickReleaseEvent()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Events-Input0#triggeraddjoystickreleaseevent)
-- [TriggerAddJoystickReleaseEventWithId()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Events-Input0#triggeraddjoystickreleaseeventwithid)
+- [TriggerAddJoystickEvent()](Trigger-API-Reference-DCEI-Events-Input0#triggeraddjoystickevent)
+- [TriggerAddJoystickEventWithJoystickOptions()](Trigger-API-Reference-DCEI-Events-Input0#triggeraddjoystickeventwithjoystickoptions)
+- [TriggerAddJoystickTapEvent()](Trigger-API-Reference-DCEI-Events-Input0#triggeraddjoysticktapevent)
+- [TriggerAddJoystickSwipeEvent()](Trigger-API-Reference-DCEI-Events-Input0#triggeraddjoystickswipeevent)
+- [TriggerAddJoystickReleaseEvent()](Trigger-API-Reference-DCEI-Events-Input0#triggeraddjoystickreleaseevent)
+- [TriggerAddJoystickReleaseEventWithId()](Trigger-API-Reference-DCEI-Events-Input0#triggeraddjoystickreleaseeventwithid)
 [](extra-section-end)
 
-## void HideJoystickButton(int joystickButtonId)
+## void HideJoystickButton(int joystickButtonId) {void-HideJoystickButtonint-joystickButtonId}
 ```cs
 void HideJoystickButton(int joystickButtonId)
 ```
@@ -164,13 +167,13 @@ DCEI.HideJoystickButton(1)
 
 [](extra-section-end)
 
-## void ShowJoystickButton(int joystickButtonId)
+## void ShowJoystickButton(int joystickButtonId) {void-ShowJoystickButtonint-joystickButtonId}
 ```cs
 void ShowJoystickButton(int joystickButtonId)
 ```
 #### Description
 [](description-start)
-Shows the given joystick button. Use [TriggerAddJoystickButtonEvent()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Events-Input0#triggeraddjoystickbuttonevent) to create the joystick button.
+Shows the given joystick button. Use [TriggerAddJoystickButtonEvent()](Trigger-API-Reference-DCEI-Events-Input0#triggeraddjoystickbuttonevent) to create the joystick button.
 [](description-end)
 
 #### Parameters
@@ -187,10 +190,10 @@ DCEI.ShowJoystickButton(1)
 
 [](extra-section-start)
 #### Related
-- [TriggerAddJoystickButtonEvent()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Events-Input0#triggeraddjoystickbuttonevent)
+- [TriggerAddJoystickButtonEvent()](Trigger-API-Reference-DCEI-Events-Input0#triggeraddjoystickbuttonevent)
 [](extra-section-end)
 
-## bool HasUserInput()
+## bool HasUserInput() {bool-HasUserInput}
 ```cs
 bool HasUserInput()
 ```

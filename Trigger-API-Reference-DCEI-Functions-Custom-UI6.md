@@ -1,7 +1,18 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
-- [Trigger API Reference\DCEI Functions\Custom UI (7/7)](#trigger-api-referencedcei-functionscustom-ui-77)
+- [Trigger API Reference\DCEI Functions\Custom UI (7/8)](#trigger-api-referencedcei-functionscustom-ui-78)
+  * [void AttachOffscreenUnitIndicatorFrame(Transform ui, unit unit, Transform rotatingPointerChildFrame)](#void-attachoffscreenunitindicatorframetransform-ui-unit-unit-transform-rotatingpointerchildframe)
+  * [void MoveFrameToTop(Transform ui)](#void-moveframetotoptransform-ui)
+  * [void MoveFrameToBottom(Transform ui)](#void-moveframetobottomtransform-ui)
+  * [void SetPauseButtonFrame(Transform ui)](#void-setpausebuttonframetransform-ui)
+  * [void SetPauseMenuFrame(Transform ui)](#void-setpausemenuframetransform-ui)
+  * [void ShowPauseMenuFrame()](#void-showpausemenuframe)
+  * [void HidePauseMenuFrame()](#void-hidepausemenuframe)
+  * [void SetPauseMenuFrameMusicButton(Transform ui)](#void-setpausemenuframemusicbuttontransform-ui)
+  * [void SetPauseMenuFrameSoundButton(Transform ui)](#void-setpausemenuframesoundbuttontransform-ui)
+  * [void SetPauseMenuFrameResumeButton(Transform ui)](#void-setpausemenuframeresumebuttontransform-ui)
   * [void SetPauseMenuFrameQuitButton(Transform ui)](#void-setpausemenuframequitbuttontransform-ui)
   * [void SetPauseMenuFrameRestartButton(Transform ui)](#void-setpausemenuframerestartbuttontransform-ui)
   * [void SetPauseMenuFramePlayLevelButton(Transform ui, string path, string displayName)](#void-setpausemenuframeplaylevelbuttontransform-ui-string-path-string-displayname)
@@ -22,18 +33,341 @@
   * [Tweener AnimateFrameScrollPosition2D(Transform ui, Float2 start, Float2 end, float duration, string ease)](#tweener-animateframescrollposition2dtransform-ui-float2-start-float2-end-float-duration-string-ease)
   * [Float2 GetScreenSizeInPixel()](#float2-getscreensizeinpixel)
   * [Float2 GetScreenSafeAreaOffsetInPixel()](#float2-getscreensafeareaoffsetinpixel)
-  * [Float2 GetScreenSafeAreaSizeInPixel()](#float2-getscreensafeareasizeinpixel)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [Trigger API Reference](https://github.com/BLKTower/TestWiki/wiki/Trigger-API-Reference)\\DCEI Functions\Custom UI (7/7)
+# [Trigger API Reference](Trigger-API-Reference)\\DCEI Functions\Custom UI (7/8) {Trigger-API-ReferenceDCEI-FunctionsCustom-UI-78}
 
 [](overview-start)
 
 [](overview-end)
 
-## void SetPauseMenuFrameQuitButton(Transform ui)
+## void AttachOffscreenUnitIndicatorFrame(Transform ui, unit unit, Transform rotatingPointerChildFrame) {void-AttachOffscreenUnitIndicatorFrameTransform-ui-unit-unit-Transform-rotatingPointerChildFrame}
+```cs
+void AttachOffscreenUnitIndicatorFrame(Transform ui, unit unit, Transform rotatingPointerChildFrame)
+```
+#### Description
+[](description-start)
+Attaches a UI frame as an offscreen indicator to a unit. This frame will only be visible if the related unit is off screen for the viewing player.
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+- *Transform* `ui` the UI frame to use as an offscreen indicator.
+- *unit* `unit` the unit to attach the indicator to.
+- *Transform* `rotatingPointerChildFrame` (optional) if set, this frame will rotate towards the direction of the offscreen unit.
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+```lua
+local unit = DCEI.CreateUnit(1, 1, "Standard MeleeUnit", 30, 30, 0, -1)
+DCEI.Move(unit, 30, 0)
+
+local frame = DCEI.NewFrame(DCEI.GetUiRoot())
+DCEI.SetBackgroundImageColor(frame, 1, 1, 1, 0.5)
+DCEI.SetSize(frame, 100, 100)
+
+local frame2 = DCEI.NewFrame(frame)
+DCEI.SetBackgroundImage(frame2, "airship_onMap")
+DCEI.SetSize(frame2, 100, 100)
+
+DCEI.AttachOffscreenUnitIndicator(frame, unit, frame2)
+```
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void MoveFrameToTop(Transform ui) {void-MoveFrameToTopTransform-ui}
+```cs
+void MoveFrameToTop(Transform ui)
+```
+#### Description
+[](description-start)
+Moves a UI frame (and all of its parents) above all sibling UI frames.
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+- *Transform* `ui` the UI frame to move to the top.
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+```lua
+local frame1 = DCEI.NewFrame(DCEI.GetUiRoot())
+DCEI.SetSize(frame1, 200, 200)
+DCEI.SetHorizontalOffsetInParent(frame1, -50)
+DCEI.SetBackgroundImageColor(frame1, 1, 0, 0, 1)
+    
+local frame2 = DCEI.NewFrame(DCEI.GetUiRoot())
+DCEI.SetSize(frame2, 200, 200)
+DCEI.SetHorizontalOffsetInParent(frame2, 50)
+DCEI.SetBackgroundImageColor(frame2, 0, 0, 1, 1)
+
+DCEI.TriggerAddTimerEventElapsed(
+    function()
+        -- frame1 is moved above frame2, by default frame2 will overlap frame1
+        DCEI.MoveToTop(frame1)
+    end,
+    1,
+    true
+)
+```
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void MoveFrameToBottom(Transform ui) {void-MoveFrameToBottomTransform-ui}
+```cs
+void MoveFrameToBottom(Transform ui)
+```
+#### Description
+[](description-start)
+Moves a UI frame (and all of its parents) below all sibling UI frames.
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+- *Transform* `ui` the UI frame to move to the bottom.
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+```lua
+local frame1 = DCEI.NewFrame(DCEI.GetUiRoot())
+DCEI.SetSize(frame1, 200, 200)
+DCEI.SetHorizontalOffsetInParent(frame1, -50)
+DCEI.SetBackgroundImageColor(frame1, 1, 0, 0, 1)
+    
+local frame2 = DCEI.NewFrame(DCEI.GetUiRoot())
+DCEI.SetSize(frame2, 200, 200)
+DCEI.SetHorizontalOffsetInParent(frame2, 50)
+DCEI.SetBackgroundImageColor(frame2, 0, 0, 1, 1)
+
+DCEI.TriggerAddTimerEventElapsed(
+  function()
+        -- frame2 is moved below frame1, by default frame2 will overlap frame1
+        DCEI.MoveToBottom(frame2)
+    end,
+    1,
+    true
+)
+```
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void SetPauseButtonFrame(Transform ui) {void-SetPauseButtonFrameTransform-ui}
+```cs
+void SetPauseButtonFrame(Transform ui)
+```
+#### Description
+[](description-start)
+Sets a button to be used as the game's pause button. Setting this will replace the default pause button in the top right corner (hiding the default UI).
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+- *Transform* `ui` the button frame to set as the pause button.
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+```lua
+local button = DCEI.NewButton(DCEI.GetUiRoot())
+DCEI.SetSize(button, 100, 100)
+DCEI.SetPauseButton(button)
+```
+[](example-usage-end)
+
+[](extra-section-start)
+#### Related
+- [NewButton()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newbutton)
+- [SetPauseMenu()](#setpausemenu)
+[](extra-section-end)
+
+## void SetPauseMenuFrame(Transform ui) {void-SetPauseMenuFrameTransform-ui}
+```cs
+void SetPauseMenuFrame(Transform ui)
+```
+#### Description
+[](description-start)
+Sets a UI frame to be the pause menu, replacing the default pause menu UI and functionality.
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+- *Transform* `ui` the UI frame to set as the pause menu.
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+```lua
+local menu = DCEI.NewFrame(DCEI.GetUiRoot())
+DCEI.SetSize(menu, 400, 600)
+DCEI.SetBackgroundImage(menu, "frame01_purple")
+DCEI.SetPauseMenu(menu)
+
+-- the pause menu is inactive by default but we can update it safely with UpdateUi
+DCEI.UpdateUi(
+    menu,
+    function()
+        local resume_button = DCEI.NewButton(menu)
+        DCEI.SetSize(resume_button, 200, 100)
+        DCEI.SetPauseMenuResumeButton(resume_button)
+    end
+)
+```
+[](example-usage-end)
+
+[](extra-section-start)
+#### Related
+- [SetPauseButton()](#setpausebutton)
+- [ShowPauseMenu()](#showpausemenu)
+- [HidePauseMenu()](#hidepausemenu)
+- [SetPauseMenuCallback()](#setpausemenucallback)
+- [SetPauseMenuResumeButton()](#setpausemenuresumebutton)
+- [SetPauseMenuQuitButton()](#setpausemenuquitbutton)
+- [SetPauseMenuRestartButton()](#setpausemenurestartbutton)
+- [SetPauseMenuPlayLevelButton()](#setpausemenuplaylevelbutton)
+- [SetPauseMenuSettingsButton()](#setpausemenusettingsbutton)
+- [SuppressPauseMenuOnApplicationPause()](#suppresspausemenuonapplicationpause)
+[](extra-section-end)
+
+## void ShowPauseMenuFrame() {void-ShowPauseMenuFrame}
+```cs
+void ShowPauseMenuFrame()
+```
+#### Description
+[](description-start)
+Show current pause menu
+[](description-end)
+
+#### Example Usage
+[](example-usage-start)
+
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void HidePauseMenuFrame() {void-HidePauseMenuFrame}
+```cs
+void HidePauseMenuFrame()
+```
+#### Description
+[](description-start)
+
+[](description-end)
+
+#### Example Usage
+[](example-usage-start)
+
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void SetPauseMenuFrameMusicButton(Transform ui) {void-SetPauseMenuFrameMusicButtonTransform-ui}
+```cs
+void SetPauseMenuFrameMusicButton(Transform ui)
+```
+#### Description
+[](description-start)
+
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void SetPauseMenuFrameSoundButton(Transform ui) {void-SetPauseMenuFrameSoundButtonTransform-ui}
+```cs
+void SetPauseMenuFrameSoundButton(Transform ui)
+```
+#### Description
+[](description-start)
+
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void SetPauseMenuFrameResumeButton(Transform ui) {void-SetPauseMenuFrameResumeButtonTransform-ui}
+```cs
+void SetPauseMenuFrameResumeButton(Transform ui)
+```
+#### Description
+[](description-start)
+Sets the pause menu resume button. This button will exit the pause menu.
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+- *Transform* `ui` the button to set as the resume button.
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+```lua
+local button = DCEI.NewButton(DCEI.GetUiRoot())
+DCEI.SetSize(button, 100, 100)
+DCEI.SetPauseButton(button)
+
+local menu = DCEI.NewVStack(DCEI.GetUiRoot())
+DCEI.SetSize(menu, 400, 600)
+DCEI.SetBackgroundImage(menu, "frame01_purple")
+
+local resume = DCEI.NewButton(menu)
+DCEI.SetSize(resume, 400, 200)
+DCEI.SetPauseMenuResumeButton(resume)
+
+local resume_text = DCEI.NewText(resume)
+DCEI.SetText(resume_text, "Resume")
+
+DCEI.SetPauseMenu(menu)
+```
+[](example-usage-end)
+
+[](extra-section-start)
+#### Related
+- [NewButton()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newbutton)
+[](extra-section-end)
+
+## void SetPauseMenuFrameQuitButton(Transform ui) {void-SetPauseMenuFrameQuitButtonTransform-ui}
 ```cs
 void SetPauseMenuFrameQuitButton(Transform ui)
 ```
@@ -79,10 +413,10 @@ DCEI.SetPauseMenu(menu)
 
 [](extra-section-start)
 #### Related
-- [NewButton()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newbutton)
+- [NewButton()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newbutton)
 [](extra-section-end)
 
-## void SetPauseMenuFrameRestartButton(Transform ui)
+## void SetPauseMenuFrameRestartButton(Transform ui) {void-SetPauseMenuFrameRestartButtonTransform-ui}
 ```cs
 void SetPauseMenuFrameRestartButton(Transform ui)
 ```
@@ -135,10 +469,10 @@ DCEI.SetPauseMenu(menu)
 
 [](extra-section-start)
 #### Related
-- [NewButton()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newbutton)
+- [NewButton()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newbutton)
 [](extra-section-end)
 
-## void SetPauseMenuFramePlayLevelButton(Transform ui, string path, string displayName)
+## void SetPauseMenuFramePlayLevelButton(Transform ui, string path, string displayName) {void-SetPauseMenuFramePlayLevelButtonTransform-ui-string-path-string-displayName}
 ```cs
 void SetPauseMenuFramePlayLevelButton(Transform ui, string path, string displayName)
 ```
@@ -200,10 +534,10 @@ DCEI.SetPauseMenu(menu)
 
 [](extra-section-start)
 #### Related
-- [NewButton()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newbutton)
+- [NewButton()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newbutton)
 [](extra-section-end)
 
-## void SetPauseMenuFrameSettingsButton(Transform ui)
+## void SetPauseMenuFrameSettingsButton(Transform ui) {void-SetPauseMenuFrameSettingsButtonTransform-ui}
 ```cs
 void SetPauseMenuFrameSettingsButton(Transform ui)
 ```
@@ -263,10 +597,10 @@ DCEI.SetPauseMenu(menu)
 
 [](extra-section-start)
 #### Related
-- [NewButton()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newbutton)
+- [NewButton()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newbutton)
 [](extra-section-end)
 
-## void SuppressPauseMenuOnApplicationPause()
+## void SuppressPauseMenuOnApplicationPause() {void-SuppressPauseMenuOnApplicationPause}
 ```cs
 void SuppressPauseMenuOnApplicationPause()
 ```
@@ -286,13 +620,13 @@ DCEI.SuppressPauseMenuOnApplicationPause()
 
 [](extra-section-end)
 
-## Float3 GetFramePosition3D(Transform ui)
+## Float3 GetFramePosition3D(Transform ui) {Float3-GetFramePosition3DTransform-ui}
 ```cs
 Float3 GetFramePosition3D(Transform ui)
 ```
 #### Description
 [](description-start)
-Returns the [3D Position](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3) of a UI frame. Similar to other UI getters, you may need to wait a frame after any UI adjustments to get the latest position.
+Returns the [3D Position](Trigger-API-Reference-DCEI-Types#float3) of a UI frame. Similar to other UI getters, you may need to wait a frame after any UI adjustments to get the latest position.
 [](description-end)
 
 #### Parameters
@@ -322,7 +656,7 @@ DCEI.TriggerAddTimerEventElapsed(
 
 [](extra-section-end)
 
-## Float3 GetCanvasPositionFromWorldPosition(Float3 worldPosition)
+## Float3 GetCanvasPositionFromWorldPosition(Float3 worldPosition) {Float3-GetCanvasPositionFromWorldPositionFloat3-worldPosition}
 ```cs
 Float3 GetCanvasPositionFromWorldPosition(Float3 worldPosition)
 ```
@@ -345,7 +679,7 @@ Float3 GetCanvasPositionFromWorldPosition(Float3 worldPosition)
 
 [](extra-section-end)
 
-## void MoveFrameToPosition(Transform ui, Float3 canvasPosition, Offset offset)
+## void MoveFrameToPosition(Transform ui, Float3 canvasPosition, Offset offset) {void-MoveFrameToPositionTransform-ui-Float3-canvasPosition-Offset-offset}
 ```cs
 void MoveFrameToPosition(Transform ui, Float3 canvasPosition, Offset offset)
 ```
@@ -368,7 +702,7 @@ void MoveFrameToPosition(Transform ui, Float3 canvasPosition, Offset offset)
 
 [](extra-section-end)
 
-## void SetFrameAnimationLoops(Tweener tweener, int loops, string loopType)
+## void SetFrameAnimationLoops(Tweener tweener, int loops, string loopType) {void-SetFrameAnimationLoopsTweener-tweener-int-loops-string-loopType}
 ```cs
 void SetFrameAnimationLoops(Tweener tweener, int loops, string loopType)
 ```
@@ -380,7 +714,7 @@ Plays a given UI animation a specified number of loops.
 #### Parameters
 [](parameters-start)
 - *Tweener* `tweener` the UI animation.
-- *int* `loops` the number of loops to play. If loops is set to -1 it will loop infinitely, until stopped with [DCEI.StopAnimationLoops()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops).
+- *int* `loops` the number of loops to play. If loops is set to -1 it will loop infinitely, until stopped with [DCEI.StopAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops).
 - *string* `loopType` the type of loop. Options:
 ```
 Restart - restarts animation from beginning for each loop.
@@ -406,9 +740,9 @@ DCEI.SetAnimationLoops(anim, -1, "Yoyo")
 
 [](extra-section-start)
 #### Related
-- [AnimateCameraFramePosition()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#animatecameraframeposition)
-- [AnimateCameraFrameRotation()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#animatecameraframerotation)
-- [AnimateCameraFrameOrthographicSize()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#animatecameraframeorthographicsize)
+- [AnimateCameraFramePosition()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#animatecameraframeposition)
+- [AnimateCameraFrameRotation()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#animatecameraframerotation)
+- [AnimateCameraFrameOrthographicSize()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#animatecameraframeorthographicsize)
 - [AnimateScale()](#animatescale)
 - [AnimateBackgroundImageFillAmount()](#animatebackgroundimagefillamount)
 - [AnimateRotation()](#animaterotation)
@@ -419,7 +753,7 @@ DCEI.SetAnimationLoops(anim, -1, "Yoyo")
 - [AnimateScrollPosition2D()](#animatescrollposition2d)
 [](extra-section-end)
 
-## void StopFrameAnimationLoops(Tweener tweener, bool waitAnimationComplete)
+## void StopFrameAnimationLoops(Tweener tweener, bool waitAnimationComplete) {void-StopFrameAnimationLoopsTweener-tweener-bool-waitAnimationComplete}
 ```cs
 void StopFrameAnimationLoops(Tweener tweener, bool waitAnimationComplete)
 ```
@@ -459,9 +793,9 @@ DCEI.TriggerAddTimerEventElapsed(
 
 [](extra-section-start)
 #### Related
-- [AnimateCameraFramePosition()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#animatecameraframeposition)
-- [AnimateCameraFrameRotation()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#animatecameraframerotation)
-- [AnimateCameraFrameOrthographicSize()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#animatecameraframeorthographicsize)
+- [AnimateCameraFramePosition()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#animatecameraframeposition)
+- [AnimateCameraFrameRotation()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#animatecameraframerotation)
+- [AnimateCameraFrameOrthographicSize()](Trigger-API-Reference-DCEI-Functions-Custom-UI0#animatecameraframeorthographicsize)
 - [AnimateScale()](#animatescale)
 - [AnimateBackgroundImageFillAmount()](#animatebackgroundimagefillamount)
 - [AnimateRotation()](#animaterotation)
@@ -472,7 +806,7 @@ DCEI.TriggerAddTimerEventElapsed(
 - [AnimateScrollPosition2D()](#animatescrollposition2d)
 [](extra-section-end)
 
-## Tweener AnimateFrameScale(Transform ui, Float3 start, Float3 end, float duration, string ease)
+## Tweener AnimateFrameScale(Transform ui, Float3 start, Float3 end, float duration, string ease) {Tweener-AnimateFrameScaleTransform-ui-Float3-start-Float3-end-float-duration-string-ease}
 ```cs
 Tweener AnimateFrameScale(Transform ui, Float3 start, Float3 end, float duration, string ease)
 ```
@@ -484,8 +818,8 @@ Animates a UI frame's scale over time.
 #### Parameters
 [](parameters-start)
 - <i>Transform</i> `ui` which frame to animate.
-- *[Float3](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3)* `start` the initial scale of the frame animation as `{x = 1, y = 1, z = 1}`.
-- *[Float3](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3)* `end` the final scale of the frame animation as `{x = 1, y = 1, z = 1}`.
+- *[Float3](Trigger-API-Reference-DCEI-Types#float3)* `start` the initial scale of the frame animation as `{x = 1, y = 1, z = 1}`.
+- *[Float3](Trigger-API-Reference-DCEI-Types#float3)* `end` the final scale of the frame animation as `{x = 1, y = 1, z = 1}`.
 - <i>float</i> `duration` the duration of the animation.
 - <i>string</i> `ease` the easing function to use for the animation. See https://easings.net/en for examples. Accepted values:
 
@@ -521,11 +855,11 @@ DCEI.AnimateScale(frame, {x = k1, y = k1, z = k1}, {x = k2, y = k2, z = k2}, dur
 
 [](extra-section-start)
 #### Related
-- [SetAnimationLoops()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#setanimationloops)
-- [StopAnimationLoops()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops)
+- [SetAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#setanimationloops)
+- [StopAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops)
 [](extra-section-end)
 
-## Tweener AnimateFrameImageFillAmount(Transform ui, float start, float end, float duration, string ease)
+## Tweener AnimateFrameImageFillAmount(Transform ui, float start, float end, float duration, string ease) {Tweener-AnimateFrameImageFillAmountTransform-ui-float-start-float-end-float-duration-string-ease}
 ```cs
 Tweener AnimateFrameImageFillAmount(Transform ui, float start, float end, float duration, string ease)
 ```
@@ -574,18 +908,18 @@ DCEI.AnimateBackgroundImageFillAmount(frame, k1, k2, duration, ease)
 
 [](extra-section-start)
 #### Related
-- [SetAnimationLoops()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#setanimationloops)
-- [StopAnimationLoops()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops)
-- [SetBackgroundImageFillAmount()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillamount)
-- [GetBackgroundImageFillAmount()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#getbackgroundimagefillamount)
-- [SetBackgroundImageFillHorizontal()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillhorizontal)
-- [SetBackgroundImageFillVertical()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillvertical)
-- [SetBackgroundImageFillRadial()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillradial)
-- [SetBackgroundImageFillOrigin()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillorigin)
-- [SetBackgroundImageFillAmountExpression()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillamountexpression)
+- [SetAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#setanimationloops)
+- [StopAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops)
+- [SetBackgroundImageFillAmount()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillamount)
+- [GetBackgroundImageFillAmount()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#getbackgroundimagefillamount)
+- [SetBackgroundImageFillHorizontal()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillhorizontal)
+- [SetBackgroundImageFillVertical()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillvertical)
+- [SetBackgroundImageFillRadial()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillradial)
+- [SetBackgroundImageFillOrigin()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillorigin)
+- [SetBackgroundImageFillAmountExpression()](Trigger-API-Reference-DCEI-Functions-Custom-UI2#setbackgroundimagefillamountexpression)
 [](extra-section-end)
 
-## Tweener AnimateFrameRotation(Transform ui, Float3 start, Float3 end, float duration, string ease)
+## Tweener AnimateFrameRotation(Transform ui, Float3 start, Float3 end, float duration, string ease) {Tweener-AnimateFrameRotationTransform-ui-Float3-start-Float3-end-float-duration-string-ease}
 ```cs
 Tweener AnimateFrameRotation(Transform ui, Float3 start, Float3 end, float duration, string ease)
 ```
@@ -597,8 +931,8 @@ Animates a UI frame's rotation.
 #### Parameters
 [](parameters-start)
 - *Transform* `ui` the UI frame to animate the rotation for.
-- *[Float3](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3)* `start` the starting rotation.
-- *[Float3](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float3)* `end` the ending rotation.
+- *[Float3](Trigger-API-Reference-DCEI-Types#float3)* `start` the starting rotation.
+- *[Float3](Trigger-API-Reference-DCEI-Types#float3)* `end` the ending rotation.
 - *float* `duration` the duration of the animation.
 - *string* `ease` the easing function to use for the animation. See https://easings.net/en for examples. Accepted values:
 
@@ -635,11 +969,11 @@ DCEI.AnimateRotation(frame, {x = 0, y = 0, z = k1}, {x = 0, y = 0, z = k2}, dura
 
 [](extra-section-start)
 #### Related
-- [SetAnimationLoops()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#setanimationloops)
-- [StopAnimationLoops()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops)
+- [SetAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#setanimationloops)
+- [StopAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops)
 [](extra-section-end)
 
-## Tweener AnimateFrameAlpha(Transform ui, float start, float end, float duration, string ease)
+## Tweener AnimateFrameAlpha(Transform ui, float start, float end, float duration, string ease) {Tweener-AnimateFrameAlphaTransform-ui-float-start-float-end-float-duration-string-ease}
 ```cs
 Tweener AnimateFrameAlpha(Transform ui, float start, float end, float duration, string ease)
 ```
@@ -691,11 +1025,11 @@ DCEI.SetAnimationLoops(anim, -1, "Yoyo")
 
 [](extra-section-start)
 #### Related
-- [SetAnimationLoops()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#setanimationloops)
-- [StopAnimationLoops()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops)
+- [SetAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#setanimationloops)
+- [StopAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops)
 [](extra-section-end)
 
-## Tweener AnimateFrameHorizontalOffset(Transform ui, float start, float end, float duration, string ease)
+## Tweener AnimateFrameHorizontalOffset(Transform ui, float start, float end, float duration, string ease) {Tweener-AnimateFrameHorizontalOffsetTransform-ui-float-start-float-end-float-duration-string-ease}
 ```cs
 Tweener AnimateFrameHorizontalOffset(Transform ui, float start, float end, float duration, string ease)
 ```
@@ -745,11 +1079,11 @@ DCEI.AnimateHorizontalOffset(frame, k1, k2, duration, ease)
 
 [](extra-section-start)
 #### Related
-- [SetAnimationLoops()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#setanimationloops)
-- [StopAnimationLoops()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops)
+- [SetAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#setanimationloops)
+- [StopAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops)
 [](extra-section-end)
 
-## Tweener AnimateFrameVerticalOffset(Transform ui, float start, float end, float duration, string ease)
+## Tweener AnimateFrameVerticalOffset(Transform ui, float start, float end, float duration, string ease) {Tweener-AnimateFrameVerticalOffsetTransform-ui-float-start-float-end-float-duration-string-ease}
 ```cs
 Tweener AnimateFrameVerticalOffset(Transform ui, float start, float end, float duration, string ease)
 ```
@@ -799,17 +1133,17 @@ DCEI.AnimateVerticalOffset(frame, k1, k2, duration, ease)
 
 [](extra-section-start)
 #### Related
-- [SetAnimationLoops()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#setanimationloops)
-- [StopAnimationLoops()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops)
+- [SetAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#setanimationloops)
+- [StopAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops)
 [](extra-section-end)
 
-## Tweener AnimateFrameScrollPosition(Transform ui, float start, float end, float duration, string ease)
+## Tweener AnimateFrameScrollPosition(Transform ui, float start, float end, float duration, string ease) {Tweener-AnimateFrameScrollPositionTransform-ui-float-start-float-end-float-duration-string-ease}
 ```cs
 Tweener AnimateFrameScrollPosition(Transform ui, float start, float end, float duration, string ease)
 ```
 #### Description
 [](description-start)
-Animates a scroll frame's scroll position. This function is for [HScrolls](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhscroll) and [VScrolls](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvscroll).
+Animates a scroll frame's scroll position. This function is for [HScrolls](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newhscroll) and [VScrolls](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newvscroll).
 [](description-end)
 
 #### Parameters
@@ -877,24 +1211,24 @@ DCEI.AnimateScrollPosition(hscroll_frame, k1, k2, duration, ease)
 
 [](extra-section-start)
 #### Related
-- [SetAnimationLoops()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#setanimationloops)
-- [StopAnimationLoops()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops)
+- [SetAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#setanimationloops)
+- [StopAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops)
 [](extra-section-end)
 
-## Tweener AnimateFrameScrollPosition2D(Transform ui, Float2 start, Float2 end, float duration, string ease)
+## Tweener AnimateFrameScrollPosition2D(Transform ui, Float2 start, Float2 end, float duration, string ease) {Tweener-AnimateFrameScrollPosition2DTransform-ui-Float2-start-Float2-end-float-duration-string-ease}
 ```cs
 Tweener AnimateFrameScrollPosition2D(Transform ui, Float2 start, Float2 end, float duration, string ease)
 ```
 #### Description
 [](description-start)
-Animates a scroll frame's scroll position. This function is for [Scrolls](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI0#newscroll).
+Animates a scroll frame's scroll position. This function is for [Scrolls](Trigger-API-Reference-DCEI-Functions-Custom-UI0#newscroll).
 [](description-end)
 
 #### Parameters
 [](parameters-start)
 - *Transform* `ui` the scroll frame to animate the scroll position for.
-- *[Float2](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float2)* `start` the starting position.
-- *[Float2](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#float2)* `end` the ending position.
+- *[Float2](Trigger-API-Reference-DCEI-Types#float2)* `start` the starting position.
+- *[Float2](Trigger-API-Reference-DCEI-Types#float2)* `end` the ending position.
 - *float* `duration` the duration of the animation.
 - *string* `ease` the easing function to use for the animation. See https://easings.net/en for examples. Accepted values:
 
@@ -941,11 +1275,11 @@ DCEI.AnimateScrollPosition2D(scroll_frame, {x = k1, y = k1}, {x = k2, y = k2}, d
 
 [](extra-section-start)
 #### Related
-- [SetAnimationLoops()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#setanimationloops)
-- [StopAnimationLoops()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops)
+- [SetAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#setanimationloops)
+- [StopAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI3#stopanimationloops)
 [](extra-section-end)
 
-## Float2 GetScreenSizeInPixel()
+## Float2 GetScreenSizeInPixel() {Float2-GetScreenSizeInPixel}
 ```cs
 Float2 GetScreenSizeInPixel()
 ```
@@ -966,7 +1300,7 @@ DCEI.LogMessage(string.format("Screen X: %f, Screen Y: %f", screen_size.x, scree
 
 [](extra-section-end)
 
-## Float2 GetScreenSafeAreaOffsetInPixel()
+## Float2 GetScreenSafeAreaOffsetInPixel() {Float2-GetScreenSafeAreaOffsetInPixel}
 ```cs
 Float2 GetScreenSafeAreaOffsetInPixel()
 ```
@@ -980,27 +1314,6 @@ Returns the screen safe area offset in pixels.
 ```lua
 local safe_offset = DCEI.GetScreenSafeAreaOffsetInPixel()
 DCEI.LogMessage(string.format("Screen safe area offset X: %f, Y: %f", safe_offset.x, safe_offset.y))
-```
-[](example-usage-end)
-
-[](extra-section-start)
-
-[](extra-section-end)
-
-## Float2 GetScreenSafeAreaSizeInPixel()
-```cs
-Float2 GetScreenSafeAreaSizeInPixel()
-```
-#### Description
-[](description-start)
-Returns the screen safe area in pixels.
-[](description-end)
-
-#### Example Usage
-[](example-usage-start)
-```lua
-local safe_area = DCEI.GetScreenSafeAreaSizeInPixel()
-DCEI.LogMessage(string.format("Screen safe area X: %f, Y: %f", safe_area.x, safe_area.y))
 ```
 [](example-usage-end)
 

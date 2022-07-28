@@ -323,7 +323,7 @@ ui.shop:RemoveAllItems()
 
 
 ### ui.shop:AddTimerUpdateFunction( <i>string</i> timer_id, <i>function</i> update_function )
-Adds an update function to the shop's update timer. The shop's update timer is a [Real Timer](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-Core-Functions#timers) that pauses itself when the shop is hidden and resumes itself when the shop is shown. Any update functions added in this way will be executed each time the shop's update timer ticks, using the [global tick rate](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-Core-Functions#setglobaltimertickrate).
+Adds an update function to the shop's update timer. The shop's update timer is a [Real Timer](Trigger-API-Reference-Core-Functions#timers) that pauses itself when the shop is hidden and resumes itself when the shop is shown. Any update functions added in this way will be executed each time the shop's update timer ticks, using the [global tick rate](Trigger-API-Reference-Core-Functions#setglobaltimertickrate).
 
 This can be useful for creating your own custom timer displays or otherwise want to constantly update something while the shop is open.
 
@@ -447,10 +447,10 @@ item:Remove()
 ```
 
 ### item:ShowPip()
-Shows a [red pip](https://github.com/crunchystudio/editor-wiki/wiki/Mods-UserInterface-Mod#newpip) on the top left of item's layout and the item's section banner. All pips are cleared when the shop is closed.
+Shows a [red pip](Mods-UserInterface-Mod#newpip) on the top left of item's layout and the item's section banner. All pips are cleared when the shop is closed.
 
 ### item:HidePip()
-Hide's an item's [red pip](https://github.com/crunchystudio/editor-wiki/wiki/Mods-UserInterface-Mod#newpip).
+Hide's an item's [red pip](Mods-UserInterface-Mod#newpip).
 
 
 ## Mod Functions
@@ -622,7 +622,7 @@ shop.InitializeServer({
 Manually attempts to fetch server time for shop server time tracking using the data given in [InitializeServer()](#initializeserver-table-server-data-). If successful this will call the `on_server_time_update_callback`. If successful and a new day has occurred since the last server time check, this will call the `on_new_server_day_callback`.
 
 ### NewShopUI( <i>transform</i> parent, <i>table</i> options )
-Initializes and returns the shop UI [`layout`](#layout-methods). If no parent frame is specified by `options.parent`, the shop will be created in [ui.root](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI#getuiroot). By default, whether a shop is **landscape** or **portrait** is automatically determined by the resolution of the game window.
+Initializes and returns the shop UI [`layout`](#layout-methods). If no parent frame is specified by `options.parent`, the shop will be created in [ui.root](Trigger-API-Reference-DCEI-Functions-Custom-UI#getuiroot). By default, whether a shop is **landscape** or **portrait** is automatically determined by the resolution of the game window.
 
 The shop UI must be initialized before any [shop methods](#shop-methods) can be used.
 
@@ -632,7 +632,7 @@ The shop UI must be initialized before any [shop methods](#shop-methods) can be 
   - (optional) *bool* `is_landscape` if true, the shop will be created using **landscape** mode regardless of game resolution. If false, the shop will be created using **portrait** mode regardless of game resolution.
 
 ### NewPopupUI( <i>table</i> options )
-Initializes and returns the popup UI [`layout`](#layout-methods). If no parent frame is specified by `options.parent`, the shop will be created in [ui.root](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI#getuiroot).
+Initializes and returns the popup UI [`layout`](#layout-methods). If no parent frame is specified by `options.parent`, the shop will be created in [ui.root](Trigger-API-Reference-DCEI-Functions-Custom-UI#getuiroot).
 
 The popup UI must be initialized before any [popup methods](#popup-methods) can be used.
 

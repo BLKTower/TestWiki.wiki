@@ -93,7 +93,7 @@ Lastly, let's clean up our floating CreateUnit and For loop, since it's generall
 
 ## 3. Hooking Up Trigger Events
 
-Trigger events in Lua function similarly to trigger events in StarCraft II or Warcraft III, but the way you create them is a little different. You can find a complete list of currently supported trigger events [here](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference#dcei-trigger-events). To create a trigger that fires when any unit dies, you'd write this:
+Trigger events in Lua function similarly to trigger events in StarCraft II or Warcraft III, but the way you create them is a little different. You can find a complete list of currently supported trigger events [here](Trigger-API-Reference#dcei-trigger-events). To create a trigger that fires when any unit dies, you'd write this:
 
 ```lua
 -- TRIGGERS
@@ -162,7 +162,7 @@ local p = DCEI.GetUnitPosition2D(u)
 local point = {p.x, p.y}
 ```
 
-If we look at the [Trigger Event API's](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Events-Timer#triggeraddtimereventelapsed) we'll see that `TriggerAddTimerEventElapsed()` takes a trigger (aka function) and float for the duration. As we learned earlier, `DCEI.TriggerAddTimerEventElapsed(SpawnEnemyUnitAtPoint(point), duration)` will not work.
+If we look at the [Trigger Event API's](Trigger-API-Reference-DCEI-Events-Timer#triggeraddtimereventelapsed) we'll see that `TriggerAddTimerEventElapsed()` takes a trigger (aka function) and float for the duration. As we learned earlier, `DCEI.TriggerAddTimerEventElapsed(SpawnEnemyUnitAtPoint(point), duration)` will not work.
 
 What we can do, is wrap `SpawnEnemyUnitAtPoint(point)` in its own function without parameters like so:
 
@@ -187,4 +187,4 @@ If everything has gone according to plan, you should have endlessly respawning e
 
 Tutorial Map: [Tutorial 1-5 More Triggers](https://github.com/funovus/editor-wiki/tree/master/Wiki%20Demo%20Maps/Tutorials/Tutorial%201-5%20More%20Triggers)
 
-[Next Up: Exploring the Workshop Series](https://github.com/crunchystudio/editor-wiki/wiki/Editor-Workshop-Series)
+[Next Up: Exploring the Workshop Series](Editor-Workshop-Series)

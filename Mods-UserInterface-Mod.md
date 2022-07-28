@@ -72,7 +72,7 @@
 ***
 # Mods\UserInterface Mod
 
-The UserInterface Mod is used to quickly create, hookup, and manage game UI. This is best used when working with UI [created with XML](https://github.com/crunchystudio/editor-wiki/wiki/Ui-XML) but also supports script-created UI. It also comes with a number of handy UI templates such as red pips and big hand.
+The UserInterface Mod is used to quickly create, hookup, and manage game UI. This is best used when working with UI [created with XML](Ui-XML) but also supports script-created UI. It also comes with a number of handy UI templates such as red pips and big hand.
 
 ## Features
 * Create and manage UI layouts
@@ -119,7 +119,7 @@ Shows the layout's root frame and runs any related functions. Specifically:
 - Runs the layout's `on_show_animation` if it has one
 - Sets the layout's `is_active` property to `true`
 
-Note that Show/Hide set the root frame's active state and should not be used with [DCEI.SetActive()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI#setactive).
+Note that Show/Hide set the root frame's active state and should not be used with [DCEI.SetActive()](Trigger-API-Reference-DCEI-Functions-Custom-UI#setactive).
 
 ## Layout:Hide()
 ```lua
@@ -131,7 +131,7 @@ Hides the layout's root frame and runs any related functions. Specifically:
 - Runs the layout's `on_hide_animation` if it has one
 - Sets the layout's `is_active` property to `false`
 
-Note that Show/Hide set the root frame's active state and should not be used with [DCEI.SetActive()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI#setactive).
+Note that Show/Hide set the root frame's active state and should not be used with [DCEI.SetActive()](Trigger-API-Reference-DCEI-Functions-Custom-UI#setactive).
 
 ## Layout:HideImmediate()
 ```lua
@@ -340,7 +340,7 @@ Animates a frame from the position of one unit to another with the given argumen
   * <i>Unit</i> `unit2` the unit to animate to.
   * (optional) <i>boolean</i> `no_loop` if set, the animation will only play once.
   * (optional) <i>number</i> `duration` used to set the duration of the animation. If no duration is specified, `1.5` seconds will be used.
-  * (optional) <i>string</i> `loop_type` choose the loop type. If no loop type is specified, `Restart` will be used. For loop types and how they function, see [SetAnimationLoops()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI#setanimationloops)
+  * (optional) <i>string</i> `loop_type` choose the loop type. If no loop type is specified, `Restart` will be used. For loop types and how they function, see [SetAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI#setanimationloops)
 ### Example Usage
 ```lua
 local unit1 = DCEI.CreateUnitWithFacing(1, 1, "Standard MeleeUnit", 16, 16, 1, 0)
@@ -374,7 +374,7 @@ Animates a frame from the position of one unit to another with the given argumen
   * (optional) <i>boolean</i> `preserve` if set to true, the frame won't be destroyed
   * (optional) <i>boolean</i> `no_loop` if set, the animation will only play once.
   * (optional) <i>number</i> `duration` used to set the duration of the animation. If no duration is specified, `1.5` seconds will be used.
-  * (optional) <i>string</i> `loop_type` choose the loop type. If no loop type is specified, `Restart` will be used. For loop types and how they function, see [SetAnimationLoops()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI#setanimationloops)
+  * (optional) <i>string</i> `loop_type` choose the loop type. If no loop type is specified, `Restart` will be used. For loop types and how they function, see [SetAnimationLoops()](Trigger-API-Reference-DCEI-Functions-Custom-UI#setanimationloops)
 ### Example Usage
 ```lua
     
@@ -434,7 +434,7 @@ DCEI.TriggerAddTimerEventElapsed(
   * (optional) <i>boolean</i> `flip` if true, flips the big hand horizontally.
   * (optional) <i>Transform</i> `frame` if used, the big hand will be created at the position of the given frame. Can't be used with `unit`.
   * (optional) <i>Unit</i> `unit` if used, the big hand will be attached to the given unit. Can't be used with `frame`.
-  * (optional) <i>table</i> `unit_label_options` used in conjunction with `unit` to provide attachment options as per the `options` parameter of [DCEI.AttachToUnit()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI#attachtounit).
+  * (optional) <i>table</i> `unit_label_options` used in conjunction with `unit` to provide attachment options as per the `options` parameter of [DCEI.AttachToUnit()](Trigger-API-Reference-DCEI-Functions-Custom-UI#attachtounit).
 
 ### Example Usage
 ```lua
@@ -465,7 +465,7 @@ Animates a bighand from the position of one unit to another in a dragging motion
   * (optional) <i>float</i> `horizontal_offset` adds a horizontal offset to the position of the big hand.
   * (optional) <i>float</i> `vertical_offset` adds a vertical offset to the position of the big hand.
   * (optional) <i>boolean</i> `flip` if true, flips the big hand horizontally.
-  * (optional) <i>table</i> `unit_label_options` used in conjunction with `unit` to provide attachment options as per the `options` parameter of [DCEI.AttachToUnit()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Custom-UI#attachtounit).
+  * (optional) <i>table</i> `unit_label_options` used in conjunction with `unit` to provide attachment options as per the `options` parameter of [DCEI.AttachToUnit()](Trigger-API-Reference-DCEI-Functions-Custom-UI#attachtounit).
 ### Example Usage
 ```lua
 local unit1 = DCEI.CreateUnitWithFacing(1, 1, "Standard MeleeUnit", 16, 16, 1, 0)
@@ -556,7 +556,7 @@ This mod comes with a number of ready-to-use XML frame templates.
 - **Standard/Helper/BigHand** a big hand, used in the [BigHand](#newbighand) layout
 - **Standard/Button/UpgradeButton** a basic upgrade button with a cost label and icon
 - **Standard/Button/ResourceFrame** a non-button resource frame
-- **Standard/Button/ResourceFramePlusButton** a resource frame as a button, perfect for hookup up to an [in-game shop](https://github.com/crunchystudio/editor-wiki/wiki/Mods-IAP-Shop-Mod)
+- **Standard/Button/ResourceFramePlusButton** a resource frame as a button, perfect for hookup up to an [in-game shop](Mods-IAP-Shop-Mod)
 - **Standard/Button/PauseButton** a pause button resembling the default game pause button
 - **Standard/Button/PauseButton_InGame** a pause button in the same position as the default game pause button, useful for overriding the default pause button functionality
 - **Standard/Button/Button** a basic labeled button

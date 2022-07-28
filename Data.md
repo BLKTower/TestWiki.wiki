@@ -15,25 +15,25 @@ Data defines the types of game objects and how they interact. There are a number
 
 The data editor (accessed through Window > Data Window) is where you can create and modify your own game data. 
 
-While not strictly part of game data, the [Play Settings](https://github.com/crunchystudio/editor-wiki/wiki/Data-Play-Settings) window can also be accessed through the data editor, allowing you to specify contextual settings during editor play mode.
+While not strictly part of game data, the [Play Settings](Data-Play-Settings) window can also be accessed through the data editor, allowing you to specify contextual settings during editor play mode.
 
 ## Data Types
-* [Unit](https://github.com/crunchystudio/editor-wiki/wiki/Data-Unit)
-* [Weapon](https://github.com/crunchystudio/editor-wiki/wiki/Data-Weapon)
-* [Ability](https://github.com/crunchystudio/editor-wiki/wiki/Data-Ability)
-* [Effect](https://github.com/crunchystudio/editor-wiki/wiki/Data-Effect)
-* [Behavior](https://github.com/crunchystudio/editor-wiki/wiki/Data-Behavior)
-* [Validator](https://github.com/crunchystudio/editor-wiki/wiki/Data-Validator)
-* [Expression](https://github.com/crunchystudio/editor-wiki/wiki/Data-Expression)
-* [Mover](https://github.com/crunchystudio/editor-wiki/wiki/Data-Mover)
-* [Actor](https://github.com/crunchystudio/editor-wiki/wiki/Data-Actor)
-* [Actor Event Macro](https://github.com/crunchystudio/editor-wiki/wiki/Data-Actor-Event-Macro)
-* [Settings](https://github.com/crunchystudio/editor-wiki/wiki/Data-Setting)
+* [Unit](Data-Unit)
+* [Weapon](Data-Weapon)
+* [Ability](Data-Ability)
+* [Effect](Data-Effect)
+* [Behavior](Data-Behavior)
+* [Validator](Data-Validator)
+* [Expression](Data-Expression)
+* [Mover](Data-Mover)
+* [Actor](Data-Actor)
+* [Actor Event Macro](Data-Actor-Event-Macro)
+* [Settings](Data-Setting)
 
 ## Generic
-* [Generic Type](https://github.com/crunchystudio/editor-wiki/wiki/GenericMessage)
-* [Generic Enum](https://github.com/crunchystudio/editor-wiki/wiki/GenericEnum)
-* [Selectable Type](https://github.com/crunchystudio/editor-wiki/wiki/SelectableType)
+* [Generic Type](GenericMessage)
+* [Generic Enum](GenericEnum)
+* [Selectable Type](SelectableType)
 
 ## Wild Sky Data Types
 These data types are used for Wild Sky TD specific data and are not intended for general use. You may encounter other data fields or sub-types marked with the **[Wild Sky]** tag that can generally be avoided.

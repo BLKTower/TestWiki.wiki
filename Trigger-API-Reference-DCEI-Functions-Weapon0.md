@@ -1,5 +1,6 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
 - [Trigger API Reference\DCEI Functions\Weapon](#trigger-api-referencedcei-functionsweapon)
   * [bool IsUnitWeaponEnabled(unit unit, string weaponName)](#bool-isunitweaponenabledunit-unit-string-weaponname)
@@ -8,19 +9,23 @@
   * [BehaviorModifier GetUnitWeaponAttackSpeedModifier(unit unit, string weaponName)](#behaviormodifier-getunitweaponattackspeedmodifierunit-unit-string-weaponname)
   * [float GetUnitWeaponCriticalChance(string weaponName)](#float-getunitweaponcriticalchancestring-weaponname)
   * [float GetUnitWeaponAttackSpeed(string weaponName)](#float-getunitweaponattackspeedstring-weaponname)
+  * [void AddUnitWeapon(string unitType, string weaponName)](#void-addunitweaponstring-unittype-string-weaponname)
   * [void AddUnitWeaponSync(string unitType, string weaponName)](#void-addunitweaponsyncstring-unittype-string-weaponname)
+  * [void RemoveUnitWeapon(string unitType, string weaponName)](#void-removeunitweaponstring-unittype-string-weaponname)
   * [void RemoveUnitWeaponSync(string unitType, string weaponName)](#void-removeunitweaponsyncstring-unittype-string-weaponname)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [Trigger API Reference](https://github.com/BLKTower/TestWiki/wiki/Trigger-API-Reference)\\DCEI Functions\Weapon
+# [Trigger API Reference](Trigger-API-Reference)\\DCEI Functions\Weapon {Trigger-API-ReferenceDCEI-FunctionsWeapon}
 
 [](overview-start)
 
 [](overview-end)
 
-## bool IsUnitWeaponEnabled(unit unit, string weaponName)
+## bool IsUnitWeaponEnabled(unit unit, string weaponName) {bool-IsUnitWeaponEnabledunit-unit-string-weaponName}
 ```cs
 bool IsUnitWeaponEnabled(unit unit, string weaponName)
 ```
@@ -56,16 +61,16 @@ end
 
 [](extra-section-start)
 #### Related
-- [GetUnitWeaponList()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Unit#getunitweaponlist)
+- [GetUnitWeaponList()](Trigger-API-Reference-DCEI-Functions-Unit#getunitweaponlist)
 [](extra-section-end)
 
-## BehaviorModifier GetUnitWeaponDamageModifier(unit unit, string weaponName)
+## BehaviorModifier GetUnitWeaponDamageModifier(unit unit, string weaponName) {BehaviorModifier-GetUnitWeaponDamageModifierunit-unit-string-weaponName}
 ```cs
 BehaviorModifier GetUnitWeaponDamageModifier(unit unit, string weaponName)
 ```
 #### Description
 [](description-start)
-Returns a [BehaviorModifier](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#behaviormodifier) for the damage modifiers on the given weapon.
+Returns a [BehaviorModifier](Trigger-API-Reference-DCEI-Types#behaviormodifier) for the damage modifiers on the given weapon.
 [](description-end)
 
 #### Parameters
@@ -97,18 +102,18 @@ end
 
 [](extra-section-start)
 #### Related
-- [GetUnitWeaponList()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Unit#getunitweaponlist)
-- [GetUnitBehaviorList()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Unit#getunitbehaviorlist)
-- [BehaviorModifier](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#behaviormodifier)
+- [GetUnitWeaponList()](Trigger-API-Reference-DCEI-Functions-Unit#getunitweaponlist)
+- [GetUnitBehaviorList()](Trigger-API-Reference-DCEI-Functions-Unit#getunitbehaviorlist)
+- [BehaviorModifier](Trigger-API-Reference-DCEI-Types#behaviormodifier)
 [](extra-section-end)
 
-## BehaviorModifier GetUnitWeaponCriticalChanceModifier(unit unit, string weaponName)
+## BehaviorModifier GetUnitWeaponCriticalChanceModifier(unit unit, string weaponName) {BehaviorModifier-GetUnitWeaponCriticalChanceModifierunit-unit-string-weaponName}
 ```cs
 BehaviorModifier GetUnitWeaponCriticalChanceModifier(unit unit, string weaponName)
 ```
 #### Description
 [](description-start)
-Returns a [BehaviorModifier](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#behaviormodifier) for the critical chance modifiers on the given weapon.
+Returns a [BehaviorModifier](Trigger-API-Reference-DCEI-Types#behaviormodifier) for the critical chance modifiers on the given weapon.
 [](description-end)
 
 #### Parameters
@@ -140,17 +145,17 @@ end
 
 [](extra-section-start)
 #### Related
-- [GetUnitWeaponList()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Unit#getunitweaponlist)
-- [BehaviorModifier](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#behaviormodifier)
+- [GetUnitWeaponList()](Trigger-API-Reference-DCEI-Functions-Unit#getunitweaponlist)
+- [BehaviorModifier](Trigger-API-Reference-DCEI-Types#behaviormodifier)
 [](extra-section-end)
 
-## BehaviorModifier GetUnitWeaponAttackSpeedModifier(unit unit, string weaponName)
+## BehaviorModifier GetUnitWeaponAttackSpeedModifier(unit unit, string weaponName) {BehaviorModifier-GetUnitWeaponAttackSpeedModifierunit-unit-string-weaponName}
 ```cs
 BehaviorModifier GetUnitWeaponAttackSpeedModifier(unit unit, string weaponName)
 ```
 #### Description
 [](description-start)
-Returns a [BehaviorModifier](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#behaviormodifier) for the attack speed modifiers on the given weapon.
+Returns a [BehaviorModifier](Trigger-API-Reference-DCEI-Types#behaviormodifier) for the attack speed modifiers on the given weapon.
 [](description-end)
 
 #### Parameters
@@ -182,11 +187,11 @@ end
 
 [](extra-section-start)
 #### Related
-- [GetUnitWeaponList()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Unit#getunitweaponlist)
-- [BehaviorModifier](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Types#behaviormodifier)
+- [GetUnitWeaponList()](Trigger-API-Reference-DCEI-Functions-Unit#getunitweaponlist)
+- [BehaviorModifier](Trigger-API-Reference-DCEI-Types#behaviormodifier)
 [](extra-section-end)
 
-## float GetUnitWeaponCriticalChance(string weaponName)
+## float GetUnitWeaponCriticalChance(string weaponName) {float-GetUnitWeaponCriticalChancestring-weaponName}
 ```cs
 float GetUnitWeaponCriticalChance(string weaponName)
 ```
@@ -211,10 +216,10 @@ DCEI.LogMessage(weapon_name .. " has an attack speed of: " .. critical_chance)
 
 [](extra-section-start)
 #### Related
-- [GetUnitWeaponList()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Unit#getunitweaponlist)
+- [GetUnitWeaponList()](Trigger-API-Reference-DCEI-Functions-Unit#getunitweaponlist)
 [](extra-section-end)
 
-## float GetUnitWeaponAttackSpeed(string weaponName)
+## float GetUnitWeaponAttackSpeed(string weaponName) {float-GetUnitWeaponAttackSpeedstring-weaponName}
 ```cs
 float GetUnitWeaponAttackSpeed(string weaponName)
 ```
@@ -239,13 +244,38 @@ DCEI.LogMessage(weapon_name .. " has an attack speed of: " .. attack_speed)
 
 [](extra-section-start)
 #### Related
-- [GetUnitWeaponList()](https://github.com/crunchystudio/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Unit#getunitweaponlist)
+- [GetUnitWeaponList()](Trigger-API-Reference-DCEI-Functions-Unit#getunitweaponlist)
 [](extra-section-end)
 
-## void AddUnitWeaponSync(string unitType, string weaponName)
+## void AddUnitWeapon(string unitType, string weaponName) {void-AddUnitWeaponstring-unitType-string-weaponName}
+```cs
+void AddUnitWeapon(string unitType, string weaponName)
+```
+#### Description
+[](description-start)
+
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void AddUnitWeaponSync(string unitType, string weaponName) {void-AddUnitWeaponSyncstring-unitType-string-weaponName}
 ```cs
 void AddUnitWeaponSync(string unitType, string weaponName)
 ```
+**:warning:Warning:warning::** This api was deprecated at 7/19/2022, and will be removed after 90 days.
+
 #### Description
 [](description-start)
 Adds the given weapon to the unit type.
@@ -268,10 +298,35 @@ DCEI.AddUnitWeaponSync("Standard MeleeUnit", "Standard RangedUnit Weapon")
 
 [](extra-section-end)
 
-## void RemoveUnitWeaponSync(string unitType, string weaponName)
+## void RemoveUnitWeapon(string unitType, string weaponName) {void-RemoveUnitWeaponstring-unitType-string-weaponName}
+```cs
+void RemoveUnitWeapon(string unitType, string weaponName)
+```
+#### Description
+[](description-start)
+
+[](description-end)
+
+#### Parameters
+[](parameters-start)
+
+[](parameters-end)
+
+#### Example Usage
+[](example-usage-start)
+
+[](example-usage-end)
+
+[](extra-section-start)
+
+[](extra-section-end)
+
+## void RemoveUnitWeaponSync(string unitType, string weaponName) {void-RemoveUnitWeaponSyncstring-unitType-string-weaponName}
 ```cs
 void RemoveUnitWeaponSync(string unitType, string weaponName)
 ```
+**:warning:Warning:warning::** This api was deprecated at 7/19/2022, and will be removed after 90 days.
+
 #### Description
 [](description-start)
 Removes the given weapon from the unit type.

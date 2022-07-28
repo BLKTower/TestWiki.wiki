@@ -1,10 +1,10 @@
-Custom UI can be constructed with XML via the UI Tab of the [Data Editor](https://github.com/crunchystudio/editor-wiki/wiki/Data). Custom UI can be previewed via the UI preview window:
+Custom UI can be constructed with XML via the UI Tab of the [Data Editor](Data). Custom UI can be previewed via the UI preview window:
 
 ![image](https://user-images.githubusercontent.com/34138206/147990965-ada21d6a-c153-45f5-9ca1-ca9b4018d163.png)
 
 This will allow you to preview your currently selected custom UI frame.
 
-To use the GMUI mod to manage custom UI, please refer to [this guide](https://github.com/funovus/editor-wiki/wiki/Mods-UserInterface-Mod).
+To use the GMUI mod to manage custom UI, please refer to [this guide](Mods-UserInterface-Mod).
 
 **Example "TestCard"**
 ```xml

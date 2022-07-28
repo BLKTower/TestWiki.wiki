@@ -56,7 +56,7 @@ If you've checked each of these and your ability still isn't working, let us kno
 
 ## How do I make a knockback effect?
 
-We often use the [Launch Missile](https://github.com/funovus/editor-wiki/wiki/Data-Effect-Launch-Missile) effect to create knockbacks. The typical data pattern is
+We often use the [Launch Missile](Data-Effect-Launch-Missile) effect to create knockbacks. The typical data pattern is
 - Create a launch missile effect and keep the **Missile Unit** as "None" (this will launch the effect target)
 - Set the **Launch Location** to "Target Unit"
 - Apply the launch missile effect to the unit you want to knock back
@@ -68,6 +68,6 @@ You can also use this pattern to create "jump"-like abilities (setting the **Lau
 
 ## How can I apply multiple effects at the same time?
 
-Use a [Set](https://github.com/funovus/editor-wiki/wiki/Data-Effect-Set) effect.
+Use a [Set](Data-Effect-Set) effect.
 
 ![image](https://user-images.githubusercontent.com/65057459/179045162-f4f84cdc-6d51-48f0-bc6e-610d68096cc6.png)

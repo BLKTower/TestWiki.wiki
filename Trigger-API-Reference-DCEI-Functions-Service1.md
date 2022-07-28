@@ -1,34 +1,37 @@
 <table><tbody><tr></tr><tr><td><details>
 <summary><b> Table of Contents</b></summary><hr>
+<div markdown="1">
 
 - [Trigger API Reference\DCEI Functions\Service (2/2)](#trigger-api-referencedcei-functionsservice-22)
-  * [void WildCastleUpdateGuildSettings(string announcement, int guildJoinType, TypedCallback<object> callback)](#void-wildcastleupdateguildsettingsstring-announcement-int-guildjointype-typedcallback<object>-callback)
-  * [void WildCastleUpdateGuildBadge(int background, int pattern, int icon, TypedCallback<object> callback)](#void-wildcastleupdateguildbadgeint-background-int-pattern-int-icon-typedcallback<object>-callback)
-  * [void WildCastleUpdatePlayerBadge(int background, int pattern, int icon, TypedCallback<object> callback)](#void-wildcastleupdateplayerbadgeint-background-int-pattern-int-icon-typedcallback<object>-callback)
-  * [void WildCastlePostContribution(int contribution, TypedCallback<object> callback)](#void-wildcastlepostcontributionint-contribution-typedcallback<object>-callback)
-  * [void WildCastlePromoteGuildMember(string targetPlayerUuid, TypedCallback<object> callback)](#void-wildcastlepromoteguildmemberstring-targetplayeruuid-typedcallback<object>-callback)
-  * [void WildCastleDemoteGuildMember(string targetPlayerUuid, TypedCallback<object> callback)](#void-wildcastledemoteguildmemberstring-targetplayeruuid-typedcallback<object>-callback)
-  * [void GetLeaderBoardScore(string type, TypedCallback<object> callback)](#void-getleaderboardscorestring-type-typedcallback<object>-callback)
-  * [void GetLeaderBoardScoreList(string type, int skip, int limit, TypedCallback<object> callback)](#void-getleaderboardscoreliststring-type-int-skip-int-limit-typedcallback<object>-callback)
-  * [void GetLeaderBoardSurroundingUsers(string type, int count, TypedCallback<object> callback)](#void-getleaderboardsurroundingusersstring-type-int-count-typedcallback<object>-callback)
-  * [void GetLeaderBoardUserScores(string type, List<string> uuids, TypedCallback<object> callback)](#void-getleaderboarduserscoresstring-type-list<string>-uuids-typedcallback<object>-callback)
-  * [void InitializeInAppPurchaseWithProductId(TypedCallback<string> purchaseCallback, List<string> productIds, TypedCallback<bool> initializationCallback)](#void-initializeinapppurchasewithproductidtypedcallback<string>-purchasecallback-list<string>-productids-typedcallback<bool>-initializationcallback)
-  * [void InitializeInAppPurchaseWithProductData(TypedCallback<string> purchaseCallback, CustomIapProductData customIapProductData, TypedCallback<bool> initializationCallback)](#void-initializeinapppurchasewithproductdatatypedcallback<string>-purchasecallback-customiapproductdata-customiapproductdata-typedcallback<bool>-initializationcallback)
+  * [void WildCastleUpdateGuildSettings(string announcement, int guildJoinType, TypedCallback\<object> callback)](#void-wildcastleupdateguildsettingsstring-announcement-int-guildjointype-typedcallbackobject-callback)
+  * [void WildCastleUpdateGuildBadge(int background, int pattern, int icon, TypedCallback\<object> callback)](#void-wildcastleupdateguildbadgeint-background-int-pattern-int-icon-typedcallbackobject-callback)
+  * [void WildCastleUpdatePlayerBadge(int background, int pattern, int icon, TypedCallback\<object> callback)](#void-wildcastleupdateplayerbadgeint-background-int-pattern-int-icon-typedcallbackobject-callback)
+  * [void WildCastlePostContribution(int contribution, TypedCallback\<object> callback)](#void-wildcastlepostcontributionint-contribution-typedcallbackobject-callback)
+  * [void WildCastlePromoteGuildMember(string targetPlayerUuid, TypedCallback\<object> callback)](#void-wildcastlepromoteguildmemberstring-targetplayeruuid-typedcallbackobject-callback)
+  * [void WildCastleDemoteGuildMember(string targetPlayerUuid, TypedCallback\<object> callback)](#void-wildcastledemoteguildmemberstring-targetplayeruuid-typedcallbackobject-callback)
+  * [void GetLeaderBoardScore(string type, TypedCallback\<object> callback)](#void-getleaderboardscorestring-type-typedcallbackobject-callback)
+  * [void GetLeaderBoardScoreList(string type, int skip, int limit, TypedCallback\<object> callback)](#void-getleaderboardscoreliststring-type-int-skip-int-limit-typedcallbackobject-callback)
+  * [void GetLeaderBoardSurroundingUsers(string type, int count, TypedCallback\<object> callback)](#void-getleaderboardsurroundingusersstring-type-int-count-typedcallbackobject-callback)
+  * [void GetLeaderBoardUserScores(string type, List\<string> uuids, TypedCallback\<object> callback)](#void-getleaderboarduserscoresstring-type-liststring-uuids-typedcallbackobject-callback)
+  * [void InitializeInAppPurchaseWithProductId(TypedCallback\<string> purchaseCallback, List\<string> productIds, TypedCallback\<bool> initializationCallback)](#void-initializeinapppurchasewithproductidtypedcallbackstring-purchasecallback-liststring-productids-typedcallbackbool-initializationcallback)
+  * [void InitializeInAppPurchaseWithProductData(TypedCallback\<string> purchaseCallback, CustomIapProductData customIapProductData, TypedCallback\<bool> initializationCallback)](#void-initializeinapppurchasewithproductdatatypedcallbackstring-purchasecallback-customiapproductdata-customiapproductdata-typedcallbackbool-initializationcallback)
   * [void PurchaseIapProduct(string productId)](#void-purchaseiapproductstring-productid)
   * [string GetIapProductLocalizedPrice(string productId)](#string-getiapproductlocalizedpricestring-productid)
-  * [void PostLeaderBoardScore(string type, double score, string payload, int spentGems, TypedCallback<object> callback)](#void-postleaderboardscorestring-type-double-score-string-payload-int-spentgems-typedcallback<object>-callback)
-  * [void SetUserName(string name, TypedCallback<int> callback)](#void-setusernamestring-name-typedcallback<int>-callback)
+  * [void PostLeaderBoardScore(string type, double score, string payload, int spentGems, TypedCallback\<object> callback)](#void-postleaderboardscorestring-type-double-score-string-payload-int-spentgems-typedcallbackobject-callback)
+  * [void SetUserName(string name, TypedCallback\<int> callback)](#void-setusernamestring-name-typedcallbackint-callback)
+
+</div>
 </details></td></tr></tbody></table>
 
 ***
 
-# [Trigger API Reference](https://github.com/BLKTower/TestWiki/wiki/Trigger-API-Reference)\\DCEI Functions\Service (2/2)
+# [Trigger API Reference](Trigger-API-Reference)\\DCEI Functions\Service (2/2) {Trigger-API-ReferenceDCEI-FunctionsService-22}
 
 [](overview-start)
 
 [](overview-end)
 
-## void WildCastleUpdateGuildSettings(string announcement, int guildJoinType, TypedCallback<object> callback)
+## void WildCastleUpdateGuildSettings(string announcement, int guildJoinType, TypedCallback\<object> callback) {void-WildCastleUpdateGuildSettingsstring-announcement-int-guildJoinType-TypedCallbackobject-callback}
 ```cs
 void WildCastleUpdateGuildSettings(string announcement, int guildJoinType, TypedCallback<object> callback)
 ```
@@ -51,7 +54,7 @@ void WildCastleUpdateGuildSettings(string announcement, int guildJoinType, Typed
 
 [](extra-section-end)
 
-## void WildCastleUpdateGuildBadge(int background, int pattern, int icon, TypedCallback<object> callback)
+## void WildCastleUpdateGuildBadge(int background, int pattern, int icon, TypedCallback\<object> callback) {void-WildCastleUpdateGuildBadgeint-background-int-pattern-int-icon-TypedCallbackobject-callback}
 ```cs
 void WildCastleUpdateGuildBadge(int background, int pattern, int icon, TypedCallback<object> callback)
 ```
@@ -74,7 +77,7 @@ void WildCastleUpdateGuildBadge(int background, int pattern, int icon, TypedCall
 
 [](extra-section-end)
 
-## void WildCastleUpdatePlayerBadge(int background, int pattern, int icon, TypedCallback<object> callback)
+## void WildCastleUpdatePlayerBadge(int background, int pattern, int icon, TypedCallback\<object> callback) {void-WildCastleUpdatePlayerBadgeint-background-int-pattern-int-icon-TypedCallbackobject-callback}
 ```cs
 void WildCastleUpdatePlayerBadge(int background, int pattern, int icon, TypedCallback<object> callback)
 ```
@@ -97,7 +100,7 @@ void WildCastleUpdatePlayerBadge(int background, int pattern, int icon, TypedCal
 
 [](extra-section-end)
 
-## void WildCastlePostContribution(int contribution, TypedCallback<object> callback)
+## void WildCastlePostContribution(int contribution, TypedCallback\<object> callback) {void-WildCastlePostContributionint-contribution-TypedCallbackobject-callback}
 ```cs
 void WildCastlePostContribution(int contribution, TypedCallback<object> callback)
 ```
@@ -120,7 +123,7 @@ void WildCastlePostContribution(int contribution, TypedCallback<object> callback
 
 [](extra-section-end)
 
-## void WildCastlePromoteGuildMember(string targetPlayerUuid, TypedCallback<object> callback)
+## void WildCastlePromoteGuildMember(string targetPlayerUuid, TypedCallback\<object> callback) {void-WildCastlePromoteGuildMemberstring-targetPlayerUuid-TypedCallbackobject-callback}
 ```cs
 void WildCastlePromoteGuildMember(string targetPlayerUuid, TypedCallback<object> callback)
 ```
@@ -143,7 +146,7 @@ void WildCastlePromoteGuildMember(string targetPlayerUuid, TypedCallback<object>
 
 [](extra-section-end)
 
-## void WildCastleDemoteGuildMember(string targetPlayerUuid, TypedCallback<object> callback)
+## void WildCastleDemoteGuildMember(string targetPlayerUuid, TypedCallback\<object> callback) {void-WildCastleDemoteGuildMemberstring-targetPlayerUuid-TypedCallbackobject-callback}
 ```cs
 void WildCastleDemoteGuildMember(string targetPlayerUuid, TypedCallback<object> callback)
 ```
@@ -166,7 +169,7 @@ void WildCastleDemoteGuildMember(string targetPlayerUuid, TypedCallback<object> 
 
 [](extra-section-end)
 
-## void GetLeaderBoardScore(string type, TypedCallback<object> callback)
+## void GetLeaderBoardScore(string type, TypedCallback\<object> callback) {void-GetLeaderBoardScorestring-type-TypedCallbackobject-callback}
 ```cs
 void GetLeaderBoardScore(string type, TypedCallback<object> callback)
 ```
@@ -194,7 +197,7 @@ end)
 
 [](extra-section-end)
 
-## void GetLeaderBoardScoreList(string type, int skip, int limit, TypedCallback<object> callback)
+## void GetLeaderBoardScoreList(string type, int skip, int limit, TypedCallback\<object> callback) {void-GetLeaderBoardScoreListstring-type-int-skip-int-limit-TypedCallbackobject-callback}
 ```cs
 void GetLeaderBoardScoreList(string type, int skip, int limit, TypedCallback<object> callback)
 ```
@@ -246,7 +249,7 @@ end
 
 [](extra-section-end)
 
-## void GetLeaderBoardSurroundingUsers(string type, int count, TypedCallback<object> callback)
+## void GetLeaderBoardSurroundingUsers(string type, int count, TypedCallback\<object> callback) {void-GetLeaderBoardSurroundingUsersstring-type-int-count-TypedCallbackobject-callback}
 ```cs
 void GetLeaderBoardSurroundingUsers(string type, int count, TypedCallback<object> callback)
 ```
@@ -298,7 +301,7 @@ end
 
 [](extra-section-end)
 
-## void GetLeaderBoardUserScores(string type, List<string> uuids, TypedCallback<object> callback)
+## void GetLeaderBoardUserScores(string type, List\<string> uuids, TypedCallback\<object> callback) {void-GetLeaderBoardUserScoresstring-type-Liststring-uuids-TypedCallbackobject-callback}
 ```cs
 void GetLeaderBoardUserScores(string type, List<string> uuids, TypedCallback<object> callback)
 ```
@@ -321,7 +324,7 @@ void GetLeaderBoardUserScores(string type, List<string> uuids, TypedCallback<obj
 
 [](extra-section-end)
 
-## void InitializeInAppPurchaseWithProductId(TypedCallback<string> purchaseCallback, List<string> productIds, TypedCallback<bool> initializationCallback)
+## void InitializeInAppPurchaseWithProductId(TypedCallback\<string> purchaseCallback, List\<string> productIds, TypedCallback\<bool> initializationCallback) {void-InitializeInAppPurchaseWithProductIdTypedCallbackstring-purchaseCallback-Liststring-productIds-TypedCallbackbool-initializationCallback}
 ```cs
 void InitializeInAppPurchaseWithProductId(TypedCallback<string> purchaseCallback, List<string> productIds, TypedCallback<bool> initializationCallback)
 ```
@@ -344,7 +347,7 @@ void InitializeInAppPurchaseWithProductId(TypedCallback<string> purchaseCallback
 
 [](extra-section-end)
 
-## void InitializeInAppPurchaseWithProductData(TypedCallback<string> purchaseCallback, CustomIapProductData customIapProductData, TypedCallback<bool> initializationCallback)
+## void InitializeInAppPurchaseWithProductData(TypedCallback\<string> purchaseCallback, CustomIapProductData customIapProductData, TypedCallback\<bool> initializationCallback) {void-InitializeInAppPurchaseWithProductDataTypedCallbackstring-purchaseCallback-CustomIapProductData-customIapProductData-TypedCallbackbool-initializationCallback}
 ```cs
 void InitializeInAppPurchaseWithProductData(TypedCallback<string> purchaseCallback, CustomIapProductData customIapProductData, TypedCallback<bool> initializationCallback)
 ```
@@ -367,7 +370,7 @@ void InitializeInAppPurchaseWithProductData(TypedCallback<string> purchaseCallba
 
 [](extra-section-end)
 
-## void PurchaseIapProduct(string productId)
+## void PurchaseIapProduct(string productId) {void-PurchaseIapProductstring-productId}
 ```cs
 void PurchaseIapProduct(string productId)
 ```
@@ -392,7 +395,7 @@ DCEI.PurchaseIapProduct(product_id)
 
 [](extra-section-end)
 
-## string GetIapProductLocalizedPrice(string productId)
+## string GetIapProductLocalizedPrice(string productId) {string-GetIapProductLocalizedPricestring-productId}
 ```cs
 string GetIapProductLocalizedPrice(string productId)
 ```
@@ -417,7 +420,7 @@ local localized_price = DCEI.GetIapProductLocalizedPrice(product_id)
 
 [](extra-section-end)
 
-## void PostLeaderBoardScore(string type, double score, string payload, int spentGems, TypedCallback<object> callback)
+## void PostLeaderBoardScore(string type, double score, string payload, int spentGems, TypedCallback\<object> callback) {void-PostLeaderBoardScorestring-type-double-score-string-payload-int-spentGems-TypedCallbackobject-callback}
 ```cs
 void PostLeaderBoardScore(string type, double score, string payload, int spentGems, TypedCallback<object> callback)
 ```
@@ -432,7 +435,7 @@ Attempts to post the player's score to the given leaderboard.
 - *double* `score` the score to post.
 - *string* `payload` any additional information.
 - *int* `spentGems` the amount of gems spent as part of an anti-cheat measure.
-- *object* `callback` the callback function that handles a return. Passes the user's leaderboard score as per [GetLeaderBoardScore()](https://github.com/funovus/editor-wiki/wiki/Trigger-API-Reference-DCEI-Functions-Service0#getleaderboardscore) as a parameter.
+- *object* `callback` the callback function that handles a return. Passes the user's leaderboard score as per [GetLeaderBoardScore()](Trigger-API-Reference-DCEI-Functions-Service0#getleaderboardscore) as a parameter.
 [](parameters-end)
 
 #### Example Usage
@@ -452,7 +455,7 @@ end)
 
 [](extra-section-end)
 
-## void SetUserName(string name, TypedCallback<int> callback)
+## void SetUserName(string name, TypedCallback\<int> callback) {void-SetUserNamestring-name-TypedCallbackint-callback}
 ```cs
 void SetUserName(string name, TypedCallback<int> callback)
 ```

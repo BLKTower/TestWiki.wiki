@@ -1,5 +1,5 @@
 
-The [data editor](https://github.com/crunchystudio/editor-wiki/wiki/Data) has a number of built-in objects that are useful for creating your own units, actors, weapons, and effects. Here we will go through the most commonly used ones.
+The [data editor](Data) has a number of built-in objects that are useful for creating your own units, actors, weapons, and effects. Here we will go through the most commonly used ones.
 
 
 ## Unit
